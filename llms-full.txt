@@ -4,6 +4,285 @@
 
 ---
 
+# What HR Looks for on a Wellbeing Speaker's Website: 8 Things That Get You Booked
+
+URL: https://speakerfolio.com/articles/what-hr-looks-for-on-a-wellbeing-speaker-website/
+Published: 2026-11-30 · Author: Saleh, Speakerfolio
+
+**HR looks for four things on a wellbeing speaker's website: a clear match to their audience and topic, proof that you are safe and credible, sessions that fit the slots they have, and an easy way to book. In practice that means a plain headline, your relevant qualifications, a short statement of what your sessions do and don't cover, session titles with lengths and takeaways, testimonials from HR or people leaders, a short video and a booking form. If those are easy to find in the first minute, you get the enquiry. If they aren't, HR moves on to the next name on the list.** This guide goes through each item from the HR side of the desk, with a checklist, wording you can copy and a page layout. If you need a site that covers all of it, Speakerfolio gives wellbeing speakers a free speaker website and a listing in its speaker directory.
+
+> **Key takeaways**
+> - HR is checking whether you are safe to recommend, not whether you are inspiring. Credentials and scope come first.
+> - Sessions need titles HR can paste into an all-staff email, with a length, a format and three takeaways.
+> - Testimonials from named HR and people leaders carry more weight than praise from attendees.
+> - A booking form that asks for date, audience size and format saves both sides a week of emails.
+
+## How HR actually checks a wellbeing speaker
+
+Picture Amira, the people partner at a 450-person insurance company. Her wellbeing committee has suggested three speakers for Mental Health Awareness Week. She has twenty minutes before her next meeting and one job: pick someone she can defend to her director.
+
+She opens three tabs. On the first site, the headline says "Igniting your inner light". There are no session titles, the testimonials are first names only, and the only contact option is an Instagram link. She closes it.
+
+The second site says "Workplace stress and sleep speaker, former NHS nurse". It lists three sessions with lengths, explains that sessions are educational and point people to the company's employee assistance programme, shows two testimonials from HR managers with their job titles, and has a booking form. She fills in the form before her meeting.
+
+That is the whole job your website does. It isn't there to move Amira emotionally. It is there to answer her questions quickly enough that you become the safe choice.
+
+Most HR checks follow the same order:
+
+| Question HR asks | Where they look on your site | What makes them stop looking |
+|---|---|---|
+| Is this person relevant to us? | Headline and first screen | A vague headline or no mention of workplaces |
+| Are they qualified and safe? | About section, credentials, scope statement | No qualifications, or clinical claims without them |
+| Will the session fit our day? | Sessions or talks page | One "signature keynote" with no length or format |
+| Will our people like it? | Video and testimonials | No video, anonymous praise |
+| Can I book them easily? | Contact or booking section | Only a social media link or a generic email |
+
+## What HR types into Google before they find you
+
+HR rarely searches for your name first. They search for a topic and a format, then check the speakers that come up. The words they use are worth matching on your site.
+
+| What HR searches | What your site needs to show |
+|---|---|
+| "wellbeing speaker for staff" | "Workplace" or "staff" in your headline |
+| "mental health awareness week speaker" | A session built for that week, and the dates you're available |
+| "stress management talk for employees" | A session with "stress" in the title and a clear length |
+| "menopause in the workplace speaker" | A dedicated session and your relevant background |
+| "virtual wellbeing session" | "Online" as a format, with the platforms you use |
+| "lunch and learn wellbeing topics" | A 30 to 45-minute version of your sessions |
+| "wellbeing speaker [city]" | Your location and how far you travel |
+
+If you also want to understand how wellness days are planned and booked, our guide on how [wellbeing speakers get booked for corporate wellness days](https://speakerfolio.com/articles/wellbeing-speakers-corporate-wellness-days/) covers the calendar, the pitch and the discovery call. This article focuses on the website itself.
+
+## 1. A headline that says who you help and how
+
+The first screen of your site has one job: to tell HR they are in the right place. Use plain words they would use themselves.
+
+| Weak headline | Strong headline |
+|---|---|
+| "Empowering minds, transforming lives" | "Mental health speaker for workplaces" |
+| "Find your balance" | "Stress and burnout talks for busy teams" |
+| "Wellness warrior" | "Sleep and shift-work speaker, former ICU nurse" |
+| "Live your best life" | "Menopause at work: talks and manager training" |
+
+Under the headline, add one line with your formats and audience, such as "Keynotes, workshops and lunch-and-learns for HR teams, in person across the UK and online." Then put a "Book a session" button where HR can see it without scrolling.
+
+## 2. Credentials that matter in wellbeing
+
+This is where wellbeing differs from most speaking topics. HR is sending you in front of people who may be struggling. They need to know you are qualified to talk about it, and that you know the limits of what a talk can do.
+
+Show the credentials that are relevant to your topics, in plain language:
+
+- Clinical or health backgrounds: nurse, doctor, psychologist, counsellor, physiotherapist, dietitian
+- Recognised training: Mental Health First Aid instructor, accredited coach, qualified fitness or nutrition professional
+- Workplace experience: HR, occupational health, management roles
+- Lived experience, if it is part of your talk and you're comfortable sharing it
+
+Put the most relevant credential in your headline or the line under it, and the full list in your About section. If a credential needs explaining, explain it in one line: "Accredited by the British Psychological Society" means more to HR than an acronym.
+
+Don't stretch. If you are a coach, say coach. HR teams often check, and a credential that turns out to be overstated ends the conversation.
+
+## 3. A scope statement
+
+A scope statement is one or two sentences that say what your sessions are and what they are not. It reassures HR, health and safety leads and anyone worried about duty of care.
+
+Here are three versions you can adapt:
+
+> "My sessions are educational and practical. They don't replace medical or psychological care, and I always point people to your employee assistance programme, occupational health or a GP for individual support."
+
+> "This is a workshop about habits and conversations, not therapy. I'll share where your people can get confidential help, and I'm happy to include your company's own support services in the session."
+
+> "As a former nurse I talk about how stress affects the body, but I don't diagnose or give individual medical advice during or after sessions."
+
+Place it near your sessions, not hidden at the bottom of the page. HR should find it while they are deciding.
+
+It also helps to say how you handle sensitive moments, for example: "If a participant becomes distressed, I pause, offer a break and make sure they know where to get support. I'll agree the details with you before the day."
+
+## 4. Sessions HR can drop straight into a schedule
+
+HR is filling slots: a 45-minute opening, a lunchtime drop-in, an afternoon workshop for managers. Show them sessions that fit.
+
+For each session, include:
+
+1. **A plain title** that says the topic and the benefit
+2. **One line** on what it covers
+3. **Format and length**: keynote, workshop, lunch-and-learn, manager session, virtual
+4. **Who it's for**: all staff, managers, shift workers, a specific group
+5. **Three takeaways**: what people will be able to do afterwards
+6. **Delivery options**: in person, online, hybrid, recorded
+
+Here's an example from a fictional speaker, Dr Hannah Reid, a former GP who speaks on stress and sleep:
+
+> **Tired Isn't a Personality: Sleep for Busy People**
+> A practical session on why sleep slips when work gets busy, and the small changes that help most.
+> **Format:** Lunch-and-learn, 40 minutes, in person or online
+> **For:** All staff, including shift workers
+> **Takeaways:**
+> - Understand what's normal and what isn't
+> - Build a 15-minute wind-down that works on a weeknight
+> - Know when to talk to a GP or your company's support services
+
+Three sessions is usually enough: one for all staff, one for managers and one short or virtual option. More than five starts to feel like a menu HR has to decipher.
+
+| Session type | Typical length | Why HR wants it |
+|---|---|---|
+| All-staff talk | 30 to 60 min | Opens a wellbeing week or day |
+| Workshop | 60 to 120 min | Smaller groups, practical skills |
+| Lunch-and-learn | 30 to 45 min | Easy to attend, low disruption |
+| Manager session | 90 to 180 min | Builds manager confidence with wellbeing conversations |
+| Virtual or recorded | 30 to 60 min | Reaches remote, hybrid and night-shift staff |
+
+## 5. Testimonials from the people who book
+
+Praise from attendees is nice. Praise from someone in HR's own position is what helps them decide. Aim for two or three testimonials from HR managers, people partners, wellbeing leads or managers, with names, job titles and the type of organisation.
+
+| Weak testimonial | Strong testimonial |
+|---|---|
+| "Amazing session!" (Sarah) | "Staff were still talking about the session a week later, and our EAP enquiries went up that month." Lena Morris, People Partner, a 300-person logistics company |
+| "So inspiring." (Anonymous) | "Hannah handled a sensitive topic with real care and kept it practical. Easy to work with from the first call." Daniel Okoro, HR Manager, a regional housing association |
+
+If a client won't let you use their company name, describe the organisation instead: "Wellbeing Lead, a 2,000-employee university". That is still useful.
+
+The best time to ask is straight after the session, while the sponsor is pleased. Our guide on how to [ask for testimonials](https://speakerfolio.com/articles/ask-for-testimonials-the-right-way-right-after-the-event/) includes short request messages you can send.
+
+## 6. A short video of you with a real audience
+
+HR wants to see how you come across. Will you hold a room of warehouse staff? Will a senior leadership team take you seriously? Will you handle a heavy topic gently?
+
+A two to three-minute clip does more than a polished trailer. Show:
+
+- You speaking to a real audience, ideally in a workplace setting
+- A moment where you explain something practical
+- Your tone with a sensitive topic
+
+If you don't have event footage, record a short talk to camera explaining one idea from a session. Good sound matters more than perfect video. Add a caption under it such as "From a stress session for a 200-person engineering firm".
+
+## 7. Practical details HR needs to plan
+
+These are the questions HR will email you about if your site doesn't answer them. Answering them up front makes you look organised.
+
+- **Formats:** in person, online (Teams, Zoom, Google Meet), hybrid, recorded
+- **Location and travel:** where you're based and how far you travel
+- **Group sizes:** the largest and smallest groups you work with
+- **Accessibility:** captions on virtual sessions, slides shared in advance, step-free access needs
+- **What's included:** a preparation call, a resource sheet for staff, a recording licence
+- **Fees:** a starting price, a range or "fees on request", plus what changes the price
+
+On fees, you don't have to publish a number. But "packages from £800" or "fees on request, depending on length and format" helps HR check whether you fit their budget before they spend time on a call.
+
+## 8. A booking form that does the work
+
+The last step should take HR less than two minutes. A form beats a plain email address because it asks for the details you need to reply properly.
+
+**Ask for:**
+
+| Field | Example |
+|---|---|
+| Name and job title | Amira Shah, People Partner |
+| Organisation | Brightwell Insurance |
+| Event date or week | Week of 11 May 2027 |
+| Audience and size | 120 office staff, some remote |
+| Format | In person with an online link |
+| Topic or session | Stress, or "Running on Empty" |
+| Budget range (optional) | £1,000 to £1,500 |
+| Anything else | Our EAP is run by Lumen Care |
+
+Reply within one working day. HR often contacts two or three speakers at once, and the first useful reply usually wins.
+
+## What a wellbeing speaker homepage should look like
+
+Put the sections in the order HR asks their questions.
+
+| Order | Section | What it answers |
+|---|---|---|
+| 1 | Headline, one-line summary, book button | Am I in the right place? |
+| 2 | Logos or organisation types you've worked with | Have others like us trusted them? |
+| 3 | Sessions with formats and takeaways | Will it fit our day? |
+| 4 | Scope statement | Is this safe? |
+| 5 | Video | How do they come across? |
+| 6 | About and credentials | Are they qualified? |
+| 7 | Testimonials from HR and people leaders | Did it work for others? |
+| 8 | Practical details and FAQ | Can we make this work? |
+| 9 | Booking form | How do I book? |
+
+For more general advice on structure, see [what every speaker website needs](https://speakerfolio.com/articles/what-every-speaker-website-needs/).
+
+## Red flags that make HR close the tab
+
+| Red flag | Why HR worries | What to do instead |
+|---|---|---|
+| Promises to "cure" burnout or anxiety | Sounds unsafe and unrealistic | Describe modest, practical outcomes |
+| No qualifications listed | Can't justify you internally | List your relevant training and background |
+| Only a social media link to contact you | Feels informal and slow | Add a booking form and a work email |
+| No mention of workplaces | You may be a retreat or private-client coach | Say "for workplaces" and show company proof |
+| Sales pitch for private coaching or products in the talk | HR doesn't want staff sold to | State that sessions are free of selling |
+| An out-of-date site | Makes HR unsure you're active | Show recent sessions and current dates |
+
+The selling point deserves a note. If you offer private coaching or sell a course, that's fine, but HR will want to know your company session won't turn into a sales pitch. A simple line helps: "Company sessions never include sales offers. Staff receive a free resource sheet."
+
+## Copyable checklist
+
+Run your site against this list. If you can tick every item, you've made HR's job easy.
+
+- [ ] Headline says who you help, in workplace words
+- [ ] Formats and audience in one line under the headline
+- [ ] "Book a session" button on the first screen
+- [ ] Relevant credentials, explained in plain language
+- [ ] A scope statement near your sessions
+- [ ] Two to five sessions with title, length, format, audience and three takeaways
+- [ ] A virtual or recorded option
+- [ ] Two or three testimonials from named HR or people leaders
+- [ ] A two to three-minute video with a real audience
+- [ ] Location, travel, group sizes and accessibility
+- [ ] Fees, a range or "fees on request" with what affects the price
+- [ ] A booking form asking for date, audience size and format
+- [ ] A short bio and headshot HR can download for internal emails
+
+## How Speakerfolio helps wellbeing speakers get booked
+
+A Speakerfolio site is built around the sections HR looks for, so you don't have to design a page from scratch.
+
+- **A free speaker website.** You get a professional site on your own Speakerfolio address with your sessions, credentials, scope statement, video, testimonials, bio and a booking form that sends enquiries straight to your email. Pick one of our [speaker website templates](https://speakerfolio.com/templates/) and we set it up for you.
+- **A listing in the speaker directory.** HR and event planners can find you in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/) under health and wellbeing, and contact you directly, with no agency taking a cut.
+- **Premium when you're ready.** For $100 a year, Premium gives you a custom design on your own domain with as many pages as you need, such as separate pages for each session or for manager training, with hosting and updates included.
+
+A good website won't guarantee a booking, but it removes the reasons HR has to say no. To get started, request your [free speaker website](https://speakerfolio.com/contact/#start).
+
+## Frequently asked questions
+
+### What does HR look for on a wellbeing speaker's website?
+
+A clear headline that shows you work with workplaces, relevant credentials, a scope statement about what your sessions cover, sessions with lengths and takeaways, testimonials from HR or people leaders, a short video and an easy booking form.
+
+### Why does a wellbeing speaker need a scope statement?
+
+Because HR has a duty of care to staff. A short statement that your sessions are educational, don't replace professional care and point people to support such as the employee assistance programme reassures HR and health and safety leads that you understand the limits of a talk.
+
+### What credentials should a wellbeing speaker show?
+
+Show the ones relevant to your topics, such as nursing, medicine, psychology, counselling, Mental Health First Aid instructor training, accredited coaching or fitness and nutrition qualifications. Explain each in plain words and don't overstate them.
+
+### Should a wellbeing speaker list fees on their website?
+
+It helps, but it isn't required. A starting price, a range or "fees on request" with a note on what changes the price lets HR check budget fit before they contact you.
+
+### What testimonials work best for wellbeing speakers?
+
+Testimonials from HR managers, people partners, wellbeing leads and managers, with their names, job titles and the type of organisation. They carry more weight with HR than anonymous praise from attendees.
+
+### Do wellbeing speakers need a video on their website?
+
+Yes, if possible. A two to three-minute clip of you speaking to a real audience shows HR your tone, how you handle sensitive topics and whether you'll suit their staff.
+
+### What should a wellbeing speaker booking form ask?
+
+Name and job title, organisation, event date, audience size, format (in person, online or hybrid), the session or topic, an optional budget range and any extra details such as the company's employee assistance programme.
+
+## Make your website the safe choice
+
+HR doesn't book the most impressive wellbeing speaker. They book the one they can recommend with confidence. Put your relevant credentials, a clear scope statement, sessions that fit the day, proof from HR and a simple booking form where they can find them in the first minute. When you're ready for a site that covers all of it, get your [free speaker website](https://speakerfolio.com/contact/#start) on Speakerfolio.
+
+---
+
 # Storytelling for Leaders: 7 Lessons from Karen Eber's TED Talk on How the Brain Responds to Stories
 
 URL: https://speakerfolio.com/articles/storytelling-for-leaders-karen-eber/
