@@ -729,6 +729,40 @@ export const SEEDS = [
     links: { website: 'https://jamesgorry.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/jamesgorry' },
     bookingEmail: 'james@jamesgorry.ie',
     published: true, featured: false, consent: true, consentNote: 'Requested a free listing and website on speakerfolio.com via Saleh, 28 Nov 2026'
+  },
+  {
+    name: 'Karen Eber',
+    slug: 'karen-eber',
+    photo: '/assets/seed/karen-eber.webp',
+    headline: 'Storytelling keynote speaker, TED speaker and author of The Perfect Story. Former Head of Culture and Chief Learning Officer at GE',
+    speakerType: 'Keynote speaker and author',
+    topics: ['Communication', 'Leadership', 'HR and culture'],
+    formats: ['Keynote', 'Workshop', 'Virtual'],
+    location: 'United States',
+    languages: 'English',
+    travel: '',
+    audience: 'Leaders, leadership teams and companies working on communication, change and culture',
+    fee: '',
+    shortBio: 'Karen Eber is an author, TED and keynote speaker and CEO of Eber Leadership Group. She helps leaders turn complex ideas into messages people understand, remember and act on, through storytelling and storytelling with data.',
+    bio: 'Karen Eber is an author, keynote speaker and the CEO and Chief Storyteller of Eber Leadership Group. She helps leaders turn complex ideas into messages people understand, remember and act on.\nShe was Head of Culture and Chief Learning Officer at General Electric and Head of Leadership Development at Deloitte. Her book, The Perfect Story: How to Tell Stories That Inform, Influence, and Inspire (Harper Horizon, 2023), explains how to apply the science of storytelling, including stories with data. Her TEDxPurdueU talk, How your brain responds to stories and why they\'re crucial for leaders, has been played more than 2.2 million times on TED.com.\nShe speaks and leads workshops on storytelling, storytelling with data, leading through change, leadership communication and organizational culture.',
+    talks: [
+      { title: 'Telling Stories that Inform, Influence, and Inspire', format: 'Keynote', length: '',
+        summary: 'The science of storytelling and how leaders can use it to make ideas memorable and move people to act.',
+        takeaways: ['What happens in the brain during a story', 'Context, conflict and outcome', 'Finding stories in everyday work'] },
+      { title: 'Telling Stories with Data: From Insights to Impact', format: 'Keynote', length: '',
+        summary: 'How to pair data with story so numbers lead to decisions instead of being forgotten.',
+        takeaways: ['Data never speaks for itself', 'Stories about the data vs parallel stories', 'Start with think, feel and do'] },
+      { title: 'What Story Does Your Culture Tell?', format: 'Workshop', length: '',
+        summary: 'Using storytelling to understand, shape and communicate organizational culture.',
+        takeaways: ['Stories that show what you value', 'Culture through everyday moments', 'Leading through change'] }
+    ],
+    events: [],
+    quotes: [],
+    video: 'https://youtu.be/uJfGby1C3C4',
+    videoTitle: 'How your brain responds to stories, and why they\'re crucial for leaders (TEDxPurdueU)',
+    links: { website: 'https://www.kareneber.com/', x: 'https://twitter.com/KarenEber1' },
+    bookingEmail: '',
+    published: false, featured: false, consent: false, consentNote: ''
   }
 ];
 
