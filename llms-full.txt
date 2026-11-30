@@ -4,6 +4,263 @@
 
 ---
 
+# How to Turn Podcast Episodes into a Speaker Reel: 9 Steps from Interview to Bookings
+
+URL: https://speakerfolio.com/articles/podcast-episodes-to-speaker-reel/
+Published: 2026-11-30 · Author: Saleh, Speakerfolio
+
+**You can turn podcast episodes into a speaker reel by pulling three to six short moments where you explain one idea clearly, cutting them into a 60 to 120-second video, and adding captions and a title card that say what you speak about. Video podcasts give you footage straight away. Audio-only episodes still work as a captioned audiogram, or as audio laid over photos of you speaking. Put the finished reel on your speaker website and send planners to it, and get the host's permission before you use clips from someone else's show.** This guide walks through choosing episodes, finding the right moments, editing, captions and where to publish, with a timestamp log template and a script for asking hosts. If you need a home for the finished reel, Speakerfolio gives speakers a free speaker website with a video section and a listing in its speaker directory.
+
+> **Key takeaways**
+> - A podcast reel shows planners how you think and explain, which is half of what they want from stage footage.
+> - Pick moments where you make one point in under 30 seconds, ideally with a story or a strong line.
+> - Captions are essential: many people watch with the sound off.
+> - Label it honestly as podcast clips, and add stage footage as soon as you have some.
+
+## Why podcast clips can work as a speaker reel
+
+Picture Leila Haddad, a negotiation trainer with no professional stage footage. She has been a guest on nine business podcasts in two years, and four of those were filmed. In those recordings she tells the same story she uses on stage, about losing a deal by talking too much, and gives three crisp tips that always get a reaction.
+
+That material does a lot of what a speaker reel needs to do. A planner watching it can judge:
+
+- **Whether you're clear.** Can you explain an idea in plain words?
+- **Whether you're engaging.** Do you tell stories, use examples, show energy?
+- **Whether you fit their audience.** Do you sound like someone their people would listen to?
+- **Whether you can think on your feet.** Interviews show you answering questions live.
+
+What a podcast reel can't show is how you handle a big room, move on a stage or work with slides. Be honest about that, and treat the podcast reel as a strong start rather than the finished article. Our guide to [making a two-minute speaker reel](https://speakerfolio.com/articles/make-a-two-minute-speaker-reel-from-footage-you-already-have/) covers combining stage, webinar and phone footage once you have it.
+
+## What event planners search for, and what your reel should answer
+
+| What planners search or ask | What your reel needs to show |
+|---|---|
+| "keynote speaker video" | A short clip they can watch in under two minutes |
+| "speaker demo reel [topic]" | Your topic named on screen in the first few seconds |
+| "virtual speaker for team event" | That you're clear and natural on camera |
+| "engaging speaker for conference" | A story, a laugh or a strong line, early |
+| "speaker on [topic] examples" | One clear idea per clip, not rambling answers |
+
+## Step 1: Gather every episode you've appeared on
+
+Start with a list. Search your name on Apple Podcasts, Spotify and YouTube, check your email for "your episode is live" messages, and ask past hosts if you've lost track.
+
+Record each episode in a simple log:
+
+| Show | Episode title | Date | Video? | Topic | Host contact | Permission? |
+|---|---|---|---|---|---|---|
+| The Deal Room | Why talking less wins deals | Mar 2026 | Yes | Negotiation | host@dealroompod.com | Asked |
+| Small Biz Weekly | Pricing without fear | Nov 2025 | No | Pricing | Via LinkedIn | Yes |
+| Growth Talk | Hard conversations at work | Jul 2025 | Yes | Communication | producer@growthtalk.fm | Not yet |
+
+Then rank them. Video episodes come first. After that, pick the episodes on your main speaking topic, then the ones with the best sound.
+
+## Step 2: Get permission before you use another show's clips
+
+A podcast episode belongs to the show that made it, even though you're the guest. Most hosts are happy for guests to share short clips, because it promotes their show too, but ask first and keep the reply.
+
+Here's a short message you can send:
+
+> Hi Marcus, thanks again for having me on The Deal Room in March. I'm putting together a short speaker reel and would love to use two clips from our episode, about 30 seconds each. I'll credit the show on screen and link to the full episode on my website. Would that be OK? Happy to send you the cut before it goes live.
+
+A few practical points:
+
+- **Ask for the original files.** Many producers will send the full-quality video or separate audio tracks, which look and sound far better than a screen recording of YouTube.
+- **Credit the show.** A small "From The Deal Room podcast" caption is fair and makes the clip more credible.
+- **Respect a no.** If a host declines, leave that episode out. You will usually have others.
+
+If you host your own podcast, you own the recordings, but if a guest appears in a clip you use, ask them too.
+
+## Step 3: Find the moments worth clipping
+
+Most of an interview is warm-up, follow-up questions and small talk. You're looking for the few moments where you sound like a speaker.
+
+**What makes a good clip:**
+
+- You make one point, start to finish, in 15 to 40 seconds
+- It opens strongly, with a story, a surprising fact or a bold line
+- It makes sense without the host's question
+- Your energy is up and your words are clear
+- It's on the topic you want to be booked for
+
+**What to skip:**
+
+- Long answers that need the question for context
+- Moments where you and the host talk over each other
+- Jokes that only work for the show's regular listeners
+- Anything about a topic you don't speak on
+
+The fastest way to find moments is with a transcript. Most podcast hosts and many editing apps generate one. Read through it, highlight the paragraphs that read like a mini talk, and note the timestamps.
+
+| Clip | Episode | Start | End | Type | Notes |
+|---|---|---|---|---|---|
+| 1 | The Deal Room | 12:40 | 13:15 | Story | Lost-deal story, strong ending |
+| 2 | The Deal Room | 24:05 | 24:30 | Tip | "Silence is a negotiating tool" |
+| 3 | Growth Talk | 08:10 | 08:45 | Big idea | Why hard conversations get easier |
+| 4 | Small Biz Weekly | 31:20 | 31:40 | Strong line | Audio only, use as audiogram |
+
+Pull more clips than you need. Eight to ten candidates usually give you the best four or five.
+
+## Step 4: Choose the format for your reel
+
+Your episodes decide what you can make. Here are the main options.
+
+| Format | When to use it | How it looks |
+|---|---|---|
+| Video podcast clips | You have filmed episodes | You on camera, studio or remote setup |
+| Audiogram | Audio-only episodes | A still photo, a waveform and big captions |
+| Audio over photos | Audio only, but you have event photos | Your voice over photos of you speaking |
+| Mixed reel | Some video, some audio | Video clips, with one audiogram moment |
+| Vertical clips | For social media and LinkedIn | 9:16 versions of the same moments |
+
+For a speaker reel aimed at planners, video podcast clips are strongest. If you only have audio, an audiogram with big, clear captions is far better than nothing, and photos of you on stage make it feel more like speaking.
+
+## Step 5: Structure the reel
+
+Keep it between 60 and 120 seconds. Planners are busy, and they'll decide in the first 20 seconds whether to keep watching.
+
+Here's a structure that works:
+
+| Time | Section | What goes in it |
+|---|---|---|
+| 0:00 to 0:05 | Title card | Your name, your topic in a few words, e.g. "Leila Haddad, negotiation speaker" |
+| 0:05 to 0:35 | Strongest clip | Your best story or line, the one most likely to make someone keep watching |
+| 0:35 to 1:20 | Two or three short clips | Different points, each 15 to 25 seconds, showing range |
+| 1:20 to 1:35 | Proof | Show logos, a short testimonial line or "As heard on" with show names |
+| 1:35 to 1:45 | End card | Your website and "Book me for your next event" |
+
+Put your strongest clip first, not last. Many people never reach the end.
+
+## Step 6: Edit it so it doesn't look like a podcast
+
+A raw podcast clip, with you looking sideways at a host, two webcam boxes and a "subscribe" overlay, reads as a podcast, not a speaker reel. Small edits fix most of that.
+
+- **Crop to you.** If the video shows two people side by side, crop to your frame. If you're looking off camera at the host, that's fine; it looks natural as long as you're the focus.
+- **Cut the questions.** Remove the host's questions and your "um, great question". Start each clip on your first strong word.
+- **Trim the pauses.** Tighten gaps and false starts, but don't cut so hard that you sound robotic.
+- **Even out the sound.** Make every clip roughly the same volume. Many editors have a one-click audio cleanup that removes background hiss.
+- **Add a light music bed.** Quiet music under the title and end cards ties different shows together. Keep it low, or leave it off under speech.
+- **Use simple transitions.** A straight cut or a short fade. No spins or wipes.
+- **Keep the show's branding small.** Remove the show's own intro and end screens, and credit it with a small caption instead.
+
+You don't need expensive software. Free and low-cost editors such as CapCut, Descript, Canva and iMovie can all crop, cut, add captions and export. Descript is handy for podcast material because you edit the video by editing its transcript.
+
+## Step 7: Add captions and on-screen text
+
+Captions matter more for a podcast reel than for stage footage, because there's less to look at. Many people also watch with the sound off on LinkedIn and on phones.
+
+**Captions that work:**
+
+- Large, high-contrast text in the lower third
+- Two lines at most at a time
+- Your key phrase highlighted in your brand colour
+- Checked by hand: automatic captions often get names and terms wrong
+
+**On-screen text to add:**
+
+- Your name and topic on the title card
+- A small "From [show name] podcast" credit on each clip
+- One short line per clip naming the idea, such as "Why silence wins negotiations"
+- Your website on the end card
+
+If you speak a second language and some clips are in it, add English subtitles so every planner can follow.
+
+## Step 8: Export versions for each place you'll use it
+
+One edit, several exports. This saves you redoing work later.
+
+| Version | Size | Length | Where it goes |
+|---|---|---|---|
+| Main reel | 16:9, 1920×1080 | 60 to 120 sec | Speaker website, YouTube, emails to planners |
+| Square cut | 1:1, 1080×1080 | 30 to 60 sec | LinkedIn feed, speaker directory profiles |
+| Vertical clips | 9:16, 1080×1920 | 15 to 45 sec each | LinkedIn, Instagram Reels, TikTok, YouTube Shorts |
+| Single best clip | 16:9 | 20 to 40 sec | Pitch emails and one-sheets as a link |
+
+Upload the main reel to YouTube or Vimeo, and embed it from there. That keeps your website fast and gives you a link you can paste anywhere.
+
+## Step 9: Put the reel where planners will see it
+
+A reel nobody watches doesn't book you anything. Place it where planners already look.
+
+- **Your speaker website.** Put it near the top of your homepage and again on your talks or booking page. Add one line underneath, such as "Clips from recent podcast interviews on negotiation and pricing".
+- **Your speaker directory profile.** Many directories have a video field. Use your main reel there.
+- **Pitch emails.** Link the single best clip in your first email, and the full reel in your follow-up.
+- **LinkedIn.** Feature the reel at the top of your profile, and post the vertical clips over a few weeks.
+- **Your one-sheet.** Add a short link or QR code to the reel.
+
+If you want to use your podcast appearances more widely to win talks, our guide on how [podcasters can get paid speaking gigs](https://speakerfolio.com/articles/how-podcasters-can-get-paid-speaking-gigs/) covers pitching, pricing and turning listeners into bookings.
+
+## Common mistakes to avoid
+
+| Mistake | Why it hurts | What to do instead |
+|---|---|---|
+| Using clips without asking the host | Damages relationships and can get the video taken down | Ask first and credit the show |
+| A five-minute reel | Planners stop watching | Keep it to 60 to 120 seconds |
+| Starting with the show's intro | Wastes the first 10 seconds | Open with your title card and best clip |
+| No captions | Many people watch with the sound off | Add large, checked captions |
+| Clips that need the host's question | Confuses viewers | Choose answers that stand alone |
+| Calling it stage footage | Misleads planners | Label it as podcast clips |
+| Mixed sound levels | Feels amateur | Even out the audio before export |
+
+## Pre-publish checklist
+
+- [ ] Permission from each show you've used, saved
+- [ ] 60 to 120 seconds long
+- [ ] Your name and topic on screen in the first 5 seconds
+- [ ] Strongest clip first
+- [ ] Each clip makes sense on its own
+- [ ] Captions checked by hand
+- [ ] Each show credited on screen
+- [ ] Even sound across clips
+- [ ] End card with your website
+- [ ] Main, square and vertical versions exported
+- [ ] Uploaded to YouTube or Vimeo and embedded on your website
+
+## How Speakerfolio helps you use your speaker reel
+
+A reel works best when it sits beside everything else a planner needs: your talks, testimonials, bio and a way to book. Speakerfolio gives you that page.
+
+- **A free speaker website.** Your site on your own Speakerfolio address has a video section for your reel, plus your talks, podcast appearances, testimonials and a booking form that sends enquiries straight to your email. Choose from our [speaker website templates](https://speakerfolio.com/templates/) and we set it up for you.
+- **A listing in the speaker directory.** Event planners browsing the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/) by topic can find you, watch your reel and contact you directly, with no booking fee.
+- **Premium when you grow.** For $100 a year, Premium gives you a custom design on your own domain with as many pages as you need, such as a separate media page for every podcast appearance, with hosting and updates included.
+
+A reel won't guarantee bookings, but it makes it much easier for a planner to say yes. To get a page for yours, request your [free speaker website](https://speakerfolio.com/contact/#start).
+
+## Frequently asked questions
+
+### Can I use podcast episodes as a speaker reel?
+
+Yes. Clips from podcast interviews show how clearly you explain ideas and how engaging you are, which is much of what planners want to see. Pick short moments that stand alone, add captions, label them as podcast clips and add stage footage when you have it.
+
+### Do I need permission to use clips from a podcast I was a guest on?
+
+Ask the host or producer first. The episode belongs to the show, and most hosts are happy for guests to share short clips with credit. Keep their reply, and ask for the original files for better quality.
+
+### How long should a speaker reel be?
+
+Between 60 and 120 seconds for the main reel. Planners decide quickly, so put your name, your topic and your strongest clip in the first 30 seconds.
+
+### Can I make a speaker reel from an audio-only podcast?
+
+Yes. Turn audio clips into audiograms, with a photo, a waveform and large captions, or lay the audio over photos of you speaking at events. Video is stronger, but a well-captioned audiogram still shows how you sound and think.
+
+### What software can I use to edit podcast clips into a reel?
+
+Free and low-cost editors such as CapCut, Descript, Canva and iMovie can crop, cut, caption and export. Descript is useful for podcast material because you can edit the video by editing its transcript.
+
+### Where should I put my speaker reel?
+
+Near the top of your speaker website, on your speaker directory profile, in pitch emails as a link, on your LinkedIn profile and on your one-sheet as a link or QR code.
+
+### Should my speaker reel include podcast clips and stage footage?
+
+When you have both, yes. Lead with stage footage if it's strong, then use podcast clips to show range and depth. Until then, a podcast reel labelled honestly is a solid start.
+
+## Turn your next episode into bookings
+
+The podcasts you've already done are full of moments that show planners exactly how you speak. Gather your episodes, ask the hosts, pick the moments where you make one clear point, and cut them into a short, captioned reel that opens strong. Then put it where planners look first. When you're ready for a page to hold it, get your [free speaker website](https://speakerfolio.com/contact/#start) on Speakerfolio.
+
+---
+
 # What HR Looks for on a Wellbeing Speaker's Website: 8 Things That Get You Booked
 
 URL: https://speakerfolio.com/articles/what-hr-looks-for-on-a-wellbeing-speaker-website/
