@@ -4,6 +4,363 @@
 
 ---
 
+# How to Show Training Results That HR Managers Trust: 9 Steps from Baseline to Case Study
+
+URL: https://speakerfolio.com/articles/show-training-results-hr-managers-trust/
+Published: 2026-11-30 · Author: Saleh, Speakerfolio
+
+**To show training results that HR managers trust, agree on what success looks like before the training starts, measure a baseline, and then report a small number of honest measures at four levels: how people reacted, what they learned, what they now do differently at work, and what changed for the business. Back each number with its source and how you collected it, add a short quote from a manager, and say plainly what the training did not cause. HR trusts results that are specific, modest and checkable far more than big claims.** This guide shows you how to plan the measures, collect the evidence, write a one-page results report and turn it into case studies for your website, with templates you can copy. If you need a professional place to show those results, Speakerfolio gives trainers a free speaker website and a listing in its speaker directory.
+
+> **Key takeaways**
+> - Agree the success measures and the baseline with HR before the first session. Results you invent afterwards look like spin.
+> - Report all four levels: reaction, learning, behaviour and business results. Most trainers stop at "they loved it".
+> - Show your working: where each number came from, the sample size and the time frame.
+> - Modest, specific claims build trust. "Average confidence rose from 5.2 to 7.9 across 34 managers" beats "transformed the team".
+
+## Why HR managers doubt most training results
+
+Picture Daniel, the L&D manager at a 600-person logistics firm. He's reviewing two proposals for a new-manager programme. Both trainers include a "results" page.
+
+The first says: "Our programme delivers a 312% ROI and transforms leadership culture. 98% of participants love it!" There's no client name, no date and no explanation of how 312% was calculated.
+
+The second says: "In a programme for 28 first-time managers at a 450-person manufacturer, we measured three things. Self-rated confidence in giving feedback rose from an average of 4.8 to 7.6 out of 10. In a skills check, 23 of 28 could apply the feedback model correctly, up from 6 at the start. Three months later, their line managers reported more regular one-to-ones in 19 of 28 cases. We didn't measure retention, as the timeline was too short." There's a quote from the HR director underneath.
+
+Daniel trusts the second one immediately. It isn't more impressive. It's more believable, because he can see what was measured, how, and what wasn't claimed.
+
+HR managers are cautious for good reasons:
+
+- **They've seen inflated claims before.** Big ROI figures with no method behind them are common.
+- **They have to justify the spend.** Their director will ask, "How do we know it worked?"
+- **They know training is one factor among many.** A sales team's revenue can rise because of a new product or a good quarter, not just your workshop.
+- **Happy-sheet scores feel thin.** "4.8 out of 5" tells them people enjoyed the day, not that anything changed.
+
+Your job is to give them evidence they can repeat to their boss without feeling exposed.
+
+## What HR managers search for and ask about results
+
+| What HR searches or asks | What they want to see from you |
+|---|---|
+| "how to measure training effectiveness" | A clear method, ideally one they recognise |
+| "training ROI examples" | Honest numbers with the calculation shown |
+| "Kirkpatrick model training evaluation" | Results reported at each level |
+| "leadership training results case study" | A real example with context, measures and outcomes |
+| "how to prove training impact to leadership" | A short report they can forward |
+| "trainer testimonials HR" | Quotes from HR and managers, with names and roles |
+
+## The four levels HR managers recognise
+
+Many HR and L&D teams use the Kirkpatrick Model, a widely used framework for evaluating training. It has four levels, and using its language makes your results easier for HR to read and trust.
+
+| Level | What it measures | Example evidence | How much HR trusts it alone |
+|---|---|---|---|
+| 1. Reaction | Did people find it useful and relevant? | Post-session survey, relevance score, comments | Low: it shows satisfaction, not change |
+| 2. Learning | Did they gain the knowledge or skill? | Before-and-after quiz, skills check, role-play scores | Medium |
+| 3. Behaviour | Are they doing things differently at work? | Manager observations, follow-up survey, work samples | High |
+| 4. Results | Did something change for the business? | Team metrics, sales figures, errors, complaints, turnover | Highest, if the link is credible |
+
+Some trainers add a fifth level, return on investment, from the Phillips ROI Methodology. That compares the money value of the results with the cost of the training. It's powerful when done carefully, but it needs good data and conservative assumptions. A weak ROI figure does more harm than none at all.
+
+You don't need all five levels for every job. A one-hour keynote might only report reaction and a simple learning check. A three-month leadership programme should reach behaviour and, where possible, results.
+
+## Step 1: Agree what success looks like before you start
+
+The single biggest step towards trusted results happens before the training: agreeing with HR what "it worked" will mean.
+
+Ask these questions in your discovery call:
+
+1. What problem made you look for this training now?
+2. If it works, what will people be doing differently in three months?
+3. What would you, or your director, see or measure that shows that?
+4. What data do you already have that we could use: surveys, KPIs, HR reports?
+5. Who can observe the change: line managers, customers, the participants themselves?
+6. When should we check in, and who will collect the follow-up data?
+
+Then write the answers into your proposal as a short results plan:
+
+> **Goal:** First-time managers hold regular, useful one-to-ones and give feedback early.
+> **We'll measure:**
+> - Reaction: relevance score at the end of each session
+> - Learning: a short skills check on the feedback model, before and after
+> - Behaviour: line-manager survey at 8 weeks on one-to-one frequency and quality
+> - Results: team engagement scores on the "my manager gives useful feedback" question, compared with the last survey
+> **Data owners:** Trainer collects levels 1 and 2; HR shares the level 3 survey results and engagement data.
+
+When results are planned up front, HR has already agreed they matter. You're not presenting surprises. You're reporting against a plan they helped write.
+
+## Step 2: Take a baseline
+
+A number only means something next to a starting point. "Confidence 7.9 out of 10" is weak. "Up from 5.2 before the programme" is strong.
+
+Baselines you can collect easily:
+
+| What you'll report | Baseline to collect | When |
+|---|---|---|
+| Confidence in a skill | Self-rating 1 to 10 | At the start of session 1, or in a pre-survey |
+| Knowledge | Short quiz or scenario questions | Before the first session |
+| Skill | Role-play or work sample, scored against a simple rubric | First session |
+| Behaviour | Manager rating of how often the person does the behaviour | Before training, from their manager |
+| Business metric | The team's current figure, e.g. complaints per month | The three months before training |
+
+Keep pre-surveys short: five questions or fewer. Long forms reduce responses and annoy busy people.
+
+## Step 3: Measure reaction, but go beyond "did you enjoy it?"
+
+Reaction data is the easiest to collect, so make it useful. Instead of "How would you rate today's session?", ask questions that predict whether people will use what they learned.
+
+**Better end-of-session questions:**
+
+- How relevant was today's content to your role? (1 to 10)
+- How confident are you that you'll use [skill] in the next two weeks? (1 to 10)
+- What's one thing you'll do differently this week?
+- What got in the way of learning today, if anything?
+
+The open question, "What's one thing you'll do differently?", gives you specific, quotable commitments. It also gives you something to follow up on later.
+
+Report reaction honestly. If 3 people out of 30 found the session less relevant, say so and say what you'll adjust. A perfect score looks less believable than a strong one with a clear note.
+
+## Step 4: Show what people actually learned
+
+Learning is where many trainers have the easiest wins and use them least. A simple before-and-after check shows that knowledge or skill moved.
+
+| Method | What it shows | Effort |
+|---|---|---|
+| Five-question quiz before and after | Knowledge gain | Low |
+| Scenario questions ("What would you say if…") | Applied understanding | Low to medium |
+| Scored role-play against a rubric | Skill level | Medium |
+| Work sample (a real email, presentation or plan) before and after | Skill in real work | Medium to high |
+
+Here's a simple rubric for a feedback-skills role-play:
+
+| Criterion | 1 = Not yet | 2 = Partly | 3 = Yes |
+|---|---|---|---|
+| Describes the specific behaviour | | | |
+| Explains the impact | | | |
+| Asks for the other person's view | | | |
+| Agrees a clear next step | | | |
+
+Score each person out of 12 at the start and end. Report the average and the number who reached a set standard, for example, "21 of 26 scored 10 or more at the end, up from 4."
+
+## Step 5: Prove behaviour change at work
+
+Behaviour is the level HR cares about most and trainers measure least. It's also where your results become hard to argue with.
+
+**Ways to collect behaviour evidence:**
+
+- **Line-manager follow-up survey** at 6 to 12 weeks: three or four questions about how often the participant now does the target behaviours.
+- **Participant self-report** with examples: "Describe one time in the last month you used the feedback model. What happened?"
+- **Observation:** a manager or HR business partner observes a meeting or call using a short checklist.
+- **Work artefacts:** one-to-one notes, proposals, recorded sales calls, scored against your rubric.
+- **Systems data:** completed one-to-ones logged in the HR system, CRM activity, quality checks.
+
+A short line-manager survey you can copy:
+
+> Thinking about Priya over the last six weeks, compared with before the programme:
+> 1. How often does she hold one-to-ones with her team? (Less / Same / More)
+> 2. How often does she give feedback soon after an issue? (Less / Same / More)
+> 3. How confident does she seem in difficult conversations? (Less / Same / More)
+> 4. Can you give one example of a change you've noticed?
+
+Report the results as counts, not just percentages, so HR can see the sample: "Line managers reported more frequent one-to-ones for 19 of 28 participants; the same for 8; fewer for 1."
+
+## Step 6: Link to business results carefully
+
+Business results are the most persuasive evidence, and the easiest to overclaim. A sales team's revenue, a call centre's complaint numbers or a department's staff turnover move for many reasons.
+
+Trusted business results follow a few rules:
+
+| Do | Don't |
+|---|---|
+| Choose a metric linked directly to the behaviour you trained | Claim credit for company-wide revenue |
+| Compare with a baseline over a similar period | Compare a busy month with a quiet one |
+| Use a comparison group if possible, such as a team that wasn't trained yet | Assume all change came from training |
+| Ask managers how much of the change they think came from the training | Present guesses as facts |
+| Use HR's or the client's own data | Use numbers you can't show the source for |
+| Say what else changed at the same time | Hide other factors |
+
+A comparison group is the strongest option when you can get it. If one region's sales team is trained in March and another in June, compare the two between March and June. Any difference is more believable.
+
+When you can't isolate the effect, say so and give a cautious estimate. For example: "Customer complaints in the trained team fell from an average of 42 to 31 per month over the following quarter. The team also introduced a new returns process in the same period, so we estimate the training contributed to part of this change."
+
+That kind of honesty makes HR trust every other number in your report.
+
+## Step 7: Calculate ROI only when you can do it properly
+
+Some HR managers will ask for return on investment. If you have the data, here's the basic formula:
+
+**ROI (%) = (money value of the benefits − cost of the training) ÷ cost of the training × 100**
+
+Here's a worked example with conservative assumptions:
+
+| Item | Amount |
+|---|---|
+| Training cost: fees, materials and participants' time | $18,000 |
+| Fewer customer refunds after training: 9 per month × $150 average × 12 months | $16,200 |
+| Share managers estimate came from the training | 50% |
+| Benefit counted | $8,100 |
+| ROI | ($8,100 − $18,000) ÷ $18,000 = −55% in year one |
+
+That's a negative first-year ROI, and it's still useful. It shows you're being honest, and it tells HR the payback period runs into a second year. Most real ROI calculations are less dramatic than the figures in marketing material, and HR managers know it.
+
+Use ROI when:
+
+- The business metric has a clear money value
+- You have a baseline and follow-up data
+- The client agrees with your assumptions
+
+Skip it when you'd be guessing. Behaviour change plus a clear business metric is usually enough.
+
+## Step 8: Write a one-page results report HR can forward
+
+HR managers need to pass your results up the line. Give them a single page they can attach to an email without editing.
+
+**One-page results report template:**
+
+> **Programme:** First-Time Managers, 4 sessions, March to May 2026
+> **Client:** Harwell Manufacturing (450 employees), HR Director: Sofia Grant
+> **Participants:** 28 first-time managers
+>
+> **Goal agreed at the start:** Managers hold regular one-to-ones and give feedback early.
+>
+> **Results**
+>
+> | Level | Measure | Before | After | Source |
+> |---|---|---|---|---|
+> | Reaction | Relevance to role (avg, 1 to 10) | n/a | 8.6 | End-of-session survey, 27 of 28 responded |
+> | Learning | Reached feedback-skill standard (10+/12) | 6 of 28 | 23 of 28 | Scored role-play |
+> | Behaviour | More frequent one-to-ones | n/a | 19 of 28 | Line-manager survey at 8 weeks, 26 responded |
+> | Results | "My manager gives useful feedback" (team survey, % agree) | 54% | 66% | HR engagement survey, Jan vs Jun |
+>
+> **What this doesn't show:** We didn't measure turnover; the time frame was too short. The engagement survey also covers other changes in the period.
+>
+> **Manager comment:** "The difference in how they run one-to-ones is obvious. Two of my new leads now run better team meetings than people with ten years' experience." Leah Morris, Operations Manager
+>
+> **Recommended next step:** A refresher session at 6 months and the same programme for the next intake.
+
+Note the "What this doesn't show" line. It's the part HR managers mention most when they say they trust a report.
+
+## Step 9: Turn results into case studies for your website
+
+Your results reports are also your best marketing. When a new HR manager visits your website, a short case study does far more than a list of services.
+
+**A case study format that works:**
+
+| Section | What to write | Length |
+|---|---|---|
+| Headline | The outcome in plain words | One line |
+| Client | Sector and size, named if you have permission | One line |
+| Challenge | What prompted the training | 2 to 3 sentences |
+| What we did | Format, length, approach | 2 to 3 sentences |
+| Results | 2 to 4 measures with before and after | A small table or bullets |
+| Quote | HR or manager, with name and role | 1 to 2 sentences |
+
+Example headline: "First-time managers at a 450-person manufacturer: one-to-ones up, feedback scores up 12 points."
+
+**Getting permission:** Ask before you name a client, use their logo or publish their numbers. If they say no, anonymise: "a 450-person UK manufacturer". You can still share the method and the before-and-after figures if the client agrees.
+
+If you need help getting the quotes, see our guide on how to [ask for testimonials](https://speakerfolio.com/articles/ask-for-testimonials-the-right-way-right-after-the-event/) right after an event.
+
+## How to present results on your trainer website
+
+HR managers check your website before they call. Put your results where they look.
+
+- **Homepage:** two or three short result lines under your headline, each with a client type. For example: "23 of 28 managers reached the feedback standard (manufacturing, 450 staff)."
+- **A results or case studies page:** three to five short case studies using the format above.
+- **Each programme page:** one result and one quote specific to that programme.
+- **Your methodology:** a short section explaining how you measure, at the four levels. It reassures HR you'll do the same for them.
+- **Downloadable sample report:** an anonymised one-page report HR can see before they contact you.
+
+Our guide on [what to include on a corporate trainer website](https://speakerfolio.com/articles/what-to-include-on-a-corporate-trainer-website/) covers the other sections HR expects, from programme pages to booking forms.
+
+## Red flags that make HR distrust results
+
+| Red flag | Why HR doubts it | What to do instead |
+|---|---|---|
+| Round, huge numbers ("300% ROI") | No method shown | Show the calculation and assumptions |
+| Only satisfaction scores | Shows enjoyment, not change | Add learning and behaviour measures |
+| No baseline | No way to see change | Always report before and after |
+| Percentages without sample sizes | Could be 3 people | Give counts: "19 of 28" |
+| Anonymous testimonials | Can't be checked | Names and roles, or a described client type |
+| Claiming credit for company revenue | Many other causes | Use a metric tied to the trained behaviour |
+| No limits stated | Feels like a sales pitch | Add "What this doesn't show" |
+| Results from years ago only | Feels stale | Keep your recent results at the top |
+
+## A simple results toolkit
+
+You don't need special software. These are enough for most trainers:
+
+| Need | Simple tool |
+|---|---|
+| Pre and post surveys | Google Forms, Microsoft Forms or Typeform |
+| Skills checks | A rubric in a spreadsheet |
+| Line-manager follow-up | A short form sent by HR, with your questions |
+| Tracking results across clients | One spreadsheet: client, programme, measures, before, after, source |
+| Reports | A one-page template you reuse |
+
+Keep one results spreadsheet for all your clients. After a year, you'll have patterns you can share honestly, such as "Across 11 programmes, the average share of participants reaching the skills standard rose from 24% to 79%."
+
+## Pre-delivery and post-delivery checklist
+
+**Before training:**
+- [ ] Success measures agreed with HR in writing
+- [ ] Baseline collected for each measure
+- [ ] Follow-up dates and data owners agreed
+- [ ] Permission discussed for case studies and quotes
+
+**After training:**
+- [ ] Reaction survey collected, with response count
+- [ ] Learning check repeated
+- [ ] Behaviour follow-up sent at 6 to 12 weeks
+- [ ] Business metric compared with baseline, with other factors noted
+- [ ] One-page report sent to HR
+- [ ] Quote requested from HR or a manager
+- [ ] Case study written, with client approval
+
+## How Speakerfolio helps trainers show their results
+
+Your results do the most work on a page HR can find and trust. Speakerfolio gives trainers that page.
+
+- **A free speaker website.** Your site on your own Speakerfolio address can show your programmes, results, case studies, testimonials, a video and a booking form that sends enquiries straight to your email. Choose from our [speaker website templates](https://speakerfolio.com/templates/) and we set it up for you.
+- **A listing in the speaker directory.** HR managers and event planners can find you in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/) by topic and contact you directly, with no booking fee.
+- **Premium when you're ready.** For $100 a year, Premium gives you a custom design on your own domain with as many pages as you need, such as a page for each case study or programme, with hosting and updates included.
+
+Good results deserve to be seen. To get a page that shows yours, request your [free speaker website](https://speakerfolio.com/contact/#start).
+
+## Frequently asked questions
+
+### How do I show training results that HR managers trust?
+
+Agree the success measures with HR before training, take a baseline, then report honest before-and-after results at four levels: reaction, learning, behaviour and business results. Show where each number came from, include sample sizes and say what the training didn't cause.
+
+### What is the Kirkpatrick Model?
+
+It's a widely used framework for evaluating training at four levels: reaction (how people felt about it), learning (what they gained), behaviour (what they do differently at work) and results (what changed for the business). Many HR teams use it, so reporting in its terms makes your results easier to read.
+
+### How do I measure behaviour change after training?
+
+Use a short line-manager survey 6 to 12 weeks later, participant examples, observations with a checklist, work samples scored against a rubric, or system data such as logged one-to-ones. Report the results as counts, such as "19 of 28".
+
+### Should I calculate ROI for my training?
+
+Only when the business result has a clear money value and you have baseline and follow-up data. Show your formula and assumptions, and be conservative. An honest, modest ROI builds more trust than a big figure with no method.
+
+### How do I prove training caused the improvement?
+
+You usually can't prove it fully, so say so. Use a metric closely tied to the trained behaviour, compare with a baseline, use a comparison group if possible, and ask managers to estimate how much of the change came from the training.
+
+### What should a training results report include?
+
+The programme, client and participants, the goal agreed at the start, a table of measures with before, after and source, a short "what this doesn't show" note, a manager quote and a recommended next step, all on one page.
+
+### How do I use training results on my website?
+
+Add short result lines on your homepage, three to five case studies on a results page, one result per programme page, a short note on how you measure, and an anonymised sample report. Ask clients before naming them or using their figures.
+
+## Make your results believable, not just impressive
+
+HR managers don't need perfect results. They need results they can defend. Agree the measures up front, take a baseline, report honestly at each level and show your working. Then put those results where HR will look first. When you're ready for a page that does that, get your [free speaker website](https://speakerfolio.com/contact/#start) on Speakerfolio.
+
+---
+
 # How to Turn Podcast Episodes into a Speaker Reel: 9 Steps from Interview to Bookings
 
 URL: https://speakerfolio.com/articles/podcast-episodes-to-speaker-reel/
