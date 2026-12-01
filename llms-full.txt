@@ -4,6 +4,316 @@
 
 ---
 
+# How to Book the Right Speaker for Your Event: 10 Steps from Brief to Thank-You
+
+URL: https://speakerfolio.com/articles/how-to-book-the-right-speaker-for-your-event/
+Published: 2026-12-01 · Author: Saleh, Speakerfolio
+
+**To book the right speaker for your event, start with a one-page brief that names your audience, the outcome you want and your budget. Shortlist three to five speakers whose talks match that outcome, and check their video and references. Hold a 20-minute call with your top choice to test fit, then confirm everything in a written agreement: fee, travel, timings, recording rights and cancellation terms. Finish by briefing the speaker properly and planning the day together.** This guide walks through each step from brief to thank-you email, with a brief template, call questions, a contract checklist and a timeline. To find speakers to shortlist, you can browse the Speakerfolio speaker directory by topic and contact speakers directly, with no booking fee.
+
+> **Key takeaways**
+> - Decide what the audience should think, feel or do afterwards before you look at a single speaker.
+> - Judge speakers on recent video and references from events like yours, not on fame or follower counts.
+> - A short call tells you more than any website: test how they listen and how they'd tailor the talk.
+> - Put everything in writing, especially fees, travel, recording and cancellation.
+
+## Why booking the right speaker matters more than finding a good one
+
+Picture Hannah Clarke, events manager at a 900-person software company. Her annual sales kickoff has a big-name motivational speaker in the main slot. He's polished and funny. The talk is the same one he's given for years, with nothing about selling software and nothing about the hard year the team just had. The audience enjoys it and forgets it by lunch.
+
+The next year, Hannah books a less famous speaker: a former sales director who speaks on winning complex deals. Before booking, she has a call with him, sends him the company's three priorities for the year and asks him to use examples from software sales. He interviews two regional managers before the event. His talk becomes the session people quote for months.
+
+Both speakers were good. Only one was right for that room. The difference came from how Hannah booked.
+
+## What planners search for when booking a speaker
+
+| What planners search or ask | What it tells you to check |
+|---|---|
+| "how to book a speaker for an event" | The steps from brief to contract |
+| "questions to ask a speaker before booking" | What to cover on the fit call |
+| "speaker contract checklist" | What must be in the agreement |
+| "how far in advance to book a speaker" | Your timeline |
+| "speaker fee negotiation" | What's flexible and what isn't |
+| "what to send a speaker before an event" | The speaker brief |
+
+If you're still at the stage of finding names, our guide on [how to find a keynote speaker](https://speakerfolio.com/articles/how-to-find-a-keynote-speaker/) covers where to search. This guide picks up from there and focuses on choosing and booking.
+
+## Step 1: Write a one-page speaker brief
+
+Before you contact anyone, write down what you need. A short brief keeps your team aligned, makes shortlisting faster and gives speakers what they need to say yes or no quickly.
+
+**Speaker brief template:**
+
+> **Event:** Northwind Software Sales Kickoff 2027
+> **Date and time:** 14 January 2027, opening keynote, 9:30 to 10:15 am
+> **Location:** Grand Riverside Hotel, Manchester (in person), with a live stream for remote staff
+> **Audience:** 320 sales and customer success staff, mixed seniority, about a third new this year
+> **Why we're holding it:** Launch next year's sales plan after a tough year with longer deal cycles
+> **Outcome we want:** The team leaves confident they can win larger, slower deals, with two or three habits to start using
+> **Format:** 40-minute keynote plus 5 minutes of Q&A
+> **Tone:** Practical and energising; not a pep talk with no substance
+> **Budget:** $8,000 to $12,000 plus travel
+> **Decision by:** 15 October 2026
+> **Contact:** Hannah Clarke, Events Manager
+
+The most important line is the outcome. "Inspire the team" is too vague to choose a speaker by. "Leave confident they can win larger, slower deals, with two or three habits to start using" points you straight to the right kind of speaker.
+
+## Step 2: Choose the right type of speaker for your outcome
+
+Different outcomes need different speakers. Match the type to what you wrote in your brief.
+
+| Your outcome | Speaker type that usually fits | What to look for |
+|---|---|---|
+| Energy and motivation | Motivational or story-led keynote speaker | A strong personal story tied to your theme |
+| New skills or methods | Expert speaker or trainer | Practical frameworks, a workshop option |
+| Understanding a trend | Industry expert or researcher | Recent, credible expertise; clear explanations |
+| Culture or change | Leadership or culture speaker | Experience with organisations like yours |
+| Wellbeing | Qualified wellbeing speaker | Relevant credentials, a clear scope |
+| Celebration or entertainment | Host, comedian or entertainer | Clean material, audience reading skills |
+
+Many events need two: an opening keynote that sets the theme and a workshop or breakout speaker who goes deeper.
+
+## Step 3: Set a realistic budget and timeline
+
+Speaker fees vary widely by experience, demand, format and travel. Rather than guessing, decide what you can spend and what's included, then let speakers tell you whether they fit.
+
+**What to include in your budget:**
+
+| Cost | Notes |
+|---|---|
+| Speaking fee | Often quoted per event or per day |
+| Travel | Flights or rail, usually billed at cost |
+| Accommodation | One or two nights, depending on timing |
+| Ground transport | Airport transfers, taxis |
+| Meals | Often covered by the event |
+| Recording or licensing | Some speakers charge extra to record or share the talk |
+| Extras | Book copies, a workshop, a pre-event call with leaders |
+
+For a fuller breakdown of how speakers price their work, see our guide to [keynote speakers for hire](https://speakerfolio.com/articles/keynote-speakers-for-hire/).
+
+**How far ahead to book:** popular speakers can be booked months in advance, especially for peak conference seasons. Aim to start your search at least three to six months before the event for a keynote, and earlier for large conferences. Short notice is possible, but you'll have fewer options.
+
+## Step 4: Build a shortlist of three to five speakers
+
+Use your brief to search by topic and audience. Good sources include speaker directories, recommendations from other planners, conference programmes in your industry and speakers your team has seen and liked.
+
+For each candidate, collect the same information so you can compare fairly:
+
+| Speaker | Talk that fits | Recent video? | Similar audiences? | Fee range | Notes |
+|---|---|---|---|---|---|
+| Daniel Osei | "Winning the Long Deal" | Yes, 2026 | Software sales teams | $9k to $11k | Former sales director |
+| Maria Lopez | "Selling in Hard Times" | Yes, 2025 | Mixed industries | $7k | Strong storyteller |
+| Tom Fletcher | "Resilience for Sales Teams" | Clip only | Retail sales | $12k | Very energetic, less tailored |
+
+Three to five is enough. More than that and comparison becomes guesswork.
+
+## Step 5: Check video, references and fit
+
+This is where most of the real decision happens. A website shows how a speaker presents themselves. Video and references show how they actually perform.
+
+**Watch for:**
+
+- **Recent footage**, ideally from the last two years and of a full talk, not only a highlight reel
+- **The audience's reaction**: are people engaged, laughing, taking notes?
+- **Delivery**: pace, clarity, energy, how they handle a microphone or slides
+- **Substance**: do they say something useful, or just tell stories?
+- **Tailoring**: do different videos show them adapting to different audiences?
+
+**References:** ask for one or two recent clients with events similar to yours. A five-minute call or email is enough. Ask:
+
+1. What was your event, and what did you want from the speaker?
+2. Did the speaker tailor the talk to your audience? How?
+3. How was the audience feedback?
+4. How were they to work with before and on the day?
+5. Would you book them again?
+
+**Red flags:**
+
+| Red flag | Why it matters |
+|---|---|
+| Only a short highlight reel, no full talk | Hard to judge a 45-minute session |
+| No references or testimonials from named clients | Can't verify quality |
+| The same talk word for word in every video | Little tailoring |
+| Slow or vague replies to your enquiry | A preview of the working relationship |
+| Big promises about results | Usually a sales pitch |
+| Pushes products or services hard on stage | Your audience becomes a sales lead |
+
+## Step 6: Hold a 20-minute fit call
+
+Before you commit, talk to your top choice, ideally on video. It's the best way to judge whether they understand your audience and how they'll tailor their talk.
+
+**Questions to ask the speaker:**
+
+1. Based on our brief, how would you shape your talk for this audience?
+2. What would you want to know about our people before the event?
+3. Which examples or stories would you use, and why?
+4. How do you handle Q&A, especially difficult questions?
+5. What do you need from us: AV, stage set-up, timings?
+6. Are you comfortable with a live stream or recording?
+7. What's included in your fee, and what isn't?
+8. What happens if you're ill or can't travel on the day?
+
+**Listen for:** questions back to you about your audience, specific ideas rather than generic ones, and a clear, calm answer about logistics and backup plans. A speaker who talks for 18 of the 20 minutes without asking about your audience is a warning sign.
+
+## Step 7: Negotiate fairly
+
+Most speakers have a standard fee, but there's often flexibility in what's included. Fair negotiation keeps the relationship good.
+
+**What's often flexible:**
+
+- Adding a breakout, workshop or Q&A session for the same day
+- Virtual delivery at a lower fee
+- Travel arrangements, such as booking flights yourself
+- Book copies for attendees as part of the package
+- Using a recording internally
+- A small reduction for nonprofits or for booking several events
+
+**What to avoid:**
+
+- Asking an established professional to speak for "exposure" for a paid commercial event
+- Changing the scope after agreeing the fee without discussing the price
+- Delaying payment beyond agreed terms
+
+A simple way to open the conversation:
+
+> "Our budget for this session is $9,000 plus travel. Is there a format that works within that, perhaps the keynote plus a short Q&A with our sales leaders?"
+
+## Step 8: Put it all in a written agreement
+
+Never rely on an email thread alone. A clear agreement protects both sides. Many speakers send their own; check it covers everything below, or add the missing points.
+
+**Speaker agreement checklist:**
+
+| Item | What to agree |
+|---|---|
+| Event details | Name, date, venue, session times, audience size |
+| Services | Keynote length, Q&A, extra sessions, pre-event calls |
+| Fee | Amount, currency, what it includes |
+| Payment terms | Deposit (often a share on booking) and balance date |
+| Expenses | Travel class, accommodation, meals, how they're billed |
+| Recording and use | Whether you may record, live stream, share internally or publicly, and for how long |
+| Materials | Use of slides or handouts after the event |
+| Cancellation by you | What you owe at different notice periods |
+| Cancellation by the speaker | Refund and help finding a replacement |
+| Postponement | Moving dates instead of cancelling |
+| Technical needs | Microphone type, screen, clicker, confidence monitor |
+| Promotion | Use of the speaker's name, photo and bio in event marketing |
+| Contacts | Who to call on the day |
+
+Ask your organisation's legal or procurement team to review the agreement if you're unsure, especially for larger fees or international speakers. This guide isn't legal advice.
+
+## Step 9: Brief the speaker properly
+
+The best speakers tailor their talks, but only if you give them the information. Send a briefing pack two to four weeks before the event.
+
+**What to include:**
+
+- The event's purpose and theme
+- Who's in the audience, with any recent context (a merger, a hard year, a big win)
+- The agenda, and who speaks before and after them
+- Key terms, product names or internal language to use or avoid
+- Two or three people they could talk to beforehand
+- Logistics: arrival time, tech check, dress code, where to go
+- Contact details for the day
+
+**A short briefing email:**
+
+> Hi Daniel, we're really looking forward to having you open the Sales Kickoff on 14 January. I've attached a short briefing: the audience profile, this year's three sales priorities and the full agenda. Priya and James from our regional teams are happy to have a 20-minute call with you if you'd like real examples. Please arrive by 8:15 am for a tech check in the main hall. My mobile is 07700 900123 on the day.
+
+## Step 10: Plan the day and follow up
+
+**On the day:**
+
+- Meet the speaker on arrival and introduce them to the AV team
+- Run a tech check with their slides, microphone and any video
+- Brief your host on the speaker's introduction (ask the speaker for a short intro to read)
+- Keep to time: a speaker squeezed from 40 minutes to 25 because the previous session overran rarely delivers their best
+- Have water on stage and a clear signal for timings
+
+**After the event:**
+
+- Send a thank-you email within a few days
+- Share audience feedback with the speaker, good and constructive
+- Pay on time
+- If they did well, offer a testimonial; it helps them and builds goodwill
+- Record notes for next year: what worked, what to change
+
+## Booking timeline at a glance
+
+| When | What to do |
+|---|---|
+| 6 months before | Write the brief, agree budget and outcome |
+| 5 months | Build the shortlist, watch videos |
+| 4 months | Check references, hold fit calls |
+| 3 to 4 months | Negotiate, sign the agreement, pay deposit |
+| 2 months | Announce the speaker, start promotion |
+| 2 to 4 weeks | Send the briefing pack, arrange prep calls |
+| 1 week | Confirm logistics, timings and AV |
+| Event day | Tech check, introduction, keep to time |
+| 1 week after | Thank-you, feedback, payment, notes |
+
+For smaller events, you can compress this into six to eight weeks, but start the brief and shortlist as early as you can.
+
+## Common booking mistakes
+
+| Mistake | What happens | Better approach |
+|---|---|---|
+| Booking on fame alone | A polished talk that doesn't fit your audience | Book on outcome and fit |
+| No brief | Vague conversations, mismatched talks | Write a one-page brief first |
+| Skipping the call | Surprises on the day | A 20-minute fit call with your top choice |
+| Email-only agreement | Disputes about fees, recording, cancellation | A written agreement with the checklist |
+| No briefing pack | A generic talk | Send audience context and priorities |
+| Overrunning the agenda | The speaker's slot gets cut | Protect their time |
+| Not checking recording rights | You can't share the video later | Agree recording terms up front |
+
+## How Speakerfolio helps you book the right speaker
+
+Speakerfolio makes the shortlisting and checking stages faster and more direct.
+
+- **A speaker directory you can search by topic.** Browse the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/) for keynote speakers, trainers and coaches by topic and format, from leadership and sales to wellbeing and technology.
+- **Full speaker websites, not just profile cards.** Many speakers listed on Speakerfolio have their own website with talks, video, testimonials and a booking form, so you can check fit before you get in touch.
+- **Direct contact, no booking fee.** You contact speakers directly and agree fees between you, with no agency commission added.
+
+For speakers, Speakerfolio offers a free listing and a free speaker website, with Premium at $100 a year for a custom design on your own domain.
+
+Ready to start your shortlist? Browse the [speaker directory](https://speakerfolio.com/speakers/) and contact speakers directly.
+
+## Frequently asked questions
+
+### How do I book the right speaker for my event?
+
+Write a one-page brief with your audience, outcome and budget, shortlist three to five speakers whose talks match that outcome, check their video and references, hold a short fit call with your top choice, then confirm everything in a written agreement and send a proper briefing before the event.
+
+### How far in advance should I book a speaker?
+
+Start three to six months ahead for a keynote, and earlier for large conferences or peak seasons. Short-notice bookings are possible, but you'll have fewer choices.
+
+### What questions should I ask a speaker before booking?
+
+Ask how they'd tailor the talk to your audience, what they'd need to know beforehand, which examples they'd use, how they handle Q&A, what they need technically, whether they're comfortable being recorded, what their fee includes and what happens if they can't attend.
+
+### What should a speaker contract include?
+
+Event details, the services agreed, fee and payment terms, expenses, recording and usage rights, use of materials, cancellation and postponement terms for both sides, technical needs, promotional use of the speaker's name and contacts for the day.
+
+### Can I negotiate a speaker's fee?
+
+Often, yes, though many speakers keep their fee fixed and are flexible on what's included instead. You might add a workshop for the same fee, choose virtual delivery, handle travel yourself or include book copies.
+
+### Should I watch a full talk before booking a speaker?
+
+Yes, if you can. A highlight reel shows the best moments, while a full recent talk shows how the speaker holds attention and structures a session. Ask the speaker for one if it isn't on their website.
+
+### Where can I find speakers to book?
+
+Speaker directories, recommendations from other planners, industry conference programmes and speakers your colleagues have seen. On the Speakerfolio speaker directory, you can search by topic and contact speakers directly with no booking fee.
+
+## Book for fit, not fame
+
+The right speaker isn't always the most famous one. It's the one who understands your audience, delivers the outcome you need and works well with your team. Start with a clear brief, check video and references, talk to your top choice and put everything in writing. When you're ready to build your shortlist, browse the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/) and contact speakers directly.
+
+---
+
 # How Industry Experts Become Paid Conference Speakers: 8 Steps from Free Talks to Fees
 
 URL: https://speakerfolio.com/articles/how-industry-experts-become-paid-conference-speakers/
