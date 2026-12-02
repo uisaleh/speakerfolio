@@ -4,6 +4,293 @@
 
 ---
 
+# How Founders Get Invited to Speak at Startup Events: 7 Steps to Your First Stage
+
+URL: https://speakerfolio.com/articles/how-founders-get-invited-to-speak-at-startup-events/
+Published: 2026-12-02 · Author: Saleh, Speakerfolio
+
+**Founders get invited to speak at startup events by giving organisers something their audience can't get elsewhere: an honest story about building a company, a specific lesson from it, and proof they can deliver it on stage. Most first invitations come from small events, such as local meetups, accelerator demo days, university entrepreneurship nights and community pitch events like 1 Million Cups. From there, a founder builds a short speaker page, records each talk and pitches bigger stages with a clear topic.** This guide covers where invitations come from, what organisers look for, a pitch email you can copy and a 90-day plan. If you need a page to send organisers, Speakerfolio gives founders a free speaker website and a listing in its speaker directory.
+
+> **Key takeaways**
+> - Organisers book founders for a specific lesson, not for the company pitch. "How we got our first 100 customers" gets booked. "About our startup" doesn't.
+> - Invitations usually start small: meetups, accelerator events, university nights and community programmes.
+> - Big startup conferences pick speakers months ahead, often through open calls, so watch for deadlines.
+> - A simple speaker page with your talk topics, a photo, a short video and a contact link makes saying yes easy.
+
+## Why some founders get invited and most don't
+
+Two founders run seed-stage startups in the same city. Maya Chen builds scheduling software for dental clinics. Daniel Okafor runs a logistics marketplace. Both are smart, both have raised money, and both would like to speak at the regional startup conference.
+
+Daniel gets the invitation. He isn't more successful. He just made himself easy to book. Over the past year he spoke at two local meetups, posted a short clip from each, and wrote a LinkedIn post called "We lost our biggest customer in month four. Here's what we changed." When the conference organiser asked her network for founders who could talk honestly about early sales, three people sent her Daniel's name.
+
+Maya had better numbers but no talk, no clip and no page. Nobody knew what she would say on stage.
+
+That's the pattern at most startup events. Organisers aren't looking for the biggest founder. They're looking for a founder who will teach the audience something useful and won't turn the slot into a sales pitch.
+
+| What founders think organisers want | What organisers actually want |
+|---|---|
+| A big funding round | A lesson the audience can use |
+| A polished company pitch | An honest story, including what went wrong |
+| A famous logo on the slide | A clear talk title and three takeaways |
+| A long list of press mentions | Proof you can hold a room: a clip, a past event |
+| Availability "anytime" | A speaker who replies fast and makes logistics easy |
+
+## Where founder speaking invitations come from
+
+Most founders picture the big conference keynote. In practice, invitations come from a ladder of events, and each step makes the next one easier.
+
+| Event type | How speakers are usually chosen | What it gives you |
+|---|---|---|
+| Local startup meetups | The organiser asks people they know, or accepts offers | Practice, a first clip, local contacts |
+| Founder fireside chats (for example Startup Grind chapters) | The chapter director invites a founder to be interviewed | A story-led format with no slides needed |
+| Community pitch events (for example 1 Million Cups) | Founders apply to present their company | Stage time and feedback from the community |
+| Accelerator and incubator events | Programme managers invite alumni and local founders | A warm audience of early founders |
+| University entrepreneurship programmes | Staff and student clubs invite founders | An easy first booking and a strong audience |
+| Coworking space events | The community manager books members and neighbours | Low pressure, often recorded |
+| Industry and vertical events (fintech, health, climate) | Programme committees and open calls | A targeted audience of buyers and partners |
+| Large startup conferences | Open calls for proposals, invitations and sponsors | Reach, credibility and a strong clip |
+| Podcasts and online events | Hosts look for guests with a clear story | Content you can reuse on your page |
+
+Two formats are worth knowing. At 1 Million Cups, a weekly programme started by the Kauffman Foundation, typically two founders each present for six minutes and then take 20 minutes of questions. At a Startup Grind fireside chat, the chapter director interviews one speaker in a conversational style, between two rounds of networking. Neither needs a polished keynote. Both need a founder with a story worth hearing.
+
+Large events like SXSW use open calls. Speakers submit session ideas to its PanelPicker, and the community, evaluators and SXSW staff review them. Many big conferences work this way, months before the event, which is why founders who wait for an invitation often miss the window.
+
+## What startup event organisers search for
+
+When organisers look for founders, they don't search for "founder speaker". They search for a topic, a stage of company or an industry. Your talk titles and speaker page should match these searches.
+
+| What organisers search for | What your page should show |
+|---|---|
+| "founder speaker on fundraising" | A talk about your raise, in plain words |
+| "startup founder keynote [city]" | Your city or region and that you're available |
+| "female founder speaker [industry]" | Your industry and story in your headline |
+| "founder fireside chat guest" | That you're happy to do interviews and Q&As |
+| "SaaS founder speaker go-to-market" | A specific talk on getting customers |
+| "climate tech founder panel" | Panels and discussions in your formats |
+| "startup speaker for university event" | Student and early-founder audiences |
+
+## Step 1: Pick the one lesson only you can teach
+
+Your company is not a talk. A lesson from building it is. Start by listing the moments where you learned something the hard way.
+
+Use these prompts:
+
+- What did we get badly wrong in the first year, and what did we change?
+- What did we try that worked better than expected?
+- What do other founders always ask me about over coffee?
+- What decision would I make differently if I started again?
+- What do I know about my industry that newcomers don't?
+
+Pick the answer with the clearest before-and-after. Then turn it into a title with a number, a result or a tension in it.
+
+| Weak title | Strong title |
+|---|---|
+| Our startup journey | We lost our biggest customer in month four: what we changed |
+| Fundraising tips | 63 investor meetings, one term sheet: what finally worked |
+| Building a team | Hiring our first five people without a recruiter |
+| Growth strategies | How we got our first 100 customers with no ad budget |
+| Lessons learned | Three things I'd do differently if I started again tomorrow |
+
+A good founder talk has three parts: the problem you hit, what you tried, and what other founders can take away. Keep the company pitch to one slide or one sentence. The audience will look you up if the lesson is good.
+
+## Step 2: Build a short speaker profile
+
+When someone suggests your name, the organiser will search for you. What they find decides whether you get the invitation. A LinkedIn profile helps, but it shows a career, not a talk.
+
+Founders who get booked often have a simple speaker page. It answers the organiser's questions in a minute:
+
+| Section | What to include |
+|---|---|
+| Headline | "Founder of Tideline. Talks on early sales and raising a seed round" |
+| Talk topics | Two or three talk titles with one line each |
+| Short bio | 80 to 120 words, written in the third person, ready to copy |
+| Photo | A clear headshot and one photo on stage if you have it |
+| Video | A short clip from any talk, even a meetup or a podcast |
+| Past events | Names of events where you've spoken, even small ones |
+| Formats | Keynote, fireside chat, panel, workshop, virtual |
+| Contact | An email or booking form that goes straight to you |
+
+Keep your bio separate from your company's About page. Organisers need a speaker bio they can paste into the programme, and the event host will read it out to introduce you. For help writing one, see our guide on [how to write a speaker bio](https://speakerfolio.com/articles/how-to-write-a-speaker-bio-planners-can-actually-use/) that planners can use.
+
+## Step 3: Say yes to small stages and record every one
+
+Your first talks are not about reach. They're about practice and proof. Every small event should leave you with something you can show the next organiser.
+
+Before each talk, ask the organiser three questions:
+
+1. Will the session be recorded, and can I use the video?
+2. Can I get a few photos of me on stage?
+3. Is it all right if I share the slides and ask attendees for feedback?
+
+If the event doesn't record, ask a friend to film from the front row on a phone. A two-minute clip with clear sound is worth more than a long recording nobody watches. After the talk, send the organiser a thank-you note and ask for one or two sentences of feedback you can quote.
+
+| After each talk, collect | Why it matters |
+|---|---|
+| A 1 to 3 minute video clip | Organisers want to see you speak before they book you |
+| Two or three stage photos | They make your page and posts look real |
+| A quote from the organiser | Third-party proof carries more weight than your own claims |
+| The event name and date | A list of past events shows momentum |
+| Questions the audience asked | They tell you what to put in your next talk |
+
+You don't need a professional reel to start. Our guide to [making a two-minute speaker reel](https://speakerfolio.com/articles/make-a-two-minute-speaker-reel-from-footage-you-already-have/) shows how to cut one from footage you already have.
+
+## Step 4: Get on the radar of the people who choose speakers
+
+Speaker slots at startup events are often filled through a small circle of people. Your job is to become known to them before they need a speaker.
+
+The people who usually choose or suggest founder speakers are:
+
+- Meetup and community organisers in your city
+- Accelerator and incubator programme managers
+- University entrepreneurship centre staff
+- Investors, who are often asked to recommend founders from their portfolio
+- Coworking community managers
+- Podcast hosts and newsletter writers in your industry
+- Conference programme committees and track chairs
+
+A few habits help. Go to events before you ask to speak at them. Ask good questions from the audience. Offer to help the organiser, for example by suggesting other speakers or sharing the event. Tell your investors and accelerator that you'd like to speak, and give them your talk title so they can recommend you in one sentence.
+
+Then share what you learn in public. A LinkedIn post about a hard lesson does two jobs: it tests whether people care about the topic, and it shows organisers how you think. Founders who post one useful lesson a week are much easier to recommend than founders who only post company news.
+
+## Step 5: Pitch organisers with a clear, short email
+
+Don't wait to be discovered. Most small and mid-sized events are happy to hear from a founder with a clear topic, as long as the pitch is short and about their audience.
+
+Here is a pitch you can adapt:
+
+> **Subject: Speaker idea for Startup Night Leeds: winning your first enterprise customer**
+>
+> Hi Priya,
+>
+> I've been to the last two Startup Nights and really liked the session on pricing. I'd love to offer a talk for a future event.
+>
+> I'm the founder of Tideline, a B2B logistics platform. Last year we closed our first enterprise customer after nine months of trying. My talk, "Nine months, one contract: winning your first enterprise customer", covers what we got wrong in the first six months, the three changes that got the deal signed, and a simple checklist founders can use for their own first enterprise sale.
+>
+> It runs 20 to 30 minutes and works as a talk or a fireside chat. There's a short clip from a recent meetup on my speaker page: tideline-sam.speakerfolio.com
+>
+> Would a slot in the spring work for you?
+>
+> Thanks,
+> Sam Patel
+
+Notice what the email does. It shows Sam knows the event, names one talk with a clear outcome, says what the audience will get, offers two formats and links to proof. It doesn't ask for a fee or a keynote slot on the first contact.
+
+| Pitch mistake | What to do instead |
+|---|---|
+| Sending your company deck | Send one talk title and three takeaways |
+| "I can speak about anything startup related" | Offer one specific talk for their audience |
+| A long email about your company | Keep it under 150 words and about the audience |
+| No link to proof | Link to a speaker page with a clip |
+| Asking for the main stage first | Offer whatever slot fits, then build from there |
+
+## Step 6: Apply to bigger startup conferences on time
+
+Large startup and tech conferences often plan their programme six to nine months ahead. Many publish a call for speakers or a proposal form, and the deadline can pass long before the event is announced widely.
+
+Keep a simple calendar of the events you want to speak at, with these columns:
+
+| Event | How speakers are chosen | Deadline | Topic fit | Status |
+|---|---|---|---|---|
+| Regional startup week | Open call | 15 March | Early sales | Submitted |
+| Fintech conference | Programme committee | 1 May | Raising in a downturn | Drafting |
+| University founders' summit | Invitation via staff | Rolling | First hires | Emailed |
+| Industry podcast | Host invites guests | Rolling | Lost biggest customer | Pitched |
+
+When you write a proposal, lead with the problem the audience has, not your company. Reviewers read many submissions, so a clear title, a three-sentence description and three takeaways stand out. Add a link to your speaker page and any video, and note any past events, even small ones.
+
+Panels are often the easiest way in at big conferences. If you're asked to join one, say yes, prepare two strong stories, and treat it as a chance to meet the programme team for next year.
+
+## Step 7: Make every talk lead to the next one
+
+The best source of new invitations is the audience at your last talk. Organisers sit in on each other's events, and founders in the room often run meetups or podcasts of their own.
+
+Before you leave the stage, give people one simple next step, such as your speaker page or a LinkedIn follow. Within a week of the event:
+
+- Post a short clip and one lesson from the talk, tagging the event
+- Add the event, photos and any feedback to your speaker page
+- Thank the organiser and ask who else they think should hear the talk
+- Reply to everyone who reached out after the session
+
+Over time, track which talks lead to new invitations, customers or hires. Speaking is a good use of a founder's time when it brings in at least one of those. If it brings in none of them, change the topic or the type of event.
+
+## Do startup events pay founders to speak?
+
+Usually not. Most startup meetups, accelerator events, community pitch events and many conference breakout or panel slots don't pay founders. They offer a free pass, visibility, travel help for some speakers, and a chance to meet investors, customers and future hires.
+
+| Type of slot | Usually paid? |
+|---|---|
+| Meetups and community events | No |
+| Accelerator and university events | Rarely, sometimes a small honorarium |
+| Panels at large startup conferences | Usually not |
+| Keynotes at large conferences | Sometimes, for well-known speakers |
+| Corporate innovation events and company offsites | More often, especially for experienced speakers |
+
+For most founders, the return on speaking is not a fee. It's pipeline, hiring, fundraising contacts and credibility. Some founders do go on to paid speaking later, usually at corporate events, once they have a strong talk and plenty of proof. Our guide on [how industry experts become paid conference speakers](https://speakerfolio.com/articles/how-industry-experts-become-paid-conference-speakers/) covers that path.
+
+## A 90-day plan to get your first startup speaking invitations
+
+| Weeks | What to do |
+|---|---|
+| 1 to 2 | Choose your one lesson and write two talk titles with three takeaways each |
+| 2 to 3 | Write an 80 to 120 word speaker bio and get a clear headshot |
+| 3 to 4 | Set up a simple speaker page with your talks, bio, photo and contact link |
+| 4 to 6 | Go to two local startup events and introduce yourself to the organisers |
+| 5 to 8 | Pitch five small events: meetups, your accelerator, a university club, a coworking space, a podcast |
+| 6 to 10 | Give your first one or two talks and record each one |
+| 8 to 10 | Add the clip, photos and feedback to your speaker page |
+| 9 to 12 | Post one lesson a week on LinkedIn and apply to two bigger conferences with open calls |
+
+## How Speakerfolio helps founders get invited to speak
+
+Organisers who hear your name will look you up. Speakerfolio makes sure they find a clear speaker page instead of only a company website or a LinkedIn profile.
+
+- **A free speaker website.** Speakerfolio builds a one-page site from your LinkedIn profile, with your talk topics, bio, photos, video and a booking form. It goes live on yourname.speakerfolio.com, and you don't need a card.
+- **A listing in the speaker directory.** Event organisers can find you by topic in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/) and contact you directly, with no booking fee.
+- **Six templates.** Pick a style that suits you, or let us choose. You can browse the [speaker website templates](https://speakerfolio.com/templates/) first.
+- **Premium for $100 a year.** Use your own domain and add more pages when you're ready.
+
+For a founder, the page does one job: when an organiser asks "who is this, and what would they talk about?", the answer takes a minute to find.
+
+## Frequently asked questions
+
+### How do founders get invited to speak at startup events?
+
+Founders get invited by having one clear, useful lesson to teach, being known to the people who choose speakers, and making themselves easy to book. Most start at meetups, accelerator events and university programmes, record each talk, then pitch bigger events with a speaker page and a clip.
+
+### Do I need to be a well-known founder to speak at startup events?
+
+No. Many startup events want early-stage founders with honest, recent stories, because their audience is early-stage too. A specific lesson, such as how you found your first customers, often matters more than the size of your company.
+
+### Should I pitch my startup when I speak?
+
+Keep it to a sentence or one slide. Organisers invite founders to teach, and audiences switch off during a sales pitch. If the lesson is useful, people will look up your company afterwards.
+
+### How far ahead do startup conferences choose speakers?
+
+Large conferences often plan their programme six to nine months ahead and may use an open call with a fixed deadline. Smaller meetups and community events usually book a few weeks to a few months ahead.
+
+### Do startup events pay speakers?
+
+Most don't pay founders, especially at meetups, accelerator events and conference panels. They usually offer a free pass, visibility and contacts. Paid speaking for founders is more common at corporate events, once you have a strong talk and proof.
+
+### What should a founder speaker page include?
+
+A headline that says who you are and what you talk about, two or three talk titles, a short bio, a headshot, a short video clip, past events, the formats you offer and a way to contact you.
+
+### Is a fireside chat easier than a talk?
+
+For many founders, yes. In a fireside chat the host asks questions and you tell your story, so you don't need slides or a script. It's a good first format if you're new to speaking.
+
+### Can I get a free speaker website as a founder?
+
+Yes. Speakerfolio builds a free one-page speaker website from your LinkedIn profile, with your talks, bio, video and a booking form, and lists you in its speaker directory.
+
+## Start with one lesson and one page
+
+Startup event organisers aren't hunting for the biggest founder in the room. They want someone with a useful story who's easy to book. Pick the lesson only you can teach, say yes to small stages, record everything, and give organisers one link that shows who you are and what you'd talk about. Request your [free speaker website](https://speakerfolio.com/contact/#start) on Speakerfolio and send it with your next pitch.
+
+---
+
 # Free Website for Industry Expert Speakers: Turn Your Expertise into Bookings
 
 URL: https://speakerfolio.com/articles/free-website-for-industry-expert-speakers/
