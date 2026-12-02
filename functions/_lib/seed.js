@@ -795,6 +795,37 @@ export const SEEDS = [
     links: { website: 'https://ericgraham.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/theericgraham', instagram: 'https://www.instagram.com/ericlgraham/' },
     bookingEmail: 'realericgraham@gmail.com',
     published: true, featured: false, consent: true, consentNote: 'Requested a free listing and website on speakerfolio.com (SF-3702, Free plan, Headliner template), 2 Dec 2026'
+  },
+  {
+    name: 'CarOlé Flamenco',
+    slug: 'carole-flamenco',
+    photo: '/assets/seed/carole-flamenco.webp',
+    headline: 'Fifth-generation flamenco and Spanish dancer, union actor and physical comedian. Director of Compañía FSDT, the oldest flamenco and Spanish dance theatre company in the Americas',
+    speakerType: 'Flamenco artist, actor and comedian',
+    topics: ['Communication', 'Motivation'],
+    formats: ['Workshop', 'Emcee'],
+    location: 'San Francisco Bay Area, USA',
+    languages: 'English, Spanish',
+    travel: 'San Francisco, Los Angeles and beyond',
+    audience: 'Arts and cultural events, festivals, symphonies and operas, theatres, dance studios and schools',
+    fee: '',
+    shortBio: 'CarOlé Flamenco is a fifth-generation flamenco and Spanish dancer, union actor, physical comedian, singer and director of Compañía FSDT, the oldest flamenco and Spanish dance theatre company in the Americas.',
+    bio: "CarOlé Flamenco is a union actor and a fifth-generation flamenco and Spanish dancer, as well as a physical comedian, singer, director, published author and scholar, of mixed-race Gitana, Spanish and Afro-Latina heritage.\nShe is the director and principal artist of CarOlé Flamenco\'s Compañía FSDT, the oldest flamenco and Spanish dance theatre company in the Americas. A professional since fourteen, working in San Francisco, Los Angeles and beyond, she choreographs and performs as a soloist with symphonies and operas, including Shanghai Opera.\nHer credits include a principal role in the film Meisner, principal actor in Wolf Mother (opening night film, Dances With Films) and voice and percussion recordings for Lucasfilm, and Jennifer Lopez hand-selected her for the television series ¡Qué Viva! The Chosen. She was named \"Top Flamenco Dancer in America\" on So You Think You Can Dance and nominated for an Isadora Duncan Dance Award. She hosts The Artivists podcast and teaches The CarOlé Technique.",
+    talks: [
+      { title: 'Flamenco and Spanish Dance Performance', format: 'Performance', length: '',
+        summary: 'Classical, regional and contemporary flamenco and Spanish dance, as a soloist with symphonies and operas or with Compañía FSDT.', takeaways: [] },
+      { title: 'The CarOlé Technique', format: 'Workshop', length: '',
+        summary: 'Master workshops in flamenco and Spanish dance, taught at Alonzo King LINES Dance Center in San Francisco and in Santa Cruz.', takeaways: [] },
+      { title: 'Acting and Comedy Lessons', format: 'Workshop', length: '',
+        summary: 'Private and group acting and comedy lessons for all levels, from professionals to people with no prior experience.', takeaways: [] },
+      { title: 'Hosting', format: 'Emcee', length: '',
+        summary: 'Host of The Artivists podcast. She also hosted the Isadora Duncan Dance Awards ceremony.', takeaways: [] }
+    ],
+    events: [],
+    quotes: [],
+    links: { website: 'https://caroleflamenco.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/carol%C3%A9-flamenco-bb59a61b9' },
+    bookingEmail: 'caroleflamenco@gmail.com',
+    published: true, featured: false, consent: true, consentNote: 'Requested a free listing and website on speakerfolio.com (SF-9304, Free plan, template picked for her), 2 Dec 2026'
   }
 ];
 
