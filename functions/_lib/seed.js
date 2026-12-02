@@ -763,6 +763,38 @@ export const SEEDS = [
     links: { website: 'https://www.kareneber.com/', x: 'https://twitter.com/KarenEber1' },
     bookingEmail: '',
     published: false, featured: false, consent: false, consentNote: ''
+  },
+  {
+    name: 'Eric Graham',
+    slug: 'eric-graham',
+    photo: '/assets/seed/eric-graham.webp',
+    headline: 'Entrepreneur, author, speaker and coach. Founder of Sovereign Mastery, speaking on personal sovereignty, self-mastery, wealth identity and human potential in the age of AI',
+    speakerType: 'Keynote speaker',
+    topics: ['Entrepreneurship', 'Motivation', 'Leadership'],
+    formats: ['Keynote'],
+    location: 'Pisac, Peru',
+    languages: 'English',
+    travel: '',
+    audience: 'Entrepreneurs, business owners and business events',
+    fee: '',
+    shortBio: 'Eric Graham is an entrepreneur, author, speaker and coach, and the founder of Sovereign Mastery. A former US Air Force servicemember and instrument-rated pilot, he has spent three decades building over 20 companies.',
+    bio: 'Eric Graham is an entrepreneur, author, speaker and coach, and the founder of Sovereign Mastery. A former United States Air Force servicemember (1992-1996) and instrument-rated pilot, he previously built a seven-figure aviation retail business, Aces Pilot Shop, and has spent three decades building over 20 companies.\nHe speaks on personal sovereignty, self-mastery, wealth identity, and human potential in the age of AI. He is based in Pisac, Peru, and is Founder and President of the Global Retreat & Resort Association.\nHe has given 50+ speeches and talks.',
+    talks: [
+      { title: 'Optimizing Website Conversion Rates', format: 'Keynote', length: '90 minutes',
+        summary: 'A 90-minute keynote for Russell Brunson on conversion rate optimization for digital businesses and marketing funnels.',
+        takeaways: [] },
+      { title: 'The Fundamentals of Business', format: 'Talk', length: '',
+        summary: 'The fundamentals of business, for the Unity Hub Entrepreneurs brunch.',
+        takeaways: [] },
+      { title: 'Advanced Video Persuasion', format: 'Talk', length: '',
+        summary: 'Advanced video persuasion, for Vince Tan in Thailand.',
+        takeaways: [] }
+    ],
+    events: [],
+    quotes: [],
+    links: { website: 'https://ericgraham.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/theericgraham', instagram: 'https://www.instagram.com/ericlgraham/' },
+    bookingEmail: 'realericgraham@gmail.com',
+    published: true, featured: false, consent: true, consentNote: 'Requested a free listing and website on speakerfolio.com (SF-3702, Free plan, Headliner template), 2 Dec 2026'
   }
 ];
 
