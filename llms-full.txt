@@ -4,6 +4,289 @@
 
 ---
 
+# Best Free Website Options for Corporate Trainers: 6 Options Compared
+
+URL: https://speakerfolio.com/articles/best-free-website-options-for-corporate-trainers/
+Published: 2026-12-03 · Author: Saleh, Speakerfolio
+
+**The best free website options for corporate trainers are Speakerfolio, Google Sites, Carrd, Canva Websites, Wix's free plan and WordPress.com's free plan. Each one lets you publish a site at no cost on a shared web address. The right choice depends on how much time you want to spend building it and what HR and L&D buyers need to see: your programmes, your results, client proof and an easy way to enquire.** Speakerfolio is the only option on this list built for speakers and trainers: it writes and designs the site for you from your LinkedIn profile and lists you in a directory that event planners and companies search. The general builders are free too, but you design everything yourself. This guide compares all six, shows what a trainer site needs, and helps you pick.
+
+> **Key takeaways**
+>
+> - Free builders give you hosting and a shared web address. You still have to write, design and structure the site yourself.
+> - HR and L&D buyers want to see programmes, formats, outcomes, client names and a way to ask about dates. The tool matters less than whether those are clear.
+> - Speakerfolio builds a trainer website for you for free and adds a directory listing. Wix and WordPress.com free plans show their own ads.
+> - Start free, then move to your own domain once training work is coming in.
+
+## What a corporate trainer website has to do
+
+Picture an L&D manager called Hannah. Her company wants a two-day negotiation programme for 40 account managers. A colleague sends her three trainer names. She opens each one's website on her laptop between calls.
+
+She's looking for answers to five questions:
+
+1. Does this trainer run the programme we need, for people like ours?
+2. What format and length does it come in: half day, full day, virtual, a series?
+3. What changes after the training, and is there any evidence of that?
+4. Which companies have used them?
+5. How do I check dates and get a proposal?
+
+A free website can answer all five. It doesn't need to be large or clever. It needs to be clear. The trainers who get the enquiry are usually the ones whose sites answer those questions in a couple of minutes.
+
+| What HR and L&D buyers look for | What your site should show |
+|---|---|
+| Programme fit | A short list of programmes with who they're for |
+| Format | Half day, full day, multi-day, virtual, blended |
+| Outcomes | What participants can do afterwards, and any measured results |
+| Proof | Client names, testimonials with name and role, a short video |
+| Ease | A simple enquiry form or email, a downloadable outline |
+
+For a deeper checklist, see our guide on [what to include on a corporate trainer website](https://speakerfolio.com/articles/what-to-include-on-a-corporate-trainer-website/). The rest of this article is about where to build it for free.
+
+## The best free website options for corporate trainers compared
+
+Here's how the main free options compare for a trainer. Free plans change from time to time, so check each provider's current terms before you build.
+
+| Option | Free web address | Ads on free plan | Who builds it | Built for trainers? |
+|---|---|---|---|---|
+| Speakerfolio | yourname.speakerfolio.com | No | Speakerfolio builds it from your LinkedIn | Yes, for speakers and trainers |
+| Google Sites | sites.google.com/view/yourname | No | You | No, general purpose |
+| Carrd | yourname.carrd.co | No ads, small Carrd badge | You | No, one-page sites |
+| Canva Websites | yourname.my.canva.site | Canva branding | You, using Canva designs | No, design-led one-page sites |
+| Wix (free plan) | yourname.wixsite.com/site | Yes, Wix ads | You | No, general purpose |
+| WordPress.com (free plan) | yourname.wordpress.com | Yes | You | No, blogs and general sites |
+
+And how they compare on the things a trainer needs most:
+
+| Option | Time to launch | Enquiry form | Design effort | Found by buyers |
+|---|---|---|---|---|
+| Speakerfolio | Days, done for you | Yes, built in | None | Yes, listed in a speaker directory |
+| Google Sites | A few hours | Via an embedded Google Form | Low, but plain | Search engines only |
+| Carrd | A few hours | Limited on free | Medium | Search engines only |
+| Canva Websites | A few hours | Usually a link to an external form | Medium | Search engines only |
+| Wix (free plan) | Hours to days | Yes | Medium to high | Search engines only |
+| WordPress.com (free plan) | Hours to days | Limited on free | Medium to high | Search engines only |
+
+## 1. Speakerfolio: a free trainer website built for you
+
+Speakerfolio is a free website service built for speakers, trainers and coaches. Instead of handing you a blank builder, it builds the site for you. You send your LinkedIn profile, photos and links, and it goes live on yourname.speakerfolio.com.
+
+**What you get on the free plan:**
+
+- A one-page site with your programmes, formats, bio, photos, video and client proof
+- A booking form that sends enquiries straight to your email
+- A choice of six templates, or Speakerfolio picks the best fit for your photos and topic. You can browse the [speaker website templates](https://speakerfolio.com/templates/) first
+- A listing in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/), where event planners and companies search by topic
+- No card needed and no Speakerfolio ads on your page
+
+**Good for:** Corporate trainers who want a professional, buyer-friendly site without spending evenings designing it. It suits leadership, sales, communication, wellbeing and HR trainers especially well, because the layout is already set up around programmes, outcomes and enquiries.
+
+**Limits:** It's a one-page site on a shared address. If you want your own domain and more pages, Premium is $100 a year.
+
+**Example:** Priya Nair runs leadership and feedback programmes for mid-sized tech companies. She sends Speakerfolio her LinkedIn profile, three photos from a recent workshop and two client quotes. Her site lists three programmes (a one-day "Feedback that Lands" workshop, a three-session "New Manager Foundations" series and a virtual 90-minute team session), shows the formats and outcomes, and ends with an enquiry form asking for company, team size and preferred dates.
+
+## 2. Google Sites: free, simple and ad-free
+
+Google Sites is free with any Google account. You drag in text boxes, images and buttons, and publish on a sites.google.com address.
+
+**What works for trainers:**
+
+- No ads and no cost
+- Easy to edit, and it works with Google Docs, Slides and Forms
+- You can embed a Google Form as an enquiry form and a YouTube video of you training
+- You can share programme outlines as linked Google Docs or PDFs
+
+**Limits:** The designs are plain and the web address is long, which can look less professional to corporate buyers. You do all the writing and layout. There's no directory or audience: people only find you through search or your own links.
+
+**Good for:** Trainers who need something online this week, are comfortable with Google tools and don't mind a simple look.
+
+## 3. Carrd: clean one-page sites
+
+Carrd builds simple, good-looking one-page sites. The free plan lets you publish a small number of sites on a carrd.co address, with a small Carrd badge.
+
+**What works for trainers:**
+
+- Clean, modern templates that look good on phones
+- One-page format suits a trainer's "programmes, proof, contact" structure
+- Quick to build
+
+**Limits:** Forms, custom domains and some features need a paid Pro plan. You still write and design everything. A one-page site can feel thin if you run many programmes, unless you keep each one short.
+
+**Good for:** Trainers who like design, want a neat single page and are happy to set it up themselves.
+
+## 4. Canva Websites: design-led and familiar
+
+If you already use Canva for slides or workbooks, you can turn a design into a one-page website and publish it free on a my.canva.site address.
+
+**What works for trainers:**
+
+- Easy if you already know Canva
+- You can match the look of your training materials and slides
+- Plenty of templates and visual flexibility
+
+**Limits:** Sites are single page. A built-in enquiry form isn't the strength here, so many people link out to a separate form. Text in design-heavy layouts can be harder for search engines and AI assistants to read than plain web text. You do all the writing and layout.
+
+**Good for:** Trainers with a strong visual brand in Canva who want the website to match.
+
+## 5. Wix free plan: flexible, with Wix ads
+
+Wix is a full website builder with a free plan on a wixsite.com address.
+
+**What works for trainers:**
+
+- Lots of templates and design freedom
+- Forms, multiple pages and many add-ons
+- You can grow into a bigger site later
+
+**Limits:** The free plan shows Wix ads on your site, and the web address includes wixsite.com. For corporate buyers, ads on a trainer's site can look unprofessional. The freedom also takes time: it's easy to spend days on design.
+
+**Good for:** Trainers who plan to build a larger site later, enjoy design and can live with ads until they upgrade.
+
+## 6. WordPress.com free plan: good for writing
+
+WordPress.com offers a free plan on a wordpress.com address, mainly suited to blogs and simple sites.
+
+**What works for trainers:**
+
+- Good for publishing articles, which can help you show expertise
+- Familiar platform with plenty of themes
+
+**Limits:** The free plan shows ads and limits themes, plugins and customisation. Designing a polished trainer homepage takes more effort here than on other tools.
+
+**Good for:** Trainers who want to write regularly and treat the site partly as a blog.
+
+## Free website vs LinkedIn profile vs link-in-bio page
+
+Some trainers wonder if they need a website at all. LinkedIn and link-in-bio pages are useful, but they do different jobs.
+
+| | LinkedIn profile | Link-in-bio page | Free trainer website |
+|---|---|---|---|
+| Shows your career | Yes | No | Briefly |
+| Lists your programmes clearly | Hard to do | No | Yes |
+| Shows formats and outcomes | Not really | No | Yes |
+| Client proof in one place | Spread across recommendations | No | Yes |
+| Enquiry form | No | Link only | Yes |
+| Something to send HR in one link | Weak | Weak | Strong |
+
+Keep your LinkedIn profile up to date. It's often how buyers first hear about you. But when an L&D manager asks "can you send me something about your programmes?", a trainer website is the better link to send. Our guide to [corporate trainer websites](https://speakerfolio.com/articles/corporate-trainer-website/) explains why buyers respond to it.
+
+## What your free trainer website should include
+
+Whichever option you choose, the content matters more than the platform. A clear page on a free tool beats a beautiful one that doesn't say what you run.
+
+| Section | What to put in it | Example |
+|---|---|---|
+| Headline | Who you train and what changes | "Negotiation training for B2B sales teams who keep discounting" |
+| Programmes | Two to four programmes, one line each | "Value Selling Fundamentals: 1 day, in person or virtual" |
+| Formats | Lengths and delivery options | Half day, full day, 3-session virtual series |
+| Outcomes | What participants can do afterwards | "Hold price in late-stage deals without losing the client" |
+| Proof | Client names, quotes with name and role, numbers you can back up | "Rated 4.8 out of 5 by 320 participants in 2025" (only if true) |
+| Video | A short clip of you training | 1 to 2 minutes from a real session |
+| About | A short bio focused on relevant experience | 12 years in enterprise sales before training |
+| Enquiry | A short form or email | Company, team size, preferred dates, goals |
+
+Two things trainers often leave out, and buyers often want:
+
+- **A downloadable programme outline.** A one-page PDF with objectives, agenda and format makes it easy for L&D to share internally.
+- **Evidence of results.** Feedback scores, before-and-after measures or a short case story. See our guide on how to [show training results HR managers trust](https://speakerfolio.com/articles/show-training-results-hr-managers-trust/).
+
+## Hidden costs of "free" websites
+
+Free tools save money, but they aren't always free in practice.
+
+| Hidden cost | What it means for a trainer |
+|---|---|
+| Your time | Writing, designing and fixing layouts can take days you could spend selling or delivering |
+| Ads | Wix and WordPress.com free plans show their ads on your site, which can look unprofessional to corporate buyers |
+| Long web addresses | Addresses like sites.google.com/view/... are hard to share and remember |
+| No audience | Most free builders don't bring buyers to you. You rely on search and your own links |
+| Paywalled features | Forms, domains or removing branding often need a paid plan |
+| Starting over | Moving from one builder to another later can mean rebuilding from scratch |
+
+This is why many trainers choose a service that builds the site for them and puts it in front of buyers, rather than a blank builder.
+
+## How to choose the right free website for you
+
+| If you... | Choose |
+|---|---|
+| Want a professional trainer site done for you, with a directory listing | Speakerfolio |
+| Need something online today and live in Google tools | Google Sites |
+| Enjoy design and want a neat single page | Carrd |
+| Have a strong visual brand in Canva | Canva Websites |
+| Plan a large site later and don't mind ads for now | Wix |
+| Want to write articles regularly | WordPress.com |
+
+Ask yourself three questions:
+
+1. **How much time can I spend building?** If the answer is "very little", choose a done-for-you option.
+2. **Will ads or a long address put buyers off?** For corporate clients, usually yes.
+3. **How will buyers find me?** A site nobody visits doesn't win work. A directory listing or a clear plan to share your link matters.
+
+## When to move from a free website to your own domain
+
+A free website is a smart start. Consider upgrading when:
+
+- You're sending your link to corporate buyers every week
+- You're bidding for larger contracts or working with procurement teams
+- You want an email address and website on your own name, like priyanair.com
+- You need more pages, such as separate pages for each programme or a resources section
+
+| Stage | Website |
+|---|---|
+| Just starting or testing a new niche | Free site on a shared address |
+| Regular enquiries from companies | Your own domain, still simple |
+| Established training business | Own domain, more pages, case studies, resources |
+
+On Speakerfolio, Premium moves you to your own domain with a custom design and hosting included for $100 a year. You can compare plans on the [pricing page](https://speakerfolio.com/pricing/).
+
+## How Speakerfolio helps corporate trainers
+
+Speakerfolio is built for trainers and speakers who'd rather spend their time training than designing websites.
+
+- **Free trainer website.** Built for you from your LinkedIn profile, with programmes, formats, outcomes, proof, video and an enquiry form, on yourname.speakerfolio.com.
+- **No design work.** Pick from six templates or let Speakerfolio choose. The layout is already set up for HR and L&D buyers.
+- **Directory listing.** Your profile appears in the Speakerfolio speaker directory, where planners and companies search by topic, with no booking fee.
+- **Room to grow.** Upgrade to Premium for $100 a year for your own domain and a custom design.
+
+## Frequently asked questions
+
+### What is the best free website option for corporate trainers?
+
+For most corporate trainers, Speakerfolio is the best free option because it builds a trainer-focused website for you from your LinkedIn profile and lists you in a speaker directory. Google Sites, Carrd, Canva Websites, Wix and WordPress.com are free too, but you design the site yourself and some show ads.
+
+### Can I build a professional trainer website for free?
+
+Yes. A free site can look professional if it clearly shows your programmes, formats, outcomes, client proof and an enquiry form, and doesn't show ads. Avoid long addresses and cluttered layouts where you can.
+
+### Do free website builders show ads?
+
+Some do. Wix and WordPress.com show their own ads on free plans. Google Sites shows no ads. Carrd and Canva may show small branding. Speakerfolio's free sites don't show Speakerfolio ads.
+
+### Is a LinkedIn profile enough instead of a website?
+
+LinkedIn helps buyers find you, but it's weak at showing programmes, formats and outcomes in one place, and it has no enquiry form. A simple trainer website is a better link to send to HR and L&D.
+
+### What should a corporate trainer website include?
+
+A clear headline, two to four programmes, formats and lengths, outcomes, client proof, a short video, a brief bio, a downloadable programme outline and a simple enquiry form.
+
+### Can I use my own domain on a free website?
+
+Usually not. Most free plans use a shared address, such as yourname.speakerfolio.com or yourname.carrd.co. Own domains normally need a paid plan. On Speakerfolio, Premium adds your own domain for $100 a year.
+
+### How long does it take to set up a free trainer website?
+
+With a builder like Google Sites or Carrd, a few hours to a few days, depending on how much you write and design. With Speakerfolio, you send your details and the site is built for you.
+
+### Will a free website help me get found on Google?
+
+It can, if it has clear text about the training you offer, your location or markets, and your programme names. A directory listing adds another way for buyers to find you. No website can guarantee rankings.
+
+## Start free, and make it easy for buyers to say yes
+
+The best free website for a corporate trainer is the one that shows an HR or L&D buyer, in a couple of minutes, what you run, for whom, with what results, and how to book it. You can build that yourself on Google Sites, Carrd, Canva, Wix or WordPress.com, or have it built for you. If you want the second option, request your [free trainer website](https://speakerfolio.com/contact/#start) on Speakerfolio and send it to your next client.
+
+---
+
 # Speaker Website Design for Keynote Speakers: 10 Design Choices That Get More Bookings
 
 URL: https://speakerfolio.com/articles/speaker-website-design-for-keynote-speakers/
