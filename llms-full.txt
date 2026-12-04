@@ -4,6 +4,283 @@
 
 ---
 
+# Free Personal Website for Founders Who Speak: What to Include and Where to Build It
+
+URL: https://speakerfolio.com/articles/free-personal-website-for-founders-who-speak/
+Published: 2026-12-04 · Author: Saleh, Speakerfolio
+
+**A free personal website for founders who speak is a simple page about you, not your company. It shows the topics you speak on, a short bio, a photo, a clip of you on stage and a way for organisers, journalists and podcast hosts to reach you. Your company site sells the product, while a personal site helps people decide whether to invite you.** You can build one for free on general tools like Google Sites or Carrd. You can also have Speakerfolio build it for you from your LinkedIn profile, on yourname.speakerfolio.com, with a listing in its speaker directory. This guide explains what a founder's personal site should include, how it differs from your company site, the free options and when to move to your own domain.
+
+> **Key takeaways**
+>
+> - Your company website answers "what does the product do?" A personal website answers "who is this founder, and should we put them on stage?"
+> - Organisers, podcast hosts and journalists look for talk topics, a bio they can copy, a headshot, a video clip and contact details.
+> - A free personal site on a shared address is enough to start. Move to your own domain once invitations and press requests are regular.
+> - Keep it separate from your company so it survives a pivot, an exit or a new venture.
+
+## Why founders who speak need a personal website
+
+Lena Hoffmann founded a payroll startup for small restaurants. After a good talk at a local founders' meetup, three people ask for "a link with more about you." One runs a hospitality podcast. One is organising a fintech conference. One writes for a regional business newspaper.
+
+Lena sends her company website. The podcast host finds pricing tables and a "Book a demo" button, but no bio, no headshot and nothing about what Lena would talk about. The conference organiser has to dig through LinkedIn to piece together her story. The journalist emails asking for a photo and a short bio, and waits two days for a reply.
+
+None of them say no. But each step is slower than it needs to be, and slow is how invitations quietly go to someone else.
+
+A founder's personal website fixes that. It gives every organiser, host and reporter one link with everything they need.
+
+| Who looks you up | What they want to find |
+|---|---|
+| Event organisers | Talk topics, formats, a video clip, past events, contact |
+| Podcast hosts | Your story, topics, a headshot, links |
+| Journalists | A short bio, a headshot, your role, a quick way to reach you |
+| Investors | Who you are, what you've built, how you think |
+| Candidates you want to hire | The founder behind the company, your values |
+| AI assistants and search engines | Clear text about who you are and what you speak on |
+
+## Personal website vs company website: what's the difference?
+
+Many founders assume the company site is enough. It isn't built for this job.
+
+| | Company website | Founder personal website |
+|---|---|---|
+| Main question it answers | What does the product do, and should I buy it? | Who is this founder, and should I invite them? |
+| Main audience | Customers | Organisers, hosts, press, investors, candidates |
+| Call to action | Book a demo, start a trial | Invite to speak, request an interview |
+| Content | Features, pricing, case studies | Talk topics, bio, video, past events, press |
+| Tone | Brand voice | Your own voice |
+| Lifespan | Lives with the company | Lives with you, through pivots and exits |
+
+The last row matters more than it seems. Founders change companies. If your speaking profile lives on your company site, it disappears when you pivot, sell or move on. A personal site keeps your talks, press and story in one place for the rest of your career.
+
+There's another benefit. A personal site lets you speak about bigger topics than your product, such as leadership, fundraising, building a team or your industry's future, without making your company site feel off-message.
+
+## What a founder's personal website should include
+
+Keep it to one page at first. Each section answers one question an organiser or host has.
+
+| Section | What to include | Example |
+|---|---|---|
+| Headline | Who you are and what you speak on | "Founder of Tablefin. Talks on building fintech for small businesses and raising your first round" |
+| Talk topics | Two or three talks with one line each | "From spreadsheet to seed: what we learned raising our first $1.2M" |
+| Short bio | 80 to 120 words, third person, ready to copy | Your role, what you've built and one personal detail |
+| Photos | A clean headshot and a photo on stage | Downloadable at good resolution |
+| Video | A clip of you speaking | A 1 to 3 minute clip from a talk or podcast |
+| Past events and press | Where you've spoken and been featured | Meetups, podcasts, panels, articles |
+| Formats | What you're open to | Keynote, fireside chat, panel, podcast guest, workshop |
+| Contact | An email or form | Goes straight to you, not to sales |
+
+A few details make a big difference:
+
+- **Write your bio in two lengths.** A short version of about 50 words for event programmes and a longer one of about 120 words for introductions. Add a copy button if your tool allows it.
+- **Name your company, but don't sell it.** One line and a link is enough. Organisers want your lessons, not a product demo.
+- **Use real numbers only if you can share them.** "Grew to 4,000 restaurant customers" is strong if it's true and public. If not, describe the journey without figures.
+- **Show your face clearly.** Hosts need a headshot for promotion, and audiences connect with a person, not a logo.
+
+For help with the bio itself, see our guide on [how to write a speaker bio](https://speakerfolio.com/articles/how-to-write-a-speaker-bio-planners-can-actually-use/) that planners can use.
+
+## Choosing talk topics as a founder
+
+Your talk topics are the most important part of the page. Organisers book topics, not job titles.
+
+Strong founder talks usually come from one of four places:
+
+| Source | Example talk title |
+|---|---|
+| A hard lesson | "We nearly ran out of money in month 11. Here's what saved us" |
+| A specific skill you've built | "Hiring your first ten people without a recruiter" |
+| Your industry insight | "What restaurant owners really want from software" |
+| Your founder journey | "From line cook to fintech founder" |
+
+Write each topic as a clear title with one line saying what the audience gets. Avoid vague topics like "Entrepreneurship" or "Innovation." Specific titles get booked because the organiser can picture the session.
+
+If you're still working out how founders get onto stages in the first place, our guide on [how founders get invited to speak at startup events](https://speakerfolio.com/articles/how-founders-get-invited-to-speak-at-startup-events/) covers where invitations come from and how to pitch.
+
+## Free personal website options for founders
+
+You don't need to pay to get a founder personal site online. Here are the main free options. Free plans change, so check each provider's current terms.
+
+| Option | Free web address | Ads | Who builds it | Speaker-focused |
+|---|---|---|---|---|
+| Speakerfolio | yourname.speakerfolio.com | No | Speakerfolio builds it from your LinkedIn | Yes |
+| Google Sites | sites.google.com/view/yourname | No | You | No |
+| Carrd | yourname.carrd.co | No ads, small Carrd badge | You | No |
+| Canva Websites | yourname.my.canva.site | Canva branding | You | No |
+| Wix (free plan) | yourname.wixsite.com/site | Yes, Wix ads | You | No |
+| Notion public page | A notion.site address | No | You | No |
+
+How they compare for a busy founder:
+
+| Option | Time to launch | Contact form | Design effort | Helps people find you |
+|---|---|---|---|---|
+| Speakerfolio | Days, done for you | Yes | None | Listed in a speaker directory |
+| Google Sites | A few hours | Via Google Forms | Low, plain look | Search only |
+| Carrd | A few hours | Limited on free plan | Medium | Search only |
+| Canva Websites | A few hours | Usually an external form | Medium | Search only |
+| Wix (free plan) | Hours to days | Yes | Medium to high | Search only |
+| Notion public page | An hour | No | Low, document style | Search only |
+
+**Speakerfolio** is built for people who speak. You send your LinkedIn profile, photos and links, and it builds a one-page site with your talks, bio, video, past events and a contact form. You can pick from six [speaker website templates](https://speakerfolio.com/templates/) or let Speakerfolio choose. Your profile also appears in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/), where organisers search by topic.
+
+**Google Sites** is free and ad-free, and fine for a simple page if you don't mind a plain look and a long address.
+
+**Carrd** makes clean one-page sites and suits founders who enjoy design, though forms and custom domains need a paid plan.
+
+**Canva Websites** suits founders who already design slides and social posts in Canva and want the site to match.
+
+**Wix's free plan** gives lots of freedom but shows Wix ads, which can look out of place for a founder pitching investors and conferences.
+
+**A Notion public page** is quick, and familiar to many startup people, but it reads like a document rather than a speaker page.
+
+For a deeper side-by-side look at free tools, our comparison of the [best free website options for corporate trainers](https://speakerfolio.com/articles/best-free-website-options-for-corporate-trainers/) covers the same builders in more detail.
+
+## Why not just use LinkedIn?
+
+LinkedIn is where many organisers first find founders, so keep it up to date. But it isn't a replacement for a personal site.
+
+| | LinkedIn profile | Founder personal website |
+|---|---|---|
+| Shows your career | Yes | Briefly |
+| Lists talk topics clearly | Hard to do | Yes |
+| Video of you speaking | Buried in posts | Front and centre |
+| Bio and headshot ready to download | No | Yes |
+| Contact form for invitations | No | Yes |
+| You control the layout and message | No | Yes |
+| Works if the platform changes its rules | No | Yes |
+
+Use both. LinkedIn is where you share lessons and get noticed. Your personal website is the link you send when someone says "tell me more."
+
+## How a personal website helps founders beyond speaking
+
+A personal site is built for speaking invitations, but founders find it useful in other ways too.
+
+- **Fundraising.** Investors often look up founders before a first meeting. A clear page with your story, talks and press gives a better first impression than a sparse search result.
+- **Hiring.** Strong candidates want to know who they'll work for. A page with your talks and values helps them decide.
+- **Press.** Journalists on deadline can grab your bio and headshot without waiting for a reply.
+- **Partnerships.** People in your industry can see your expertise in one place.
+- **AI search.** People increasingly ask AI assistants about founders and speakers on a topic. Clear, plain text about who you are and what you speak on makes it easier for those tools to describe you accurately. No website can guarantee a mention, but a clear one makes it more likely.
+
+## Common mistakes on founder personal websites
+
+| Mistake | Why it hurts | Fix |
+|---|---|---|
+| Turning it into a second company site | Organisers can't see the talk, only the product | Keep the company to one line and a link |
+| No talk topics | Organisers can't picture the session | Add two or three specific titles |
+| A long autobiography | Busy people won't read it | A short bio in two lengths |
+| No video | Organisers can't judge your delivery | Add any clip, even from a podcast |
+| Contact goes to sales@ | Invitations get lost | Use your own email or a form to you |
+| A logo instead of your face | Hosts can't promote you | Use a clear headshot |
+| Never updated | Looks inactive | Add each new talk or podcast as it happens |
+
+## A simple one-page layout you can copy
+
+If you're building it yourself, use this order:
+
+1. **Hero:** your photo (ideally on stage), your name, a one-line headline and an "Invite me to speak" button
+2. **Talks:** two or three topics with one line each
+3. **Video:** one short clip
+4. **About:** a short bio with a copy option, and a downloadable headshot
+5. **Past events and press:** a simple list or row of names
+6. **Contact:** a short form asking for name, email, organisation, event date and a message
+
+Here's an example of how that might read for a founder:
+
+> **Lena Hoffmann**
+>
+> Founder of Tablefin. Talks on fintech for small businesses, raising a first round and building for restaurant owners.
+>
+> **Talks**
+>
+> - From spreadsheet to seed: what we learned raising our first round
+> - What restaurant owners really want from software
+> - Building a product with customers who hate software
+>
+> **Formats:** Keynote, fireside chat, panel, podcast guest
+>
+> **Recent:** Berlin Startup Night, The Hospitality Tech Podcast, FinTech Week panel
+>
+> [Invite Lena to speak]
+
+## Free site or your own domain?
+
+A free site on a shared address is a smart starting point. It costs nothing and gets you a link to share today.
+
+Think about moving to your own domain, such as lenahoffmann.com, when:
+
+- You're sending your link to organisers or journalists most weeks
+- You're speaking at bigger conferences or doing paid talks
+- You want your name to be the address people remember
+- You need more pages, such as a press kit or a blog
+
+| Stage | Website |
+|---|---|
+| First talks and podcasts | Free site on a shared address |
+| Regular invitations and press | Your own domain, still simple |
+| Established speaker or multi-time founder | Own domain, more pages, press kit, articles |
+
+On Speakerfolio, Premium moves you to your own domain with a custom design and hosting included for $100 a year. You can compare plans on the [pricing page](https://speakerfolio.com/pricing/).
+
+## How to set up a free founder website this week
+
+| Day | What to do |
+|---|---|
+| Day 1 | Write two or three talk titles and a one-line headline |
+| Day 2 | Write your bio in a short and a long version |
+| Day 3 | Pick a headshot and any stage photo, and find a video clip |
+| Day 4 | List past events, podcasts and press, even small ones |
+| Day 5 | Build the page, or send your details to Speakerfolio to build it for you |
+| Day 6 | Check it on your phone and test the contact form |
+| Day 7 | Add the link to your LinkedIn, email signature and social bios |
+
+## How Speakerfolio helps founders who speak
+
+Speakerfolio is built for people who speak, including founders who'd rather spend their time on the company than on web design.
+
+- **A free personal website, built for you.** Send your LinkedIn profile, photos and links, and Speakerfolio builds a one-page site on yourname.speakerfolio.com with your talks, bio, video, past events and a contact form. No card needed.
+- **Your story, not your product.** The layout is set up for organisers, hosts and press, so your company stays a supporting line.
+- **A listing in the speaker directory.** Organisers searching by topic can find you and contact you directly, with no booking fee.
+- **Six templates.** Pick a style that suits you, or let Speakerfolio choose one that fits your photos.
+- **Premium for $100 a year.** Use your own domain and get a custom design when you're ready.
+
+## Frequently asked questions
+
+### Do founders need a personal website if they have a company website?
+
+If you speak, yes. Your company website sells the product. A personal website shows organisers, podcast hosts and journalists who you are, what you speak about and how to invite you, and it stays with you if you change companies.
+
+### What should a founder's personal website include?
+
+A one-line headline, two or three talk topics, a short bio in two lengths, a headshot and stage photo, a video clip, past events and press, the formats you offer and a contact form that comes to you.
+
+### Can I get a free personal website as a founder?
+
+Yes. Speakerfolio builds founders who speak a free personal website from their LinkedIn profile, on yourname.speakerfolio.com, with a directory listing. Google Sites, Carrd, Canva Websites, Wix and Notion also offer free options you build yourself.
+
+### Should my personal website mention my startup?
+
+Yes, briefly. Name it in your headline or bio and link to it, but keep the focus on your story and talks. Organisers invite founders to share lessons, not to pitch.
+
+### Is LinkedIn enough for founders who speak?
+
+LinkedIn helps people find you, but it isn't built for talk topics, downloadable bios and headshots, video or invitations. A personal website is a better link to send when someone asks for more.
+
+### When should I move to my own domain?
+
+When you're sending your link to organisers or press regularly, speaking at bigger events, or want your name as the web address. On Speakerfolio, Premium adds your own domain for $100 a year.
+
+### Will a personal website help me get speaking invitations?
+
+It makes it easier for organisers to say yes once they hear your name, and a directory listing adds another way for them to find you. It doesn't replace pitching and networking, but it makes both work better.
+
+### How long does it take to set up?
+
+With a do-it-yourself builder, a few hours to a few days. With Speakerfolio, you send your details and the site is built for you.
+
+## One link for every "tell me more"
+
+Every talk, podcast and interview leads to the same moment: someone asks for more about you. A free personal website gives them your story, your talks, a clip and a way to reach you, in one link that stays yours through every company you build. Request your [free speaker website](https://speakerfolio.com/contact/#start) on Speakerfolio and have it ready before your next talk.
+
+---
+
 # Best Free Website Options for Corporate Trainers: 6 Options Compared
 
 URL: https://speakerfolio.com/articles/best-free-website-options-for-corporate-trainers/
