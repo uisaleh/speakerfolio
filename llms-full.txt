@@ -4,6 +4,321 @@
 
 ---
 
+# Free Speaker Website for AI and Tech Speakers: What to Include So Planners Trust You
+
+URL: https://speakerfolio.com/articles/free-speaker-website-for-ai-and-tech-speakers/
+Published: 2026-12-06 · Author: Saleh, Speakerfolio
+
+**A free speaker website for AI and tech speakers should prove three things quickly: that you work with the technology, not just talk about it; that your material is current; and that you can explain it to the audience in the room, whether that's engineers, executives or a mixed crowd. The page itself can be simple. A clear headline, talks labelled by audience level, a short demo or stage clip, credentials planners can check, a note on vendor ties and a booking form are enough.** You can build one yourself for free on GitHub Pages, Carrd or Google Sites. Or you can have Speakerfolio build it for you from your LinkedIn profile, on yourname.speakerfolio.com, with a listing in a speaker directory that event planners search by topic. This guide covers what an AI or tech speaker website needs, how it differs from a general speaker site, and which free option fits.
+
+> **Key takeaways**
+>
+> - AI and tech audiences are quick to spot hype. Your website has to show hands-on work: products shipped, systems built, research done or teams led.
+> - Label every talk by audience level, such as executive, practitioner or technical. Planners need to know you'll pitch it right.
+> - Show that your content is current with a "last updated" note on each talk and recent events.
+> - Be open about vendor ties. Organisers increasingly ask, and saying so up front builds trust.
+> - A free site is enough to start. Speakerfolio builds one for you, and GitHub Pages suits speakers who prefer to code it themselves.
+
+## Why AI and tech speakers need a different kind of website
+
+Every speaker website has the same basic job: help a planner decide to book you. But planners booking an AI or tech speaker carry an extra worry, and it shapes everything they look for.
+
+Over the past few years, a lot of people have started calling themselves AI experts. Some of them have built and shipped real systems. Others have read the same articles as everyone else and repackaged them as keynotes. Conference organisers, corporate event teams and L&D leads know this. When they open your website, they're not only asking "is this speaker good on stage?" They're asking "does this person actually know what they're talking about, and will they still be right in six months?"
+
+A general speaker site, with a nice photo, an inspiring headline and a list of past clients, doesn't answer that. An AI or tech speaker site has to show its working.
+
+Consider two speakers a planner might compare for a session on AI agents at a financial services conference.
+
+The first site opens with a stock image of a glowing brain, the headline "The Future Is Now," and a talk called "AI Will Change Everything." There's no mention of what the speaker has built. The most recent event listed is from 2023.
+
+The second site opens with a photo of the speaker on stage beside a live demo. The headline reads "Keynotes and workshops on deploying AI agents in regulated industries." There are three talks, each tagged "Executive" or "Technical," each with a line saying when it was last updated. A short clip shows the speaker walking an audience through an agent handling a real-world task. The about section mentions eight years building machine learning systems at a bank, links to a GitHub profile and two published papers, and notes plainly that the speaker has no paid relationship with any AI vendor.
+
+The second speaker gets the shortlist. Not because the site is more beautiful, but because it answers the planner's real question.
+
+| What planners worry about with AI and tech speakers | What your website should show |
+|---|---|
+| "Are they a practitioner or a commentator?" | Products, systems, research or teams you've worked on |
+| "Will this be out of date by the event?" | A last-updated note on each talk, recent events |
+| "Is this too technical or not technical enough?" | Each talk labelled by audience level |
+| "Are they secretly selling a product?" | A clear note on vendor ties and sponsorships |
+| "Can they explain it without jargon?" | A short clip of you explaining something complex simply |
+| "Will the demo break on stage?" | A recorded demo clip and a note on backup plans |
+
+## What a free AI or tech speaker website should include
+
+Most AI and tech speakers need only one well-structured page to start. Here's what belongs on it, in roughly the order a planner wants to see it.
+
+### 1. A headline that names your specialism and your audience
+
+"AI speaker" is too broad to be useful. There are AI speakers on strategy, ethics, security, healthcare, marketing, robotics, data infrastructure and much more. A planner searching for a speaker on AI governance for public sector leaders won't stop at a headline that just says "AI keynote speaker."
+
+Name the slice of AI or technology you own and who you speak to:
+
+| Too vague | Clear and specific |
+|---|---|
+| "AI keynote speaker" | "Keynotes on AI governance for public sector leaders" |
+| "Tech futurist" | "Talks on cybersecurity for boards and non-technical executives" |
+| "Innovation expert" | "Workshops on putting AI agents to work in customer service teams" |
+| "Digital transformation speaker" | "Keynotes on data strategy for mid-sized manufacturers" |
+
+If you're still narrowing down your niche, our guide on [how to become a paid AI keynote speaker](https://speakerfolio.com/articles/how-to-become-a-paid-ai-keynote-speaker/) walks through choosing an AI niche you can own.
+
+### 2. Talks labelled by audience level
+
+This is the single most useful thing an AI or tech speaker can add to a website, and most don't.
+
+A talk on large language models can be pitched at a boardroom that wants business implications, a product team that wants practical use cases or a room of engineers who want architecture and trade-offs. The same title means very different things to each. Planners know that a mismatch is one of the fastest ways to get poor feedback scores.
+
+Label each talk clearly:
+
+| Level | Who it's for | What they expect |
+|---|---|---|
+| Executive | Boards, C-suite, senior leaders | Strategy, risk, investment, decisions, no code |
+| Practitioner | Managers, product, marketing, operations | Use cases, workflows, tools, what to try on Monday |
+| Technical | Engineers, data scientists, developers | Architecture, trade-offs, code, benchmarks |
+| Mixed | Conferences and all-hands with varied roles | Clear concepts, relatable examples, optional depth |
+
+Then write each talk with a title, an audience label, a format and length, and three outcomes:
+
+> **Agents in production: what actually breaks**
+> *Technical · 45-minute keynote or 3-hour hands-on workshop · Last updated November 2026*
+>
+> Engineering teams leave knowing the most common failure points when AI agents move from prototype to production, how to design evaluation and guardrails before launch, and a checklist for deciding which tasks are ready for automation.
+
+For ideas on which subjects corporate buyers ask for most, see the [most requested AI talk topics for corporate events](https://speakerfolio.com/articles/most-requested-ai-talk-topics-for-corporate-events/).
+
+### 3. A "last updated" note on every talk
+
+AI moves faster than almost any other speaking topic. A talk built around one generation of models can feel dated within a year. Planners booking six to nine months ahead want reassurance that you'll present current material on the day.
+
+A simple line under each talk does a lot of work: "Last updated November 2026." Back it up with a short sentence in your about section, such as "I revise every talk before each event to reflect the latest models, tools and regulation."
+
+Update the note when you genuinely revise the talk. A "last updated" date that never changes does more harm than leaving it off.
+
+### 4. Credentials planners can check
+
+General speakers can lean on testimonials and client logos. AI and tech speakers need those too, but planners also want evidence of hands-on work. List the things that show you build, research or lead in the field, and link to them where you can.
+
+| Type of credential | Examples | Where to link |
+|---|---|---|
+| Products and systems | "Led the team that built the fraud detection platform at a European bank" | Company page or case study |
+| Code | Open-source projects, libraries, notebooks | GitHub or GitLab profile |
+| Research | Papers, preprints, patents | Google Scholar, arXiv, patent records |
+| Writing | Technical articles, newsletters, books | Blog, publication, Amazon |
+| Teaching | University courses, bootcamps, certifications you teach | Course page |
+| Roles | CTO, head of data science, principal engineer, researcher | LinkedIn |
+
+You don't need all of these. Two or three solid, linkable credentials are more convincing than a long list of vague claims. And only list what you can stand behind. Technical audiences will check.
+
+### 5. A demo clip or stage video
+
+Every speaker needs video, but for AI and tech speakers, a short demo can be more persuasive than a highlights reel. Planners want to see two things: that you can explain something complex clearly, and that you can handle live technology in front of an audience.
+
+Good options:
+
+- A 1 to 3 minute clip of you on stage explaining a concept with a simple visual
+- A short screen recording of a demo with your voice-over, cut tight
+- A clip from a podcast or webinar where you answer a hard question well
+
+Put one main video near the top of the page. Add one line above it saying what the planner is about to see: "Two minutes from my keynote on AI agents at a retail operations summit, including a live demo."
+
+If your talks involve live demos, add a sentence about how you handle risk, such as "Every live demo has a recorded backup ready." It's a small detail, but organisers who've watched a demo fail on stage will notice.
+
+Our guide on how to [make a two-minute speaker reel](https://speakerfolio.com/articles/make-a-two-minute-speaker-reel-from-footage-you-already-have/) shows how to cut a clip from footage you already have.
+
+### 6. A note on vendor ties and independence
+
+This section is specific to AI and tech, and it's becoming more important. Many AI speakers work for, advise, invest in or are sponsored by technology vendors. That's not a problem in itself. Some of the most knowledgeable speakers work at the companies building the tools. But organisers want to know, because an undisclosed vendor tie can turn a keynote into a sales pitch and damage the event's reputation.
+
+A short, plain statement is enough:
+
+> "I'm a senior engineer at a cloud infrastructure company. My talks are vendor-neutral and don't promote my employer's products unless an organiser asks me to cover them."
+
+> "I'm independent and have no paid relationships with AI vendors. I sometimes advise early-stage startups, and I'll disclose any relevant ties before an event."
+
+Saying this up front removes a question the organiser would otherwise have to ask, and it signals that you understand how events work. For more on how organisers screen AI speakers, read [what AI conference organisers check before booking a speaker](https://speakerfolio.com/articles/what-ai-conference-organisers-check-before-booking-a-speaker/).
+
+### 7. Formats you offer
+
+AI and tech speakers are booked for a wider range of formats than most. List the ones you offer so planners can picture where you fit.
+
+| Format | Typical length | Good for |
+|---|---|---|
+| Keynote | 30 to 60 minutes | Conferences, company kick-offs |
+| Executive briefing | 60 to 90 minutes | Boards and leadership teams |
+| Hands-on workshop or lab | Half day to full day | Engineering and product teams |
+| Panel or fireside chat | 30 to 45 minutes | Conferences, industry events |
+| Lunch and learn | 45 to 60 minutes | Internal L&D sessions |
+| Virtual session | 30 to 90 minutes | Remote and hybrid teams |
+
+### 8. Proof from past events
+
+Client names, short quotes with a name and role, and a list of recent events still matter. For AI and tech speakers, recent is the important word. A list of events from the last 12 to 18 months tells planners you're active in a fast-moving field.
+
+If you've only spoken at meetups, internal company events or online sessions so far, list them anyway. "Spoke at the London AI Engineers meetup, March 2026" is real proof that you're out there doing it.
+
+### 9. A booking form built for technical events
+
+Your booking form should collect what you need to scope an AI or tech session properly. Beyond the usual name, email, organisation, date and location, add:
+
+- **Audience level:** executive, practitioner, technical or mixed
+- **Audience size**
+- **Format:** keynote, workshop, briefing or panel
+- **Technical setup:** whether live demos and internet access will be available
+
+These fields help you reply with a precise proposal, and they show the planner you think about the details.
+
+## How an AI speaker website differs from a general speaker website
+
+| Element | General speaker website | AI and tech speaker website |
+|---|---|---|
+| Headline | Topic and audience | Specialism, audience and often industry |
+| Talks | Title and description | Title, audience level, format, last-updated date |
+| Proof | Testimonials and client logos | Testimonials, logos and hands-on credentials |
+| Video | Stage reel | Stage reel and demo clips |
+| Bio | Story and achievements | Story, technical roles and work people can check |
+| Trust signals | Professional photos and design | Vendor disclosure, currency of content |
+| Booking form | Event basics | Event basics plus audience level and tech setup |
+
+## Free website options for AI and tech speakers
+
+Tech speakers often have more options than most because many are comfortable building things themselves. Here's how the main free options compare. Free plans change from time to time, so check current terms before you build.
+
+| Option | Free web address | Who builds it | Best for |
+|---|---|---|---|
+| Speakerfolio | yourname.speakerfolio.com | Speakerfolio builds it from your LinkedIn | Speakers who want a finished, planner-friendly site fast, plus a directory listing |
+| GitHub Pages | yourname.github.io | You, with code | Developers who want full control and are happy to write HTML or use a static site generator |
+| Carrd | yourname.carrd.co | You, drag and drop | A clean single page if you enjoy design |
+| Google Sites | sites.google.com/view/yourname | You, drag and drop | Something simple and quick, no ads |
+| Notion public page | A notion.site address | You | A quick, document-style page |
+
+**Speakerfolio** is built for speakers. Send your LinkedIn profile, photos and links, and it builds a one-page site with your talks, bio, video, credentials and a booking form. The layout already covers the sections planners look for, including talk descriptions you can label by audience level. You can choose from six [speaker website templates](https://speakerfolio.com/templates/) or let Speakerfolio pick one, and your profile is listed in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/), where planners search by topic.
+
+**GitHub Pages** is free static hosting from GitHub, and many developers already use it for personal sites. It gives you complete control and a credible address for a technical audience. The trade-off is time: you design, write and maintain everything, and it's easy to end up with a site that impresses engineers but doesn't answer a planner's questions.
+
+**Carrd** and **Google Sites** are quick to set up. Carrd looks more polished, though forms and custom domains need a paid plan. Google Sites is plain but free and ad-free.
+
+**A Notion public page** is fast and familiar to many tech people, but it reads like a document rather than a speaker page, and it has no booking form.
+
+For a deeper look at free builders, our comparison of the [best free website options for corporate trainers](https://speakerfolio.com/articles/best-free-website-options-for-corporate-trainers/) covers the same tools in more detail.
+
+### Should a developer just build their own?
+
+If you enjoy it, go ahead. But be honest about the cost. A speaker site isn't a portfolio for other engineers. Its reader is an event planner, a conference programme chair or an HR lead, often non-technical and short on time. Many developer-built speaker sites look great and miss the basics: no clear talk list, no audience levels, no booking form, no downloadable bio or headshot.
+
+If you build your own, use the sections in this guide as your checklist. If you'd rather spend the time on your talk, let a done-for-you service handle the site.
+
+## Writing for AI search, not just Google
+
+Planners increasingly ask AI assistants for speaker suggestions: "Who are good speakers on AI governance for a healthcare conference?" It would be ironic for an AI speaker to be hard for AI tools to describe.
+
+You can't control whether an assistant mentions you, and no website can guarantee it. But a few habits make it easier for search engines and AI tools to understand who you are:
+
+- **Write in plain, specific text.** "Keynote speaker on AI governance for healthcare leaders" is easier to understand than a clever tagline inside an image.
+- **Use the words planners use.** Name your topics, industries and audience levels in full sentences.
+- **Keep facts consistent.** Your name, role and topics should match across your website, LinkedIn and event pages.
+- **Answer common questions.** A short FAQ covering your topics, formats, travel and booking helps both people and machines.
+- **Keep it current.** Recent events and updated talk notes signal an active speaker.
+
+## Common mistakes on AI and tech speaker websites
+
+| Mistake | Why it costs bookings | Fix |
+|---|---|---|
+| Glowing-brain stock images | Signals hype, not expertise | Use real photos of you on stage or at work |
+| "AI will change everything" talks | Too broad to book | Name the problem, audience and outcome |
+| No audience level | Planners fear a mismatch | Tag each talk executive, practitioner or technical |
+| Old events and old talk dates | Looks out of date in a fast field | Show recent events and genuine update dates |
+| Claims nobody can check | Technical audiences are sceptical | Link to code, papers, products or roles |
+| Hidden vendor ties | Organisers worry about sales pitches | Add a short independence statement |
+| Jargon-heavy copy | Non-technical planners bounce | Write for the person booking, not the audience |
+| No booking form | Planners give up | A short form with audience level and format |
+
+## A simple page structure you can copy
+
+1. **Hero:** a stage photo, your name, a specific headline and a "Check availability" button
+2. **Talks:** two to four talks, each with an audience level, format, last-updated date and three outcomes
+3. **Video:** one stage or demo clip
+4. **About:** a short bio with technical roles and checkable credentials, plus a copy button and downloadable headshot
+5. **Independence:** one or two sentences on vendor ties
+6. **Proof:** recent events, client names and two short quotes
+7. **Formats:** keynote, briefing, workshop, panel, virtual
+8. **Booking:** a form with audience level, size, format and tech setup
+
+Here's how the top of that page might read:
+
+> **Dr. Amara Okafor**
+>
+> Keynotes and executive briefings on AI governance and risk for healthcare and public sector leaders.
+>
+> Former head of data science at a national health service trust. Twelve years building and auditing clinical machine learning systems. Independent: no paid relationships with AI vendors.
+>
+> **Talks**
+>
+> - Safe by design: governing AI in clinical settings · *Executive · 45 min · Updated November 2026*
+> - What the new AI rules mean for your hospital · *Executive · 60 min briefing · Updated October 2026*
+> - Auditing a clinical model: a live walkthrough · *Technical · Half-day workshop · Updated September 2026*
+>
+> [Check availability]
+
+## When to move from a free site to your own domain
+
+A free site is the right start for most AI and tech speakers. Think about your own domain when:
+
+- You're pitching larger conferences or paid corporate work regularly
+- Journalists and podcast hosts are contacting you
+- You want a professional email address on your own name
+- You need more pages, such as separate talk pages, a media kit or articles
+
+On Speakerfolio, Premium moves you to your own domain with a custom design and hosting included for $100 a year. You can compare plans on the [pricing page](https://speakerfolio.com/pricing/).
+
+## How Speakerfolio helps AI and tech speakers
+
+- **A free speaker website, built for you.** Send your LinkedIn profile, photos and links, and Speakerfolio builds a one-page site on yourname.speakerfolio.com with your talks, bio, video, credentials and a booking form. No card needed.
+- **Built around what planners check.** The layout puts your talks, proof and booking form where planners expect them, so you spend your time on the talk, not the site.
+- **Listed where planners look.** Your profile appears in the Speakerfolio speaker directory, where event planners and companies search by topic, with no booking fee.
+- **Six templates.** Choose a style that suits you, or let Speakerfolio pick the best fit for your photos and topic.
+- **Premium for $100 a year.** Use your own domain and get a custom design when you're ready.
+
+## Frequently asked questions
+
+### What should a free speaker website for AI and tech speakers include?
+
+A specific headline, talks labelled by audience level with a last-updated date, a stage or demo video, checkable credentials such as products, code or research, a short note on vendor ties, past events, formats and a booking form that asks about audience level and technical setup.
+
+### Can I get a free speaker website as an AI speaker?
+
+Yes. Speakerfolio builds AI and tech speakers a free website from their LinkedIn profile, on yourname.speakerfolio.com, with a listing in its speaker directory. GitHub Pages, Carrd, Google Sites and Notion are free options you build yourself.
+
+### Should I build my speaker website on GitHub Pages?
+
+You can if you enjoy coding and maintaining it. Make sure it answers a planner's questions, not just an engineer's: clear talks, audience levels, video, a downloadable bio and a booking form. If you'd rather not build it, a done-for-you option saves time.
+
+### How do I show my AI expertise is real on my website?
+
+Link to work people can check, such as products or systems you've built, open-source code, papers, technical writing or senior technical roles. Add a short clip of you explaining a complex idea simply. Two or three solid credentials beat a long list of vague claims.
+
+### How often should I update my AI talks and website?
+
+Revise each talk before every event, and update the "last updated" note when you do. Add new events and clips as they happen. In AI, a site that hasn't changed in a year looks out of date.
+
+### Do I need to disclose vendor relationships on my speaker website?
+
+It's a good idea. A short statement saying whether you work for, advise or are sponsored by AI vendors answers a question organisers often ask and builds trust before they contact you.
+
+### Will a speaker website help me appear in AI assistant answers?
+
+It can make it more likely, if the site describes your topics, audiences and credentials clearly in plain text and stays consistent with your other profiles. No website can guarantee that an AI assistant will recommend you.
+
+### When should an AI speaker get their own domain?
+
+When you're pitching larger events regularly, getting press interest or want more pages. On Speakerfolio, Premium adds your own domain and a custom design for $100 a year.
+
+## Show your working
+
+The best AI and tech speakers have one thing in common on stage: they make complex technology understandable without pretending it's simpler or more magical than it is. Your website should do the same. Name your specialism, label your talks for the right audience, show recent work people can check, be open about your ties and make booking easy. If you'd rather spend your time on the talk than on the site, request your [free speaker website](https://speakerfolio.com/contact/#start) and Speakerfolio will build it for you.
+
+---
+
 # Free Personal Website for Founders Who Speak: What to Include and Where to Build It
 
 URL: https://speakerfolio.com/articles/free-personal-website-for-founders-who-speak/
