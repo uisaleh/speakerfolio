@@ -4,6 +4,299 @@
 
 ---
 
+# Free Website for Wellbeing and Mental Health Speakers: How to Be the Safe Choice for HR
+
+URL: https://speakerfolio.com/articles/free-website-for-wellbeing-and-mental-health-speakers/
+Published: 2026-12-06 · Author: Saleh, Speakerfolio
+
+**A free website for wellbeing and mental health speakers needs to do something most speaker sites don't: show HR teams that you're safe to put in front of their staff. That means being clear about who you are (clinician, lived-experience speaker, coach or practitioner), what your sessions cover and don't cover, how you handle sensitive topics, and where people can get professional help. The page itself can be free and simple: your sessions, a short video, testimonials from the people who booked you, a scope statement, a support note and a booking form that doesn't ask for health information.** Speakerfolio builds wellbeing and mental health speakers a free website from their LinkedIn profile, on yourname.speakerfolio.com, with a listing in its speaker directory. You can also build one yourself with tools like Google Sites or Carrd. This guide covers what to include, how to handle sensitive content responsibly online, and which free option fits.
+
+> **Key takeaways**
+>
+> - For mental health topics, trust matters as much as talent. Your website should answer "is this speaker safe for our people?" before HR has to ask.
+> - Say clearly which kind of speaker you are. A psychologist, a lived-experience speaker and a mindfulness teacher bring different things, and buyers need to know which they're getting.
+> - Add a scope statement and a support note. Saying what you don't do builds more trust than overclaiming.
+> - Tell your story with care online, and never ask for health details in your booking form.
+> - A free site is enough to start getting booked. Speakerfolio builds one for you and lists you where HR teams search.
+
+## Why mental health speakers need a different kind of website
+
+Imagine you're an HR manager planning World Mental Health Day for 800 employees. Your company had a difficult year: a restructure, a long-term sickness absence on one team and a staff survey full of comments about pressure. You want a speaker who will help, not someone who will make things worse.
+
+You shortlist three names and open their websites.
+
+The first site is full of bright sunsets and words like "transform," "unlock" and "limitless." It promises to "eliminate stress for good." There's no mention of qualifications or of what happens if someone in the audience is struggling.
+
+The second site belongs to a former firefighter who speaks about his own experience of depression. The headline is clear, there's a three-minute clip of him with a real audience, and a short note explains that he's not a clinician, that his talks don't describe self-harm or suicide methods, and that he always asks organisers to share their employee assistance programme details beforehand.
+
+The third site belongs to a clinical psychologist. It lists her registration, three sessions for managers and staff, and testimonials from two HR directors.
+
+You'd happily book the second or third speaker, for different purposes. The first never makes the shortlist.
+
+That's the core difference. A sales or leadership speaker who misjudges a session costs the company a dull hour. A mental health speaker who misjudges one can cause real distress. HR teams know this, and they read wellbeing speaker websites with that risk in mind.
+
+| What HR worries about | What your website should show |
+|---|---|
+| "Is this person qualified for what they're offering?" | Your background and credentials, stated plainly |
+| "Will they overstep into therapy or diagnosis?" | A scope statement |
+| "Could this upset someone in the audience?" | How you handle sensitive content |
+| "What if someone needs help afterwards?" | A support note and how you work with EAPs |
+| "Is this evidence-based or a fad?" | Where your approach comes from |
+| "Will they fit our situation?" | Willingness to tailor, and examples |
+| "What did other HR teams think?" | Testimonials from people who booked you |
+
+For more on how HR assesses wellbeing speakers, read [what HR looks for on a wellbeing speaker website](https://speakerfolio.com/articles/what-hr-looks-for-on-a-wellbeing-speaker-website/). This guide focuses on building the site, especially for mental health topics, and doing it for free.
+
+## Start by saying what kind of speaker you are
+
+"Wellbeing speaker" covers very different people. Being clear about your category is the most useful thing your website can do, because it tells HR what to expect and what not to expect.
+
+| Type of speaker | What they bring | What to make clear on your site |
+|---|---|---|
+| Clinician (psychologist, psychiatrist, counsellor, therapist) | Clinical knowledge, evidence, mental health literacy | Your registration or professional body, and that talks are educational, not therapy |
+| Lived-experience speaker | Personal story, reducing stigma, relatability | That you speak from experience, not as a clinician, and how you tell your story safely |
+| Mental health trainer (for example a Mental Health First Aid instructor) | Practical skills for spotting and supporting colleagues | Your instructor status and the course or approach you teach |
+| Coach or organisational psychologist | Workload, teams, resilience, performance | Your coaching or occupational background and focus on work design |
+| Mindfulness, yoga or breathwork teacher | Practical techniques, calm, recovery | Your training and that sessions are suitable for beginners |
+| Performance or sports psychology speaker | Energy, focus, recovery, pressure | Your background and how it applies to work |
+
+Many speakers combine two categories, such as a nurse who speaks about her own burnout. That's a strength. Say so clearly in your headline or the first lines of your bio.
+
+## What to include on a free wellbeing and mental health speaker website
+
+### 1. A clear, calm headline
+
+Your headline should name your topic, your audience and the kind of speaker you are, in calm, plain language. Avoid hype. In mental health, overpromising reads as a warning sign.
+
+| Avoid | Use instead |
+|---|---|
+| "Unlock limitless mental strength" | "Talks on mental health at work, from a former paramedic with lived experience of PTSD" |
+| "Eliminate stress forever" | "Burnout prevention workshops for managers, led by an occupational psychologist" |
+| "Transform your mindset in 60 minutes" | "Practical mindfulness sessions for busy teams, no experience needed" |
+
+### 2. Your sessions, described as outcomes
+
+List two to four sessions. For each, give a clear title, the audience, the format and length, and what people will be able to do afterwards. HR teams build wellbeing calendars, so make it easy to drop your session into one.
+
+> **Starting the conversation: mental health skills for managers**  
+> *Managers and team leads · 2-hour workshop, in person or virtual*
+>
+> Managers learn how to notice when a team member might be struggling, how to open and hold a supportive conversation, what not to say, and how to signpost to the company's employee assistance programme and other support.
+
+### 3. A scope statement
+
+This short section does more for trust than any testimonial. It tells HR what your sessions are and aren't.
+
+For a lived-experience speaker:
+
+> "I speak from my own experience of anxiety and burnout. I'm not a clinician, and my talks don't offer diagnosis or treatment. They're designed to start conversations, reduce stigma and point people towards professional support."
+
+For a clinician:
+
+> "My talks are educational and evidence-based. They aren't therapy and don't replace individual care. Where people want personal support, I'll point them to your employee assistance programme or their GP."
+
+### 4. How you handle sensitive content
+
+Mental health talks can touch on difficult experiences, including suicide, self-harm, trauma, addiction and loss. HR teams want to know how you approach them.
+
+Add a few lines, such as:
+
+- Which topics your talk mentions, so organisers can give a content note in advance
+- That you don't describe methods of suicide or self-harm (reputable media guidance, such as that published by Samaritans in the UK, recommends avoiding this detail because it can increase risk)
+- That you share stories with a focus on recovery and help-seeking
+- That attendees can step out at any time
+
+### 5. A support note
+
+Show that you think about what happens after the session. For example:
+
+> "Before every session, I ask organisers to share details of their employee assistance programme, mental health first aiders and other support so I can mention them at the end. I'm happy to stay for informal questions, and I'll point anyone who needs more than a conversation to the right help."
+
+Some speakers also include a link to crisis services for the countries they work in. If you do, keep it accurate and up to date.
+
+### 6. Credentials and training
+
+List what's relevant, plainly and accurately:
+
+- Professional registration or membership, such as a clinical or counselling body in your country
+- Qualifications, such as psychology degrees, counselling diplomas or coaching accreditations
+- Instructor or facilitator status, such as Mental Health First Aid instructor
+- Relevant work experience, such as years in nursing, emergency services, HR or occupational health
+- Books, research or articles you've written
+
+Only list what you hold, and use the official names. HR teams and procurement often check.
+
+### 7. Lived experience, told with care
+
+If your story is central to your talk, include a short version on your site. Focus on what changed, what helped and what you want audiences to take away, rather than the most painful details. Keep it in your own words, and only share what you're comfortable having online permanently.
+
+A short, honest paragraph is often more powerful than a long account, and it gives HR a clear sense of your tone.
+
+### 8. Video
+
+A two to three minute clip of you with a real audience is one of the strongest things you can add. For mental health topics, it also lets HR judge your tone: warm or intense, practical or emotional, calm or high-energy.
+
+Choose a clip that represents your typical session. If your story includes difficult moments, pick a section that shows how you handle them responsibly, not the most dramatic one.
+
+Our guide on how to [make a two-minute speaker reel](https://speakerfolio.com/articles/make-a-two-minute-speaker-reel-from-footage-you-already-have/) shows how to cut one from footage you already have.
+
+### 9. Testimonials from the people who book
+
+Quotes from HR managers, wellbeing leads and L&D teams carry the most weight, especially when they mention safety and impact. For example:
+
+> "Thoughtful, honest and practical. Several people used our EAP for the first time after Jordan's session, which told us it worked."  
+> — Head of People, logistics company, 1,200 staff
+
+Use real quotes with a name and role, and ask permission before using company names.
+
+### 10. A booking form that respects privacy
+
+Your booking form should collect what you need to plan the session: organisation, contact name, date, format, audience size and what the organisation wants to achieve.
+
+It should not ask for health information about individuals. Health data is treated as a special category of personal data under UK and EU GDPR, with stricter rules. You rarely need it to plan a talk, so don't collect it. If an organiser mentions a sensitive situation, such as a recent bereavement in the team, handle that in a private conversation, not in a web form.
+
+A useful optional field is "Anything we should know about the context?" with a note like "Please don't include personal health details about individuals."
+
+## A simple page structure you can copy
+
+1. **Hero:** a warm, real photo of you speaking, your name, a calm headline and a "Check availability" button
+2. **Who I am:** one or two lines on your background and speaker type
+3. **Sessions:** two to four, each with audience, format and outcomes
+4. **Video:** one representative clip
+5. **Scope and support:** your scope statement, how you handle sensitive content and your support note
+6. **About:** a short bio, credentials and, if relevant, a brief version of your story
+7. **Testimonials:** two or three from HR and wellbeing leads
+8. **Booking:** a short, privacy-respecting form
+
+Here's how the top of that page might read:
+
+> **Jordan Hale**
+>
+> Talks and workshops on mental health at work, from a former paramedic with lived experience of PTSD.
+>
+> Mental Health First Aid instructor. Twelve years in emergency services. I speak from experience, not as a clinician, and every session ends with clear routes to professional support.
+>
+> **Sessions**
+>
+> - The call that changed everything: a story of PTSD, recovery and asking for help · *All staff · 45-minute keynote*
+> - Starting the conversation: mental health skills for managers · *Managers · 2-hour workshop*
+> - Pressure without burnout: looking after yourself in high-stress roles · *Frontline teams · 60-minute session*
+>
+> [Check availability]
+
+## Design choices that suit wellbeing and mental health topics
+
+Your site's look sets the tone before anyone reads a word.
+
+| Design choice | What works | What to avoid |
+|---|---|---|
+| Photos | Real photos of you with audiences, natural light, warm expressions | Stock sunsets, meditation stock images, dramatic black-and-white "struggle" photos |
+| Colours | Calm, warm palettes with good contrast | Harsh neon or very low contrast text |
+| Language | Plain, kind and specific | Hype, guarantees, jargon |
+| Layout | Simple sections, plenty of space | Busy pages, pop-ups, countdown timers |
+| Accessibility | Readable text size, captions on video, alt text on images | Small grey text, autoplay video with sound |
+
+Accessibility matters especially here. Audiences for mental health talks include people with a range of needs, and HR teams notice when a wellbeing speaker's own site is hard to use. Captions on your video are a simple, visible signal that you've thought about it.
+
+## Free website options for wellbeing and mental health speakers
+
+You don't need to pay to get a professional site online. Here's how the main free options compare. Free plans change, so check current terms before you build.
+
+| Option | Free web address | Ads | Who builds it | Built for speakers |
+|---|---|---|---|---|
+| Speakerfolio | yourname.speakerfolio.com | No | Speakerfolio builds it from your LinkedIn | Yes |
+| Google Sites | sites.google.com/view/yourname | No | You | No |
+| Carrd | yourname.carrd.co | No ads, small Carrd badge | You | No |
+| Canva Websites | yourname.my.canva.site | Canva branding | You | No |
+| Wix (free plan) | yourname.wixsite.com/site | Yes, Wix ads | You | No |
+
+**Speakerfolio** builds the site for you. Send your LinkedIn profile, photos, video and links, and it creates a one-page site with your sessions, bio, credentials, testimonials, scope and support notes, and a booking form. You can pick from six [speaker website templates](https://speakerfolio.com/templates/) or let Speakerfolio choose one that suits your photos and tone. Your profile is also listed in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/), where HR teams and planners search by topic.
+
+**Google Sites** is free, ad-free and simple, though plain in design.
+
+**Carrd** makes clean one-page sites; forms and custom domains need a paid plan.
+
+**Canva Websites** suits speakers who already design in Canva and want a matching look.
+
+**Wix's free plan** is flexible but shows Wix ads, which can look out of place on a wellbeing site.
+
+For a deeper side-by-side look, see our comparison of the [best free website options for corporate trainers](https://speakerfolio.com/articles/best-free-website-options-for-corporate-trainers/), which covers the same tools in more detail.
+
+## Common mistakes on wellbeing and mental health speaker websites
+
+| Mistake | Why it costs bookings | Fix |
+|---|---|---|
+| Promising to cure or eliminate stress | Signals overclaiming | Describe realistic outcomes |
+| No clarity on speaker type | HR can't judge fit or risk | State clinician, lived experience, trainer or coach |
+| No scope statement | Raises questions about overstepping | Add two or three plain sentences |
+| Graphic detail in your story online | Can distress readers and worry HR | Focus on recovery and help-seeking |
+| No mention of support | HR worries about aftercare | Add a support note |
+| Credentials you can't back up | Damages trust if checked | List only what you hold, accurately |
+| Asking for health details in the form | Privacy risk | Collect event details only |
+| Stock images and hype | Feels generic and unsafe | Real photos, calm language |
+| No video or captions | HR can't judge tone, less accessible | A captioned clip with a real audience |
+
+## When to move from a free site to your own domain
+
+A free site is a strong start. Consider your own domain when:
+
+- HR teams and agencies contact you regularly
+- You're bidding for larger contracts or ongoing programmes
+- You want a professional email on your own name
+- You need more pages, such as separate pages for each session or a resources section
+
+On Speakerfolio, Premium moves you to your own domain with a custom design and hosting included for $100 a year. You can compare plans on the [pricing page](https://speakerfolio.com/pricing/).
+
+## How Speakerfolio helps wellbeing and mental health speakers
+
+- **A free speaker website, built for you.** Send your LinkedIn profile, photos, video and links, and Speakerfolio builds a one-page site on yourname.speakerfolio.com. No card needed.
+- **Built for trust.** The layout makes room for your sessions, credentials, testimonials, scope and support notes, and a booking form that collects only the event details you need.
+- **Found by the people who book.** Your profile appears in the Speakerfolio speaker directory, where HR, wellbeing and event teams search by topic and contact speakers directly, with no booking fee.
+- **Six templates.** Choose a calm, warm style, or let Speakerfolio pick one that suits your photos.
+- **Premium for $100 a year.** Your own domain and a custom design when you're ready.
+
+If you're planning which sessions to offer, our guide to the [wellbeing and burnout talk topics companies book in 2026](https://speakerfolio.com/articles/wellbeing-and-burnout-talk-topics-companies-book/) shows what HR teams are asking for.
+
+## Frequently asked questions
+
+### Can I get a free website as a wellbeing or mental health speaker?
+
+Yes. Speakerfolio builds wellbeing and mental health speakers a free website from their LinkedIn profile, on yourname.speakerfolio.com, with a listing in its speaker directory. Google Sites, Carrd, Canva Websites and Wix also offer free options you build yourself.
+
+### What should a mental health speaker website include?
+
+A clear headline that says what kind of speaker you are, sessions described as outcomes, a scope statement, how you handle sensitive content, a support note, credentials, a short video, testimonials from people who booked you and a booking form that doesn't ask for health information.
+
+### Do I need clinical qualifications to speak about mental health?
+
+Not always. Lived-experience speakers, trainers and coaches are booked often. What matters is being clear about your background and staying within it. Clinical advice and treatment should come from qualified professionals.
+
+### What is a scope statement and why do I need one?
+
+It's a short note saying what your sessions cover and what they don't, for example that they're educational and not therapy. It reassures HR that you won't overstep, and it sets the right expectations for the audience.
+
+### How should I share my personal story on my website?
+
+Briefly and with care. Focus on what changed, what helped and what you want people to take away. Avoid graphic detail, especially about suicide or self-harm methods, and only share what you're comfortable having online permanently.
+
+### Should my booking form ask about the audience's mental health?
+
+No. Collect event details such as organisation, date, format, audience size and goals. Health information is a special category of personal data under UK and EU GDPR, and you rarely need it to plan a talk.
+
+### How do I show HR that my sessions are safe?
+
+Add a scope statement, explain how you handle sensitive topics, describe how you work with employee assistance programmes and other support, show a video of you with a real audience, and include testimonials from HR or wellbeing leads.
+
+### When should I move to my own domain?
+
+When you're getting regular enquiries, bidding for larger contracts or want more pages. On Speakerfolio, Premium adds your own domain and a custom design for $100 a year.
+
+## Be the safe choice
+
+HR teams don't book mental health speakers lightly. They're putting their people, some of whom are struggling, in your hands for an hour. The speakers who get booked again and again are the ones whose websites make that decision feel safe: clear about who they are, honest about what they do and don't do, careful with difficult stories and practical about support. You can build that site for free. If you'd rather have it built for you, request your [free speaker website](https://speakerfolio.com/contact/#start) and Speakerfolio will set it up.
+
+---
+
 # Wellbeing and Burnout Talk Topics Companies Book in 2026: 12 Topics HR Teams Want
 
 URL: https://speakerfolio.com/articles/wellbeing-and-burnout-talk-topics-companies-book/
