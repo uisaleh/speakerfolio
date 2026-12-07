@@ -860,6 +860,14 @@ export const SEEDS = [
 
 // One-time changes to speakers already in storage (applied once, then remembered).
 export const PATCHES = [
+  { id: 'kudra-mohammed-sync-2026-12-07', slug: 'kudra-mohammed', set: { video: 'https://www.youtube.com/watch?v=UQ0XYKvcNms' } },
+  { id: 'atul-jagga-sync-2026-12-07', slug: 'atul-jagga', set: { video: 'https://www.youtube.com/watch?v=GMq6KDZsd-E' } },
+  { id: 'nick-jonsson-sync-2026-12-07', slug: 'nick-jonsson', set: { video: 'https://www.youtube.com/watch?v=iVQEv4fxSb0', videoTitle: 'Nick Jonsson speaking' } },
+  { id: 'matthew-harless-sync-2026-12-07', slug: 'matthew-harless', set: { video: 'https://www.youtube.com/watch?v=qns7KMx0ntA' } },
+  { id: 'ayman-nassar-sync-2026-12-07', slug: 'ayman-nassar', links: { instagram: 'https://www.instagram.com/mindmessiah/' } },
+  { id: 'jim-kukral-sync-2026-12-07', slug: 'jim-kukral', links: { facebook: 'https://www.facebook.com/jimkukral/' } },
+  { id: 'eric-graham-sync-2026-12-07', slug: 'eric-graham', links: { facebook: 'https://www.facebook.com/realericgraham/' } },
+  { id: 'jeff-hatch-sync-2026-12-07', slug: 'jeff-hatch', links: { facebook: 'https://www.facebook.com/artbyhatch/' } },
   { id: 'jeff-hatch-video-2026-12-07', slug: 'jeff-hatch', set: { video: 'https://www.youtube.com/watch?v=HfZOuFQlXdk', videoTitle: 'Jeff Hatch, keynote speaker' } },
   { id: 'carole-flamenco-video-2026-12-07', slug: 'carole-flamenco', set: { video: 'https://www.youtube.com/watch?v=yVlxuW-n_cI', videoTitle: 'CarOlé Flamenco' } },
   { id: 'jeff-hatch-publish-2026-12-07', slug: 'jeff-hatch', set: { published: true, consentNote: 'Requested a free listing and website (SF-6911, Free plan, Headliner template), 7 Dec 2026. Reviewed the private preview and approved publication by email, 7 Dec 2026.' } },
