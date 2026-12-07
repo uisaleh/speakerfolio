@@ -848,14 +848,16 @@ export const SEEDS = [
     ],
     events: [],
     quotes: [],
-    links: { website: 'https://unbuiltmethod.com/', linkedin: 'https://www.linkedin.com/in/jeff-hatch-b0295a191', instagram: 'https://www.instagram.com/oldkidhatch/' },
+    links: { website: 'https://jeffhatch.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/jeff-hatch-b0295a191', instagram: 'https://www.instagram.com/oldkidhatch/' },
     bookingEmail: 'artbyhatch@gmail.com',
-    published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-6911, Free plan, Headliner template), 7 Dec 2026. Asked for a private preview for review before publication.'
+    published: true, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-6911, Free plan, Headliner template), 7 Dec 2026. Reviewed the private preview and approved publication by email, 7 Dec 2026.'
   }
 ];
 
 // One-time changes to speakers already in storage (applied once, then remembered).
 export const PATCHES = [
+  { id: 'jeff-hatch-publish-2026-12-07', slug: 'jeff-hatch', set: { published: true, consentNote: 'Requested a free listing and website (SF-6911, Free plan, Headliner template), 7 Dec 2026. Reviewed the private preview and approved publication by email, 7 Dec 2026.' } },
+  { id: 'jeff-hatch-website-2026-12-07', slug: 'jeff-hatch', links: { website: 'https://jeffhatch.speakerfolio.com/' } },
   { id: 'delane-location-followers-2026-11-28', slug: 'delane', set: { location: 'Mississippi', travel: 'Travels frequently', bio: 'Delane is a poet, author and mental-health advocate from Mississippi. Her work centers on mental health, faith, identity, healing, self-worth and the experiences that shape us.\nShe has published three poetry books: You Don\'t Have to Die to Matter, The Kitchen Doesn\'t Stay Clean for Long and The Lane\'s Heart Vol. 1. She shares her poetry through spoken-word performances and digital platforms, where she has built a community of more than 70,000 followers across her social media platforms.\nDelane is available for speaking engagements, poetry performances, school visits, literary events, podcast interviews and virtual events, and especially loves connecting with students and young adults through poetry, conversations about mental health and the power of creative expression.' } },
   { id: 'delane-instagram-2026-11-28', slug: 'delane', links: { instagram: 'https://www.instagram.com/delanewrites/' } },
   { id: 'pete-talks-2026-11-21', slug: 'pete-a-kennedy', set: { talks: [
