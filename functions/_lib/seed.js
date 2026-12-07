@@ -826,6 +826,31 @@ export const SEEDS = [
     links: { website: 'https://caroleflamenco.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/carol%C3%A9-flamenco-bb59a61b9' },
     bookingEmail: 'caroleflamenco@gmail.com',
     published: true, featured: false, consent: true, consentNote: 'Requested a free listing and website on speakerfolio.com (SF-9304, Free plan, template picked for her), 2 Dec 2026'
+  },
+  {
+    name: 'Jeff Hatch',
+    slug: 'jeff-hatch',
+    photo: '/assets/seed/jeff-hatch.webp',
+    headline: 'Former NFL player, author of UNBUILT: Becoming What Remains, ICF Associate Certified Coach and founder of Hatch Coaching. Speaks on authenticity, reinvention, leadership and identity beyond achievement',
+    speakerType: 'Keynote speaker',
+    topics: ['Leadership', 'Motivation', 'Health and wellbeing'],
+    formats: ['Keynote', 'Workshop'],
+    location: 'Portland, Oregon, USA',
+    languages: 'English',
+    travel: '',
+    audience: 'Leaders and teams, sales teams, high performers, athletes, treatment centers and communities',
+    fee: '',
+    shortBio: 'Jeff Hatch is a former NFL player, author of UNBUILT, ICF Associate Certified Coach, certified meditation teacher and founder of Hatch Coaching.',
+    bio: "Jeff Hatch is a former NFL player, author, speaker, certified meditation teacher and the founder of Hatch Coaching. After an All-American college career and a degree from the University of Pennsylvania, he was drafted in the third round by the New York Giants and also played for the Tampa Bay Buccaneers.\nA person in long-term recovery, Jeff is an ICF Associate Certified Coach who works with high performers and people seeking recovery, realignment and meaningful change.\nHe is the author of UNBUILT: Becoming What Remains and creator of the UNBUILT Method, and he brings conversations on authenticity, reinvention, leadership and identity beyond achievement to teams, organizations and communities.",
+    talks: [
+      { title: 'The Person Behind the Performance', format: 'Keynote', length: '',
+        summary: 'A keynote and workshop for people and teams examining identity, integrity and the next honest action.', takeaways: [] }
+    ],
+    events: [],
+    quotes: [],
+    links: { website: 'https://unbuiltmethod.com/', linkedin: 'https://www.linkedin.com/in/jeff-hatch-b0295a191', instagram: 'https://www.instagram.com/oldkidhatch/' },
+    bookingEmail: 'artbyhatch@gmail.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-6911, Free plan, Headliner template), 7 Dec 2026. Asked for a private preview for review before publication.'
   }
 ];
 
