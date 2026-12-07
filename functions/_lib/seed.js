@@ -821,6 +821,8 @@ export const SEEDS = [
       { title: 'Hosting', format: 'Emcee', length: '',
         summary: 'Host of The Artivists podcast. She also hosted the Isadora Duncan Dance Awards ceremony.', takeaways: [] }
     ],
+    video: 'https://www.youtube.com/watch?v=yVlxuW-n_cI',
+    videoTitle: 'CarOlé Flamenco',
     events: [],
     quotes: [],
     links: { website: 'https://caroleflamenco.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/carol%C3%A9-flamenco-bb59a61b9' },
@@ -846,6 +848,8 @@ export const SEEDS = [
       { title: 'The Person Behind the Performance', format: 'Keynote', length: '',
         summary: 'A keynote and workshop for people and teams examining identity, integrity and the next honest action.', takeaways: [] }
     ],
+    video: 'https://www.youtube.com/watch?v=HfZOuFQlXdk',
+    videoTitle: 'Jeff Hatch, keynote speaker',
     events: [],
     quotes: [],
     links: { website: 'https://jeffhatch.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/jeff-hatch-b0295a191', instagram: 'https://www.instagram.com/oldkidhatch/' },
@@ -856,6 +860,8 @@ export const SEEDS = [
 
 // One-time changes to speakers already in storage (applied once, then remembered).
 export const PATCHES = [
+  { id: 'jeff-hatch-video-2026-12-07', slug: 'jeff-hatch', set: { video: 'https://www.youtube.com/watch?v=HfZOuFQlXdk', videoTitle: 'Jeff Hatch, keynote speaker' } },
+  { id: 'carole-flamenco-video-2026-12-07', slug: 'carole-flamenco', set: { video: 'https://www.youtube.com/watch?v=yVlxuW-n_cI', videoTitle: 'CarOlé Flamenco' } },
   { id: 'jeff-hatch-publish-2026-12-07', slug: 'jeff-hatch', set: { published: true, consentNote: 'Requested a free listing and website (SF-6911, Free plan, Headliner template), 7 Dec 2026. Reviewed the private preview and approved publication by email, 7 Dec 2026.' } },
   { id: 'jeff-hatch-website-2026-12-07', slug: 'jeff-hatch', links: { website: 'https://jeffhatch.speakerfolio.com/' } },
   { id: 'delane-location-followers-2026-11-28', slug: 'delane', set: { location: 'Mississippi', travel: 'Travels frequently', bio: 'Delane is a poet, author and mental-health advocate from Mississippi. Her work centers on mental health, faith, identity, healing, self-worth and the experiences that shape us.\nShe has published three poetry books: You Don\'t Have to Die to Matter, The Kitchen Doesn\'t Stay Clean for Long and The Lane\'s Heart Vol. 1. She shares her poetry through spoken-word performances and digital platforms, where she has built a community of more than 70,000 followers across her social media platforms.\nDelane is available for speaking engagements, poetry performances, school visits, literary events, podcast interviews and virtual events, and especially loves connecting with students and young adults through poetry, conversations about mental health and the power of creative expression.' } },
