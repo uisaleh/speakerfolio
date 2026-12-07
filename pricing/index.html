@@ -79,6 +79,7 @@ select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(
 }
 @media (prefers-reduced-motion: reduce){.rv,.pxd,.px,.pxav{animation:none !important;transition:none !important}}
 @media (max-width: 900px){.sticky-side{position:static !important;max-height:none !important;overflow:visible !important}}
+@media (max-width: 620px){.pc-hd{flex-direction:column !important;align-items:flex-start !important;gap:8px !important}}
 </style>
 <style>
 html{scroll-behavior:smooth}
@@ -257,7 +258,7 @@ textarea.in{height:132px;padding:12px 14px;resize:vertical;line-height:1.5}
 
 <article style="position: relative; background: #fff8ef; color: #14161a; border: 1px solid #fff8ef; padding: 36px clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 24px;">
 <div style="display: flex; flex-direction: column; gap: 12px;">
-<span style="display: flex; justify-content: space-between; align-items: center; gap: 12px;"><span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Premium website</span><span style="font-size: 12px; font-weight: 700; padding: 3px 9px; background: #e31837; color: #ffffff;">Launch offer: 20% off</span></span>
+<span class="pc-hd" style="display: flex; justify-content: space-between; align-items: center; gap: 12px;"><span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Premium website</span><span style="font-size: 12px; font-weight: 700; padding: 3px 9px; background: #e31837; color: #ffffff;">Launch offer: 20% off</span></span>
 <span style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px;"><span style="font-size: 44px; font-weight: 500; letter-spacing: -0.04em; line-height: 1;">$80</span><span style="font-size: 14px; color: #55585f;">per year</span><s style="font-size: 16px; color: #55585f;">$100</s></span>
 <span style="font-size: 15px; line-height: 1.5; color: #55585f;">A custom-designed site on your own domain, with as many pages as you need.</span>
 
@@ -451,7 +452,7 @@ textarea.in{height:132px;padding:12px 14px;resize:vertical;line-height:1.5}
 
 <article style="position: relative; background: #fff8ef; color: #14161a; border: 1px solid #fff8ef; padding: 36px clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 24px;">
 <div style="display: flex; flex-direction: column; gap: 12px;">
-<span style="display: flex; justify-content: space-between; align-items: center; gap: 12px;"><span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Premium website</span><span style="font-size: 12px; font-weight: 700; padding: 3px 9px; background: #e31837; color: #ffffff;">{{offerBadge}}</span></span>
+<span class="pc-hd" style="display: flex; justify-content: space-between; align-items: center; gap: 12px;"><span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Premium website</span><span style="font-size: 12px; font-weight: 700; padding: 3px 9px; background: #e31837; color: #ffffff;">{{offerBadge}}</span></span>
 <span style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px;"><span style="font-size: 44px; font-weight: 500; letter-spacing: -0.04em; line-height: 1;">{{offerPrice}}</span><span style="font-size: 14px; color: #55585f;">per year</span><sc-if value="{{offerOn}}" hint-placeholder-val="{{true}}"><s style="font-size: 16px; color: #55585f;">$100</s></sc-if></span>
 <span style="font-size: 15px; line-height: 1.5; color: #55585f;">A custom-designed site on your own domain, with as many pages as you need.</span>
 <sc-if value="{{offerOn}}" hint-placeholder-val="{{true}}">
