@@ -177,6 +177,8 @@ const PAGE_CSS = '<style>[hidden]{display:none!important}'
   + '.sf-vid{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#14161a;border:0;padding:0;cursor:pointer;overflow:hidden}.sf-vid img{width:100%;height:100%;object-fit:cover;display:block;opacity:.86}.sf-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}'
   + '.sf-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:56px;background:#e31837;display:flex;align-items:center;justify-content:center}'
   + '.sf-side{position:sticky;top:96px}'
+  + '.sf-tsel{display:none}@media (max-width: 900px){.sf-tl{display:none !important}.sf-tsel{display:block}}'
+  + '@media (min-width: 340px) and (max-width: 620px){.sf-cta{flex-wrap:nowrap !important}.sf-cta>a{flex:1 1 0;justify-content:center;padding:0 10px !important;font-size:14px !important;white-space:nowrap;min-width:0}}'
   + '@media (max-width: 900px){.sf-dir{grid-template-columns:minmax(0,1fr) !important}.sf-side{position:static}.sf-hero{grid-template-columns:minmax(0,1fr) !important}.sf-hero .sf-ph{max-width:320px}.sf-stats{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.sf-stats>div{padding:18px 12px 18px 0 !important;border-left:0 !important;border-bottom:1px solid rgba(20,22,26,0.12)}.sf-two{grid-template-columns:minmax(0,1fr) !important}}'
   + '@media (max-width: 760px){.sf-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important}.sf-grid .sf-ph{font-size:38px}.sf-grid .sf-body{padding:12px !important}.sf-grid .sp-name{font-size:16px !important}.sf-grid .sp-role{font-size:13px !important}.sf-grid .sp-meta{display:none !important}.sf-form{grid-template-columns:minmax(0,1fr) !important}}'
   + '</style>\n';

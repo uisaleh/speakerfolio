@@ -49,7 +49,9 @@ export function directoryPage({ all, topic, q, format, path }) {
   const SEC_H = 'font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55585f;';
 
   const sidebar = '<aside class="sf-side" aria-label="Filters" style="display: flex; flex-direction: column; gap: 24px; border: 1px solid rgba(20,22,26,0.14); background: #ffffff; padding: 20px;">'
-    + '<div style="display: flex; flex-direction: column; gap: 8px;"><span style="' + SEC_H + '">Topic</span><nav class="sf-tl" aria-label="Topics" style="display: flex; flex-direction: column;">' + topicLinks + '</nav></div>'
+    + '<div style="display: flex; flex-direction: column; gap: 8px;"><span style="' + SEC_H + '">Topic</span><nav class="sf-tl" aria-label="Topics" style="display: flex; flex-direction: column;">' + topicLinks + '</nav>'
+    + '<select class="sf-in sf-tsel" aria-label="Topic" style="height: 44px;" onchange="if(this.value){location.href=this.value}"><option value="/speakers/"' + (!topic ? ' selected' : '') + '>All topics (' + published.length + ')</option>'
+    + TOPICS.map((t) => '<option value="/speakers/topic/' + topicSlug(t) + '/"' + (t === topic ? ' selected' : '') + '>' + esc(t) + ' (' + counts[t] + ')</option>').join('') + '</select></div>'
     + '<div style="display: flex; flex-direction: column; gap: 10px;"><span style="' + SEC_H + '">Format</span><div style="display: flex; flex-wrap: wrap; gap: 6px;">' + fmtBtns + '</div></div>'
     + '<label style="display: flex; flex-direction: column; gap: 10px;"><span style="' + SEC_H + '">Location</span><select id="sf-loc" class="sf-in" style="height: 44px;"><option value="">Anywhere</option>'
     + countries.map((c) => '<option>' + esc(c) + '</option>').join('') + '</select></label>'
@@ -123,7 +125,7 @@ export function profilePage({ s, related, preview }) {
     + '<h1 style="margin: 0; font-size: clamp(40px, 5vw, 68px); line-height: 1; font-weight: 500; letter-spacing: -0.04em;">' + esc(s.name) + '</h1>'
     + '<p style="margin: 0; max-width: 620px; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.45; color: #2a2c31;">' + esc(s.headline) + '</p>'
     + (chips ? '<div style="display: flex; flex-wrap: wrap; gap: 8px;">' + chips + '</div>' : '')
-    + '<div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 4px;">'
+    + '<div class="sf-cta" style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 4px;">'
     + (bookEmail ? '<a href="#book" style="' + BTN + ' background: #e31837; color: #ffffff;">Request to book</a>' : bookLink ? '<a href="' + esc(bookLink) + '" rel="noopener" target="_blank" style="' + BTN + ' background: #e31837; color: #ffffff;">Book ' + esc(first) + ARROW + '</a>' : '')
     + (L.website ? '<a href="' + esc(L.website) + '" rel="noopener" target="_blank" style="' + BTN + ' border: 1px solid rgba(20,22,26,0.32); background: #ffffff; color: #14161a;">Visit website' + ARROW + '</a>' : '') + '</div>'
     + (social ? '<div style="display: flex; flex-wrap: wrap; gap: 18px;">' + social + '</div>' : '')
@@ -226,7 +228,7 @@ export function profilePage({ s, related, preview }) {
         + '<label class="sf-lab" style="grid-column: 1 / -1;">Budget range' + sel('Budget', ['Not sure yet', 'Under $2,500', '$2,500 to $5,000', '$5,000 to $10,000', '$10,000 to $25,000', 'Over $25,000']) + '</label>'
         + '<label class="sf-lab" style="grid-column: 1 / -1;">Message<textarea class="sf-in" name="Message" placeholder="Tell ' + esc(first) + ' about the audience and what you want them to leave with."></textarea></label>'
         + '</div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;"><span id="sf-msg" role="status" style="font-size: 14px; color: #55585f;">Opens your email app.</span>'
-        + '<button type="submit" style="' + BTN + ' border: 0; background: #e31837; color: #ffffff; cursor: pointer; font-family: inherit;">Send booking request' + ARROW + '</button></div>'
+        + '<button type="submit" style="' + BTN + ' width: 100%; justify-content: center; border: 0; background: #e31837; color: #ffffff; cursor: pointer; font-family: inherit;">Send booking request' + ARROW + '</button></div>'
         + '<p id="sf-alt" hidden style="margin: 0; font-size: 14px; color: #55585f;">No email app opened? <a id="sf-gmail" href="#" target="_blank" rel="noopener" style="color: #14161a; font-weight: 700;">Write it in Gmail</a> or email <a id="sf-to" href="#" style="color: #14161a; font-weight: 700;"></a>.</p></form>';
       out += '</div></section>'
         + '<script>(function(){var f=document.getElementById("sf-book"),m=document.getElementById("sf-msg");var to=atob(f.getAttribute("data-k")).split("").reverse().join("");'
