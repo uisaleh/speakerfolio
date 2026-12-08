@@ -167,7 +167,7 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
 <body>
 <header><div class="bar">
   <a class="logo" href="/admin/"><svg aria-hidden="true" width="26" height="24" viewBox="0 0 100 98"><path fill="#e31837" d="M16 0H84A16 16 0 0 1 100 16V66A16 16 0 0 1 84 82H0V16A16 16 0 0 1 16 0ZM0 82H18L0 98Z"/><path fill="#ffffff" d="M21.5 32h9v18h-9zM37.5 21h9v40h-9zM53.5 28h9v26h-9zM69.5 36h9v10h-9z"/></svg><b class="wm">Speaker<span>folio</span></b><em>ADMIN</em></a>
-  <nav class="tabs" id="tabs" role="tablist" aria-label="Admin sections" hidden><button type="button" role="tab" data-tab="panel" aria-selected="true">Requests<b class="cnt" id="c-req" hidden>0</b></button><button type="button" role="tab" data-tab="speakers" aria-selected="false">Speakers<b class="cnt" id="c-spk" hidden>0</b></button></nav>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Admin sections" hidden><button type="button" role="tab" data-tab="panel" aria-selected="true">Requests<b class="cnt" id="c-req" hidden>0</b></button><button type="button" role="tab" data-tab="speakers" aria-selected="false">Speakers<b class="cnt" id="c-spk" hidden>0</b></button><button type="button" role="tab" data-tab="articles" aria-selected="false">Articles</button></nav>
   <div class="hd-act"><button class="btn ghost" id="refresh" type="button" hidden>Refresh</button><a class="btn ghost" href="/" target="_blank" rel="noopener">View site</a><button class="btn ghost" id="logout" type="button" hidden>Sign out</button></div>
 </div></header>
 
@@ -259,6 +259,44 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
       <div class="ed-bar"><span class="err" id="ed-err" role="alert"></span><span style="display: flex; flex-wrap: wrap; gap: 8px;"><a class="small" id="ed-preview" target="_blank" rel="noopener" hidden style="display: inline-flex; align-items: center; text-decoration: none;">Open profile</a><button type="submit" class="btn">Save speaker</button></span></div>
     </form>
   </section>
+  <section id="articles" hidden style="display: flex; flex-direction: column; gap: 20px;">
+    <div id="ar-listview" style="display: flex; flex-direction: column; gap: 16px;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;"><div><h1>Articles</h1><span class="muted" id="ar-sum"></span></div><button type="button" class="btn" id="ar-add">New article</button></div>
+      <p class="hint" style="margin: 0;">Articles you publish here go live at speakerfolio.com/articles/your-address/ with the same design as the other articles. The newest one becomes the featured article on the Articles page, the home page and For speakers, and is added to the sitemap, the feed and llms.txt. Older articles written in the code are not listed here.</p>
+      <div class="err" id="ar-err" role="alert"></div>
+      <div class="list" id="ar-list"></div>
+    </div>
+    <form class="ed" id="ar-form" hidden novalidate>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;"><h1 id="ar-title">New article</h1><button type="button" class="small" id="ar-back">Back to list</button></div>
+      <fieldset><legend>Title and search</legend>
+        <label class="full">Headline (H1) <small>The keyword plus a benefit, e.g. "How to Find a Keynote Speaker: 9 Steps to the Right Speaker for Your Event"</small><input type="text" name="title" maxlength="160" required></label>
+        <label>SEO title <small><span id="ar-seoc">0</span>/60 characters. Shown in Google. Empty uses the part of the headline before the colon.</small><input type="text" name="seo" maxlength="70"></label>
+        <label>Web address <small>speakerfolio.com/articles/<b id="ar-slugv">...</b>/</small><input type="text" name="slug" maxlength="90" placeholder="Made from the headline"></label>
+        <label class="full">Meta description <small><span id="ar-descc">0</span>/160 characters. Aim for 140 to 160, with the keyword. Also shown under the headline.</small><textarea name="desc" rows="2" maxlength="200"></textarea></label>
+        <label class="full">Card summary <small>One or two sentences on the article cards. Empty uses the meta description.</small><textarea name="dek" rows="2" maxlength="260"></textarea></label>
+        <label class="full">Keywords <small>Main keyword first, separated by commas</small><input type="text" name="keywords" maxlength="400"></label>
+        <label>Topic <small>The filter it shows under on the Articles page</small><select name="topic" style="height: 42px; padding: 0 10px; border: 1px solid rgba(20,22,26,0.22); font: inherit; background: #fff;"></select></label>
+        <label>Label <small>Shown above the headline, e.g. Guide, Checklist, Interview</small><input type="text" name="kicker" maxlength="30" placeholder="Guide"></label>
+        <label>Publish date<input type="date" name="date"></label>
+      </fieldset>
+      <fieldset><legend>Thumbnail</legend>
+        <div class="full" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch;">
+          <div id="ar-thumb" style="flex: 0 0 300px; aspect-ratio: 40 / 21; background: #0b0c0e; color: #8a8c92; display: flex; align-items: center; justify-content: center; font-size: 13px; overflow: hidden;">No thumbnail yet</div>
+          <div id="ar-drop" tabindex="0" style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: center; padding: 14px; border: 2px dashed rgba(20,22,26,0.22); font-size: 13px; color: var(--muted);"><b style="color: var(--ink);">Paste (Ctrl+V / ⌘+V), drop or choose an image</b><span>1200 x 630 works best. Other sizes are cropped to fit from the centre and saved as JPG and WebP.</span><input type="file" id="ar-file" accept="image/*"></div>
+        </div>
+        <label class="full">Image alt text <small>Describe the image and include the keyword</small><input type="text" name="alt" maxlength="220"></label>
+      </fieldset>
+      <fieldset><legend>Article</legend>
+        <label class="full">Article text in Markdown <small>## for sections (they become the table of contents), ### for sub-sections, **bold**, [link text](/speakers/), - lists, | tables |. Start with the bold answer paragraph. Add a "## Frequently asked questions" section with ### questions to get FAQ rich results. Don't repeat the headline at the top.</small><textarea name="md" rows="24" style="font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13.5px; line-height: 1.55;"></textarea></label>
+        <p class="hint full" id="ar-stats" style="margin: 0;"></p>
+      </fieldset>
+      <fieldset><legend>Publishing</legend>
+        <label class="inline full"><input type="checkbox" name="published"> Published (live on the site)</label>
+        <p class="hint full" style="margin: 0;">Untick to keep it as a draft. Drafts can be opened with a private preview link after saving.</p>
+      </fieldset>
+      <div class="ed-bar"><span class="err" id="ar-ferr" role="alert"></span><span style="display: flex; flex-wrap: wrap; gap: 8px;"><a class="small" id="ar-open" target="_blank" rel="noopener" hidden style="display: inline-flex; align-items: center; text-decoration: none;">Open article</a><button type="submit" class="btn">Save article</button></span></div>
+    </form>
+  </section>
 </main>
 
 <script>
@@ -294,9 +332,9 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) { var e = new Error(j.error || 'Something went wrong.'); e.status = r.status; throw e; } return j; }); });
   }
   var tab = 'panel', stFilter = 'New', sel = '';
-  function show(signedIn) { $('login').hidden = signedIn; $('tabs').hidden = !signedIn; $('panel').hidden = !signedIn || tab !== 'panel'; $('speakers').hidden = !signedIn || tab !== 'speakers'; $('refresh').hidden = !signedIn; $('logout').hidden = !signedIn; }
+  function show(signedIn) { $('login').hidden = signedIn; $('tabs').hidden = !signedIn; $('panel').hidden = !signedIn || tab !== 'panel'; $('speakers').hidden = !signedIn || tab !== 'speakers'; $('articles').hidden = !signedIn || tab !== 'articles'; $('refresh').hidden = !signedIn; $('logout').hidden = !signedIn; }
   window.SF_ADMIN = { pw: pw, esc: esc, show: show };
-  document.querySelectorAll('#tabs button').forEach(function (b) { b.addEventListener('click', function () { tab = b.getAttribute('data-tab'); document.querySelectorAll('#tabs button').forEach(function (x) { x.setAttribute('aria-selected', String(x === b)); }); show(true); if (tab === 'speakers' && window.SF_SPK) window.SF_SPK.load(); }); });
+  document.querySelectorAll('#tabs button').forEach(function (b) { b.addEventListener('click', function () { tab = b.getAttribute('data-tab'); document.querySelectorAll('#tabs button').forEach(function (x) { x.setAttribute('aria-selected', String(x === b)); }); show(true); if (tab === 'speakers' && window.SF_SPK) window.SF_SPK.load(); if (tab === 'articles' && window.SF_ART) window.SF_ART.load(); }); });
   $('today').textContent = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'short', year: 'numeric' }).replace(',', ',');
   var AV = { 'Website request': '#e31837', 'Booking request': '#14161a', 'Question': '#8f1426' };
   function ini(n) { var p = String(n || '?').trim().split(/\s+/); return ((p[0] || '?')[0] + (p.length > 1 ? p[p.length - 1][0] : '')).toUpperCase(); }
@@ -378,7 +416,7 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
       .catch(function () { $('login-err').textContent = 'Could not reach the server. Try again.'; });
   });
   $('logout').addEventListener('click', function () { setPw(''); items = []; sel = ''; show(false); $('pw').value = ''; });
-  $('refresh').addEventListener('click', function () { if (tab === 'speakers' && window.SF_SPK) window.SF_SPK.load(); else load(); });
+  $('refresh').addEventListener('click', function () { if (tab === 'speakers' && window.SF_SPK) window.SF_SPK.load(); else if (tab === 'articles' && window.SF_ART) window.SF_ART.load(); else load(); });
   $('search').addEventListener('input', render);
   $('kind-filter').addEventListener('change', render);
   $('st-chips').addEventListener('click', function (ev) { var b = ev.target.closest('[data-st]'); if (!b) return; stFilter = b.getAttribute('data-st'); render(); });
@@ -627,6 +665,119 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
     }
   });
   window.SF_SPK = { load: load };
+})();
+</script>
+<script>
+(function () {
+  var A = window.SF_ADMIN, $ = function (id) { return document.getElementById(id); }, esc = A.esc;
+  var TOPICS = [['become', 'Become a speaker'], ['skills', 'Speaking skills'], ['websites', 'Speaker websites'], ['marketing', 'Bios, video & proof'], ['planners', 'For event planners']];
+  var list = [], oldSlug = '', images = null, pendDel = '', form = $('ar-form');
+  form.topic.innerHTML = TOPICS.map(function (t) { return '<option value="' + t[0] + '">' + esc(t[1]) + '</option>'; }).join('');
+  function api(method, body, q) {
+    return fetch('/api/articles' + (q || ''), { method: method, headers: { 'Authorization': 'Bearer ' + A.pw(), 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok) { var e = new Error(j.error || 'Something went wrong.'); e.status = r.status; throw e; } return j; }); });
+  }
+  function slugify(t) { return String(t || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 90); }
+  function label(t) { return (TOPICS.filter(function (x) { return x[0] === t; })[0] || ['', ''])[1]; }
+  function fdate(d) { var x = new Date(d + 'T12:00:00Z'); return isNaN(x) ? d : x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }); }
+  function thumb(a) { return a.imgVer ? '/media/articles/' + a.slug + '/v' + a.imgVer + '-800.webp' : ''; }
+  function renderList() {
+    var pub = list.filter(function (a) { return a.published; }).length;
+    $('ar-sum').textContent = list.length ? pub + ' published, ' + (list.length - pub) + ' draft' : '';
+    if (!list.length) { $('ar-list').innerHTML = '<div class="empty"><b>No articles yet.</b><span class="muted">Click New article to write and publish your first one.</span></div>'; return; }
+    $('ar-list').innerHTML = list.map(function (a) {
+      var t = thumb(a);
+      return '<article class="sp-row" style="grid-template-columns: 120px minmax(0, 1fr) auto;"><div style="width: 120px; aspect-ratio: 40 / 21; background: #0b0c0e; overflow: hidden;">' + (t ? '<img src="' + esc(t) + '" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;">' : '') + '</div>'
+        + '<div style="min-width: 0;"><div class="top"><span class="name">' + esc(a.title) + '</span><span class="tag ' + (a.published ? 'pub">Published' : 'draft">Draft') + '</span></div>'
+        + '<div class="when">' + esc(label(a.topic)) + ' · ' + a.mins + ' min read · ' + esc(fdate(a.date)) + ' · /articles/' + esc(a.slug) + '/</div></div>'
+        + '<div class="side" style="flex-direction: row; flex-wrap: wrap; min-width: 0;"><button type="button" class="small" data-aedit="' + esc(a.slug) + '">Edit</button>'
+        + (a.published ? '<a class="small" style="display: inline-flex; align-items: center; text-decoration: none;" target="_blank" rel="noopener" href="/articles/' + esc(a.slug) + '/">View</a>' : '')
+        + '<button type="button" class="small del" data-adel="' + esc(a.slug) + '">' + (pendDel === a.slug ? 'Click again to delete' : 'Delete') + '</button></div></article>';
+    }).join('');
+  }
+  function load() {
+    $('ar-err').textContent = '';
+    return api('GET').then(function (j) { list = j.articles || []; renderList(); })
+      .catch(function (e) { if (e.status === 401) A.show(false); else $('ar-err').textContent = e.message; });
+  }
+  function counts() {
+    $('ar-seoc').textContent = (form.seo.value || form.title.value.split(':')[0]).length;
+    $('ar-descc').textContent = form.desc.value.length;
+    $('ar-slugv').textContent = slugify(form.slug.value || form.title.value) || '...';
+    var md = form.md.value, w = md.replace(/[#*>|\[\]()`_-]/g, ' ').split(/\s+/).filter(Boolean).length;
+    var h2 = (md.match(/^## /gm) || []).length, faq = /^## Frequently asked questions/m.test(md);
+    $('ar-stats').textContent = w + ' words · about ' + Math.max(1, Math.round(w / 225)) + ' min read · ' + h2 + ' sections' + (faq ? ' · FAQ found' : ' · no FAQ section');
+  }
+  ['title', 'seo', 'slug', 'desc', 'md'].forEach(function (k) { form[k].addEventListener('input', counts); });
+  function setThumb(src) { $('ar-thumb').innerHTML = src ? '<img src="' + esc(src) + '" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;">' : 'No thumbnail yet'; }
+  function open(a, preview) {
+    a = a || {}; oldSlug = a.slug || ''; images = null; pendDel = '';
+    ['title', 'seo', 'slug', 'desc', 'dek', 'keywords', 'kicker', 'alt', 'md'].forEach(function (k) { form[k].value = a[k] || ''; });
+    form.topic.value = a.topic || 'websites';
+    form.date.value = a.date || new Date().toISOString().slice(0, 10);
+    form.published.checked = !!a.published;
+    if (!a.slug) form.kicker.value = 'Guide';
+    setThumb(a.imgVer ? '/media/articles/' + a.slug + '/v' + a.imgVer + '.webp' : '');
+    $('ar-title').textContent = a.slug ? 'Edit article' : 'New article';
+    $('ar-open').hidden = !a.slug; if (a.slug) { $('ar-open').href = a.published ? '/articles/' + a.slug + '/' : preview; $('ar-open').textContent = a.published ? 'Open article' : 'Open private preview'; }
+    $('ar-ferr').textContent = ''; $('ar-file').value = '';
+    counts(); $('ar-listview').hidden = true; form.hidden = false; window.scrollTo(0, 0);
+  }
+  function close() { form.hidden = true; $('ar-listview').hidden = false; load(); }
+  $('ar-add').addEventListener('click', function () { open(null); });
+  $('ar-back').addEventListener('click', close);
+  $('ar-list').addEventListener('click', function (e) {
+    var ed = e.target.closest('[data-aedit]'), del = e.target.closest('[data-adel]');
+    if (ed) { api('GET', null, '?slug=' + encodeURIComponent(ed.getAttribute('data-aedit'))).then(function (j) { open(j.article, j.preview); }).catch(function (er) { $('ar-err').textContent = er.message; }); }
+    if (del) {
+      var slug = del.getAttribute('data-adel');
+      if (pendDel !== slug) { pendDel = slug; renderList(); return; }
+      api('POST', { action: 'delete', slug: slug }).then(function () { pendDel = ''; load(); }).catch(function (er) { $('ar-err').textContent = er.message; });
+    }
+  });
+  // thumbnail: crop to 1200x630 from the centre, make JPG + WebP + 800px WebP
+  function useImage(f) {
+    if (!f) return;
+    var img = new Image(), url = URL.createObjectURL(f);
+    img.onload = function () {
+      function make(w, h, type, q) {
+        var c = document.createElement('canvas'); c.width = w; c.height = h;
+        var r = Math.max(w / img.naturalWidth, h / img.naturalHeight), sw = w / r, sh = h / r;
+        var g = c.getContext('2d'); g.imageSmoothingQuality = 'high';
+        g.drawImage(img, (img.naturalWidth - sw) / 2, (img.naturalHeight - sh) / 2, sw, sh, 0, 0, w, h);
+        return c.toDataURL(type, q);
+      }
+      var webp = make(1200, 630, 'image/webp', 0.82);
+      if (webp.indexOf('data:image/webp') !== 0) { $('ar-ferr').textContent = 'This browser cannot make WebP images. Use Chrome, Edge or Firefox.'; return; }
+      images = { jpg: make(1200, 630, 'image/jpeg', 0.86), webp: webp, w800: make(800, 420, 'image/webp', 0.8) };
+      setThumb(webp); URL.revokeObjectURL(url);
+      $('ar-ferr').style.color = '#17602f'; $('ar-ferr').textContent = 'Thumbnail ready. Click Save article to keep it.';
+    };
+    img.onerror = function () { $('ar-ferr').style.color = ''; $('ar-ferr').textContent = 'That file could not be opened as an image.'; };
+    img.src = url;
+  }
+  $('ar-file').addEventListener('change', function () { useImage(this.files && this.files[0]); });
+  $('ar-drop').addEventListener('dragover', function (e) { e.preventDefault(); this.style.borderColor = '#e31837'; });
+  $('ar-drop').addEventListener('dragleave', function () { this.style.borderColor = ''; });
+  $('ar-drop').addEventListener('drop', function (e) { e.preventDefault(); this.style.borderColor = ''; var f = e.dataTransfer.files && e.dataTransfer.files[0]; if (f && /^image\//.test(f.type)) useImage(f); });
+  document.addEventListener('paste', function (e) {
+    if (form.hidden || e.target === form.md) return;
+    var items = (e.clipboardData && e.clipboardData.items) || [];
+    for (var i = 0; i < items.length; i++) if (items[i].kind === 'file' && /^image\//.test(items[i].type)) { e.preventDefault(); useImage(items[i].getAsFile()); return; }
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault(); $('ar-ferr').style.color = ''; $('ar-ferr').textContent = '';
+    var d = {}; ['title', 'seo', 'slug', 'desc', 'dek', 'keywords', 'kicker', 'alt', 'md', 'topic', 'date'].forEach(function (k) { d[k] = form[k].value; });
+    d.published = form.published.checked;
+    var b = form.querySelector('button[type=submit]'); b.disabled = true; b.textContent = 'Saving...';
+    api('POST', { action: 'save', article: d, oldSlug: oldSlug, images: images || undefined }).then(function (j) {
+      b.disabled = false; b.textContent = 'Save article'; images = null; oldSlug = j.article.slug; form.slug.value = j.article.slug; counts();
+      $('ar-title').textContent = 'Edit article'; $('ar-open').hidden = false;
+      $('ar-open').href = j.article.published ? '/articles/' + j.article.slug + '/' : j.preview; $('ar-open').textContent = j.article.published ? 'Open article' : 'Open private preview';
+      $('ar-ferr').style.color = '#17602f'; $('ar-ferr').textContent = j.article.published ? 'Saved. The article is live.' : 'Saved as a draft.';
+    }).catch(function (er) { b.disabled = false; b.textContent = 'Save article'; $('ar-ferr').textContent = er.message; });
+  });
+  window.SF_ART = { load: load };
 })();
 </script>
 </body>

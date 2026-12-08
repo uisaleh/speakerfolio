@@ -44,6 +44,14 @@ Set up once in Cloudflare (Workers & Pages > speakerfolio > Settings):
 
 The form script is `assets/js/form-v2.js`. It never opens an email app; if a send fails it retries twice.
 
+## Publishing articles from the admin panel
+
+Open **`/admin/`** > **Articles** > **New article**. Write the text in Markdown, add a thumbnail (it is cropped to 1200 x 630 and saved as JPG and WebP in the browser), then tick Published and save.
+
+- The article is stored in the same KV namespace (`art:<slug>`, `art-index`, thumbnails in `art-img:<slug>:*`) and goes live at once at `/articles/<slug>/`, served by `functions/articles/[slug].js` with the same page design as the static articles (it uses `/articles/how-to-price-a-corporate-wellbeing-workshop/` as the page template).
+- The newest published one becomes the featured article on `/articles/`, the home page and `/for-speakers/`, and is added to `sitemap.xml`, `articles/feed.xml` and `llms.txt`. Bing is told through IndexNow.
+- Drafts get a private preview link. Static articles in the repo keep working as before; the admin cannot reuse their addresses.
+
 ## Notes
 
 - Pages are rendered by a small script (`assets/js/dc-mini.js`) with `morphdom` (MIT licence). The landing and terms pages also contain pre-rendered HTML, so search engines and AI tools can read them without running scripts.

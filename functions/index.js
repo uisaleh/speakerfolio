@@ -1,5 +1,6 @@
 // /  the home page: static HTML with the featured speakers and the hero avatars filled in from KV
 import { getIndex, featuredGrid, photoUrl, esc } from './_lib/speakers.js';
+import { getPublishedArticles, injectHomeArticles } from './_lib/articles.js';
 
 // The visitor's country (from Cloudflare) as the names speakers type in their location.
 const ALIASES = {
@@ -81,5 +82,6 @@ export async function onRequestGet({ request, env, next }) {
       html = shortlistAvatars(html, list);
     }
   } catch (e) { /* keep the static page */ }
+  try { html = injectHomeArticles(html, await getPublishedArticles(env)); } catch (e) { /* static articles */ }
   return new Response(html, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'private, max-age=60', 'Vary': 'CF-IPCountry' } });
 }
