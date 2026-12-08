@@ -4,6 +4,300 @@
 
 ---
 
+# How to Price a Corporate Wellbeing Workshop: 2026 Rates, Formulas and Rate Cards
+
+URL: https://speakerfolio.com/articles/how-to-price-a-corporate-wellbeing-workshop/
+Published: 2026-12-08 · Author: Saleh, Speakerfolio
+
+**To price a corporate wellbeing workshop, start from three numbers: what similar workshops sell for, the lowest fee that covers your time and costs, and what the session is worth to the company buying it. In the UK, a 60-minute workshop from a charity provider runs from about £250 to £425 plus VAT, a one-hour seminar from a large health insurer is £645, and a full in-house mental health day from Mind is £2,200. Most independent wellbeing speakers land between those points, then charge more for manager sessions, sensitive topics, larger groups and recording rights.** This guide shows the market rates, a simple formula for your floor price, the pricing models HR is used to, three example rate cards and a quote you can copy. When you're ready to show those prices to buyers, Speakerfolio gives you a free speaker website to send them to.
+
+> **Key takeaways**
+> - HR already has prices in mind from charities, insurers and EAP providers. Know those numbers before you quote.
+> - Work out your floor price from your yearly target, your costs and the number of sessions you can really deliver.
+> - Price the format, not the hour: manager sessions, series and recorded rights are worth more than a one-off talk.
+> - Publish a "from" price and what it includes. It filters out buyers with no budget and speeds up approval.
+
+## Why pricing a wellbeing workshop is harder than it looks
+
+A sales trainer can point to revenue. A leadership speaker can point to a promotion pipeline. A wellbeing speaker is selling something HR believes in but struggles to measure, so the price conversation often gets pulled two ways at once.
+
+On one side, the need is real. The CIPD's [Health and wellbeing at work 2023](https://cipd.org/en/views-and-insights/thought-leadership/cipd-voice/sickness-absence-rate-jumps/) report found UK sickness absence averaged 7.8 days per employee a year, the highest it had recorded in over a decade, with stress and mental ill health among the top causes of long-term absence. HR teams are asked to do something about it.
+
+On the other side, wellbeing budgets are often small and spread thin. The same budget may pay for an employee assistance programme (EAP), a health app, a wellness day and a few workshops. And many buyers have been offered free sessions by charities, vendors and well-meaning volunteers, so they are not sure what a fair fee looks like.
+
+That is why your price needs a reason behind it. Not a long justification, just three things a buyer can check: what the market charges, what you include, and what changes for their people afterwards.
+
+## What companies actually pay for wellbeing workshops
+
+Before you set a number, look at the prices HR has already seen. These are published rates from UK providers that many companies use. They are a good guide because they are real quotes buyers compare against.
+
+| Provider | What's on offer | Published price |
+|---|---|---|
+| [Manchester Mind](https://www.manchestermind.org/events/wellbeing-workshops/) | 60-minute workshop, up to 50 people | £250 + VAT online, £325 + VAT face to face |
+| Manchester Mind | 60-minute workshop, 100 to 150 people | £350 + VAT online, £425 + VAT face to face |
+| Manchester Mind | 90-minute workshop, up to 20 people | £350 + VAT online, £425 + VAT face to face |
+| [AXA Health 2025 rate card](https://axahealth.co.uk/employee-wellbeing/ratecard) | Live seminar, 1 hour with Q&A, onsite or webinar | £645 |
+| AXA Health 2025 rate card | Pre-recorded webinar, 12 months' access | £475 |
+| AXA Health 2025 rate card | Resilience workshop | £1,050 |
+| AXA Health 2025 rate card | Manager mental health training | £1,200 |
+| AXA Health 2025 rate card | 6-part live series | £3,675 |
+| [Mind in-house training](https://www.mind.org.uk/workplace/mind-training/in-house-training-from-mind/) | Mental health course, 7.5 hours in person, up to 16 people | £2,200 |
+| Mind in-house training | Same course, 4 hours virtual, up to 16 people | £1,300 |
+| [Oxfordshire Mind](https://www.oxfordshiremind.org.uk/training/training-packages/large-organisations) | "Employee Starter": 10 one-hour and 5 seventy-five-minute workshops | £4,101 |
+
+A few patterns stand out.
+
+**Short sessions sit in a tight band.** A one-hour talk or workshop from a well-known provider costs between about £250 and £650. That is the range an HR manager has in their head when you quote for a lunch-and-learn.
+
+**Manager sessions cost more.** AXA prices its manager mental health training above its resilience workshop, and Mind's full day is aimed at small groups. Training managers to spot problems and have the conversation is worth more to a company than awareness for everyone.
+
+**Series and packages bring the per-session price down.** Oxfordshire Mind's starter package works out at about £273 per session across 15 sessions. Buyers expect a lower unit price when they commit to more.
+
+**Group size changes the price.** Manchester Mind charges more for 150 people than for 50, even for the same hour. Bigger audiences mean more questions, more follow-up and more risk if a session goes wrong.
+
+In the US, published figures are rarer, but the mental health charity Active Minds says [most of its speaker engagements cost between $2,000 and $5,000](https://www.activeminds.org/?p=1154), depending on the speaker, format, travel and the number of presentations. That is a useful benchmark for a single talk by a speaker with a strong personal story.
+
+## Step 1: Work out your floor price
+
+Your floor is the lowest fee you can accept without losing money on your time. It is not the price you quote. It is the line you don't go below when a buyer pushes back.
+
+Start with the full time a workshop takes. Most speakers count only the delivery hour, and that is where pricing goes wrong.
+
+| Task for one 90-minute workshop | Typical time |
+|---|---|
+| Planning call with HR | 45 minutes |
+| Adapting examples and slides to the company | 2 hours |
+| Admin: contract, invoice, joining details, reminders | 1 hour |
+| Travel there and back (in person) | 2 to 3 hours |
+| Delivery, plus setup and questions after | 2.5 hours |
+| Follow-up: resources, summary for HR | 1 hour |
+| **Total** | **9 to 10 hours** |
+
+That 90-minute session is really more than a full working day. Price it like one.
+
+Then use this simple formula:
+
+**Floor price = (yearly income you need + yearly business costs) ÷ number of paid sessions you can deliver in a year**
+
+Here's an example. Hannah Cole is a former occupational health nurse who now runs stress and sleep workshops in Leeds. She wants to earn £48,000 a year before tax. Her costs (insurance, travel, software, a coach, her accountant, marketing) come to about £9,000. She knows from her first year that she can sell and deliver around 90 sessions, because January, May and October are busy and August is almost empty.
+
+(£48,000 + £9,000) ÷ 90 = **£633 per session**
+
+So Hannah's floor for a standard workshop is about £630. Anything below that, she is paying to work. She can still say yes to a lower fee sometimes, for a charity or a client who books a series, but she does it on purpose, not by accident.
+
+Two warnings about this formula. First, be honest about the number of sessions. Ninety is a lot for a new speaker, and if you can only sell forty, your floor more than doubles. Second, VAT is separate. If you are VAT-registered in the UK, add 20% on top of your fee. Most corporate buyers can reclaim it, but quote "plus VAT" clearly so nobody is surprised.
+
+## Step 2: Price the value, not just the hour
+
+Your floor tells you what you need. The value tells you what you can ask.
+
+Wellbeing is tricky here, because you should not promise results you can't prove. Don't tell HR your workshop will cut absence by 20%. You don't know that, and an experienced buyer won't believe it.
+
+What you can do is show what the session gives people and how HR can see it working. For example:
+
+- **A clear skill.** "Every attendee leaves with a 10-minute wind-down routine and a sleep diary for the next two weeks."
+- **A manager action.** "Managers practise a five-minute wellbeing check-in and leave with a script and a signposting card for your EAP."
+- **Measurable signs.** A short before-and-after survey, the number of people who request the resource pack, or a rise in EAP calls in the following month. Our guide on [training results HR managers trust](https://speakerfolio.com/articles/show-training-results-hr-managers-trust/) covers how to collect these without overpromising.
+
+Value also comes from your background. A registered psychologist, a nurse, a Mental Health First Aid instructor or a former HR director with lived experience can charge more than a newer speaker with the same slides, because they lower the risk for the buyer. On sensitive topics such as suicide prevention, eating disorders or trauma, credentials are not optional. They are the reason the company can say yes.
+
+A simple way to think about it: start at your floor, then add for each of these that is true.
+
+| Value factor | Typical effect on price |
+|---|---|
+| Clinical or professional credentials in the topic | +20% to +50% |
+| Manager or leadership audience | +25% to +50% |
+| Sensitive topic needing safe handling (suicide, trauma, addiction) | +25% or more |
+| Strong proof: video, testimonials from HR, repeat clients | +10% to +30% |
+| Content written for this company (policies, examples, their EAP) | +15% to +30% |
+
+These ranges are a starting point, not a rule. Use them to explain to yourself why one session costs more than another, then check the result against the market prices above.
+
+## Step 3: Choose the pricing model HR expects
+
+HR teams buy in a few familiar ways. If your quote matches the way they already buy, it moves through approval faster.
+
+| Model | How it works | Best for |
+|---|---|---|
+| Per session | A fixed fee for one workshop of a set length | Lunch-and-learns, awareness days, first bookings |
+| Half day or full day | A fee for 3 to 4 hours or 6 to 7.5 hours of training | Manager training, in-depth skills sessions |
+| Per head | A price per attendee, often with a minimum | Certified courses, open sessions, small groups |
+| Series or package | A set number of sessions at a lower unit price | Year-round wellbeing calendars |
+| Retainer | A monthly fee for a set number of sessions and support | Companies with a wellbeing strategy and budget |
+| Recording or licence fee | An extra fee to record and share the session internally | Shift workers, multiple sites, remote teams |
+
+For most independent wellbeing speakers, the strongest mix is a clear per-session fee, a half-day manager session and one package. That covers the first booking, the bigger ticket and the repeat business.
+
+Per-head pricing works well for certified courses. Mental Health First Aid is often sold this way. Make UK lists its [two-day Mental Health First Aider course at £300 plus VAT per person](https://www.makeuk.org/training/all-training-courses/mental-health-first-aider-training), and AXA Health lists its open course at £365 per attendee. If you are a licensed instructor, buyers will compare you against these figures directly.
+
+Recording rights are where many speakers leave money on the table. If HR wants to record your session and post it on the intranet for 12 months, that is a different product from a live hour. AXA prices a pre-recorded webinar at £475 on its own. Add a recording fee of 30% to 50% of the session price, or offer a set period of access.
+
+## Step 4: Adjust for format, group size and logistics
+
+Two quotes for "a stress workshop" can be very different jobs. Before you send a price, ask these questions and adjust.
+
+**How many people?** A 20-person workshop and a 200-person talk are not the same session. Small groups get practice and discussion. Large groups get a talk with some interaction. Price large groups higher, or split them into several sessions.
+
+**In person or online?** Online saves you travel, so it can cost a little less. Manchester Mind charges £75 less for online, and Mind's virtual course is a shorter half day at a lower price. But don't discount too far: a good online session takes the same preparation and harder facilitation.
+
+**How many repeats?** Companies with shifts often want the same session three times in a day. Charge the full fee for the first run and 50% to 70% for each repeat on the same day.
+
+**How much customising?** Using the company's own policies, EAP details and real situations makes a session far more useful, and it takes hours. Charge for it, or include it only in higher tiers.
+
+**Where and when?** Early starts, evenings, weekends and night-shift sessions cost you more. So do long journeys. Either add travel costs at actual cost plus time, or set a travel fee by region.
+
+**What follows the session?** A one-page summary for HR, a resource pack, a follow-up email series or a 30-day challenge all add value. Bundle them into a package rather than giving them away.
+
+## Step 5: Build a simple rate card
+
+A rate card is a short price list you can send, show on your website and use on calls. It stops you from inventing a new price every time someone asks.
+
+Keep it to three or four options. Too many choices slow buyers down. Here are three examples for different stages of a career.
+
+**Example 1: New wellbeing speaker, UK**
+
+Daniel Okafor is a personal trainer and Mental Health First Aider who runs movement and stress sessions in Birmingham.
+
+| Option | What's included | Fee |
+|---|---|---|
+| Lunch-and-learn | 45 minutes, online or in person, resource sheet | £350 + VAT |
+| Workshop | 90 minutes, up to 30 people, planning call, resource pack | £550 + VAT |
+| Wellness day package | 3 sessions on one day at one site | £1,200 + VAT |
+
+**Example 2: Experienced specialist, UK**
+
+Hannah Cole, the former occupational health nurse from earlier, now has three years of HR testimonials and a strong speaker reel.
+
+| Option | What's included | Fee |
+|---|---|---|
+| Employee workshop | 90 minutes, up to 40 people, tailored examples, resource pack | £850 + VAT |
+| Manager session | Half day, up to 16 managers, check-in script, signposting card | £1,600 + VAT |
+| Recording rights | Edited recording for internal use, 12 months | +£350 |
+| Wellbeing series | 6 sessions over 6 months, one planning day, HR summary after each | £4,500 + VAT |
+
+**Example 3: Established speaker with a personal story, US**
+
+Maria Lopez speaks about recovering from burnout as a former tech executive. She delivers keynotes at company events and runs workshops after them.
+
+| Option | What's included | Fee |
+|---|---|---|
+| Keynote | 45 to 60 minutes, any audience size, Q&A | $5,500 + travel |
+| Keynote + workshop | Keynote plus a 2-hour workshop for managers on the same day | $8,500 + travel |
+| Virtual session | 60 minutes, live, with recording for 30 days | $3,000 |
+
+Notice what these cards have in common. Each option says what is included, who it is for and the length. None of them says "price on request" for everything. A "from" price with clear contents gives HR something to take to their budget holder.
+
+## Step 6: Write the quote
+
+When a buyer asks for a price, reply quickly and keep it short. Here is a quote you can adapt.
+
+> **Subject:** Stress and sleep workshop for Northgate Logistics: proposal and fee
+>
+> Hi Priya,
+>
+> Thanks for the call on Tuesday. Here's what I'd suggest for your wellbeing week in May.
+>
+> **Session:** Sleep Better Under Pressure, a 90-minute workshop for up to 40 warehouse and office staff. I'll use examples from shift work, since half your team works nights.
+>
+> **What's included:**
+> - A 45-minute planning call with you and your health and safety lead
+> - Tailored examples and slides, with your EAP details in the closing section
+> - A two-page sleep plan for every attendee
+> - A short summary for you afterwards, with the questions people asked most
+>
+> **Fee:** £850 + VAT. A repeat session for the night shift on the same day is £450 + VAT.
+>
+> **Optional:** an edited recording for your intranet, available for 12 months, for £350.
+>
+> I'm holding 14 May for you until Friday 25 April. To confirm, just reply and I'll send the agreement and a 50% deposit invoice.
+>
+> Best,
+> Hannah
+
+This works because the buyer can forward it to their manager as it is. It names the session, the audience, what is included, the fee, the options and the next step. It also holds a date, which gently moves things along.
+
+## How to handle "we don't have budget"
+
+You will hear this often, especially from smaller companies and charities. Some of the time it is true. Some of the time it means "we didn't expect to pay this much."
+
+A few ways to respond without simply dropping your fee:
+
+1. **Change the scope, not the price.** Offer a 45-minute online version instead of a 90-minute in-person workshop. The buyer gets something within budget and your rate stays intact.
+2. **Ask about other budgets.** Wellbeing sessions can be paid from learning and development, health and safety, diversity and inclusion or benefits budgets. Sometimes the money is there, just under another name.
+3. **Suggest a series with a lower unit price.** If they book four sessions across the year, you can lower the price per session and still earn more overall.
+4. **Set a clear nonprofit rate.** If you want to support charities and community groups, set one rate for them, for example 30% off, and publish it. That is easier than negotiating every time.
+5. **Walk away politely.** If the budget is far below your floor, say so kindly and offer to stay in touch. A buyer who respects your price next year is worth more than a rushed yes today.
+
+What you should avoid is regular free work for companies that can pay. "Exposure" rarely turns into paid bookings, and it teaches the buyer that your sessions cost nothing.
+
+## Show your prices where buyers look
+
+Most HR managers check a speaker's website before they reply to a pitch or book a call. If your site has no sessions, formats or fees, they have to guess, and many will move on to someone easier.
+
+You don't have to list every price. But a speaker page that converts usually shows:
+
+- Your sessions with clear titles, lengths and takeaways
+- The formats you offer: lunch-and-learn, workshop, manager session, series, online
+- A "from" price, or "fees start at £X plus VAT", with what is included
+- Your credentials and the scope of what you do (and what you don't, such as therapy)
+- Two or three testimonials from HR or people leaders
+- A short video so buyers can see your style
+- A booking form that asks for the date, audience size and format
+
+If you want to see what HR checks first, read [what HR looks for on a wellbeing speaker website](https://speakerfolio.com/articles/what-hr-looks-for-on-a-wellbeing-speaker-website/). And if you are planning sessions around company wellness days, our guide on [how wellbeing speakers get booked for corporate wellness days](https://speakerfolio.com/articles/wellbeing-speakers-corporate-wellness-days/) shows the formats those days need.
+
+## How Speakerfolio helps wellbeing speakers price with confidence
+
+A good price needs a good page behind it. When HR clicks your link and sees clear sessions, credentials, proof and a booking form, a £850 fee looks like a fair price for a safe choice. When they see a social profile with no details, the same fee looks like a risk.
+
+Speakerfolio gives wellbeing speakers a [free speaker website](https://speakerfolio.com/contact/#start) built for exactly this. Your page includes your sessions and formats, your credentials, testimonials, a video and a booking form that collects the details you need to quote. It lives at yourname.speakerfolio.com and you also get a listing in the [speaker directory](https://speakerfolio.com/speakers/), where planners search by topic.
+
+If you want your own domain and a custom design, [Premium](https://speakerfolio.com/pricing/) is $100 a year with hosting included, and the holiday offer brings it to $80 a year until 10 January 2027. For many speakers, one extra booking pays for several years.
+
+You can also see how other trainers set their rates in our guide to [corporate trainer fees](https://speakerfolio.com/articles/corporate-trainer-fees/), which covers day rates and pricing models in more depth.
+
+## Frequently asked questions
+
+### How much should I charge for a one-hour corporate wellbeing workshop?
+
+In the UK, published rates for a one-hour session range from about £250 to £425 plus VAT from charity providers, to £645 from a large health insurer. Independent speakers with relevant credentials and good proof usually price above the charity rates, then adjust for the topic, the audience and how much tailoring is involved.
+
+### Should I charge per person or per session?
+
+Charge per session for workshops, talks and lunch-and-learns, since the company is paying for the whole group. Per-person pricing suits certified courses such as Mental Health First Aid, where every attendee gets training and a certificate. If you charge per person, set a minimum number.
+
+### Do I charge less for online wellbeing workshops?
+
+A little, because you save travel time, but not much. Online sessions need the same preparation and more careful facilitation. A modest discount, such as 10% to 20% off your in-person fee, is a sensible starting point, as long as the session length and group size stay the same.
+
+### How do I price a wellbeing workshop for managers?
+
+Price manager sessions higher than employee sessions, for example 25% to 50% more, and consider selling them as a half day. Managers learn skills that affect their whole team, groups are smaller, and the content is more practical. Include a script or tool they can use straight away.
+
+### Should I put my wellbeing workshop prices on my website?
+
+Showing a "from" price, with what it includes, helps most speakers. It saves time with buyers who have no budget and gives HR a number to take to their manager. You can keep custom packages and large events "on request."
+
+### What should a wellbeing workshop fee include?
+
+A planning call, tailored examples, the session itself, resources for attendees and a short summary for HR. Recording rights, repeat sessions, travel and follow-up programmes are usually extra. List what is included in every quote so there are no surprises.
+
+### How often should I raise my wellbeing workshop prices?
+
+Review your prices once a year, and raise them when you are booked steadily, have new credentials or stronger testimonials, or your costs have gone up. Tell existing clients in advance, and keep their current rate for any sessions already agreed.
+
+### Do I need to charge VAT on wellbeing workshops in the UK?
+
+If you are VAT-registered, you add 20% VAT to your fee. Most corporate buyers can reclaim it. Always write "plus VAT" in your quotes and on your rate card, so the buyer knows the full cost from the start.
+
+## Set your price, then make it easy to say yes
+
+Pricing a corporate wellbeing workshop comes down to three numbers: the market rate, your floor and the value you bring. Know what HR already pays charities and insurers, work out the lowest fee that keeps your business healthy, and charge more for manager sessions, sensitive topics, tailored content and recording rights. Then put it all in a short rate card and a clear quote.
+
+The last step is the page buyers check before they say yes. Get your [free speaker website](https://speakerfolio.com/contact/#start) on Speakerfolio and give HR everything they need to book you at the price you're worth.
+
+---
+
 # Free Website for Wellbeing and Mental Health Speakers: How to Be the Safe Choice for HR
 
 URL: https://speakerfolio.com/articles/free-website-for-wellbeing-and-mental-health-speakers/
