@@ -598,7 +598,7 @@ export const SEEDS = [
     name: 'Meredith Baker',
     slug: 'meredith-baker',
     photo: '/assets/seed/meredith-baker.webp',
-    headline: 'Leadership coach and keynote speaker helping leaders connect to themselves so they can inspire others. 10,000+ coaching hours',
+    headline: 'Leadership coach and keynote speaker helping leaders connect to themselves so they can inspire others. ICF-credentialed coach with 2,500+ coaching hours',
     speakerType: 'Keynote speaker and leadership coach',
     topics: ['Leadership', 'Health and wellbeing', 'Motivation'],
     formats: ['Keynote', 'Workshop'],
@@ -607,8 +607,8 @@ export const SEEDS = [
     travel: '',
     audience: 'Leaders, leadership teams, companies, conferences and team offsites',
     fee: '',
-    shortBio: 'Meredith Baker is a Los Angeles leadership coach and keynote speaker on self-trust, inner confidence and authentic connection. A Master Certified Life Coach accredited through the ICF, she has more than 10,000 coaching hours.',
-    bio: 'Meredith Baker is a leadership coach, keynote speaker and facilitator in Los Angeles who helps leaders connect to themselves so they can inspire others. She is a Master Certified Life Coach accredited through the ICF, an NLP practitioner, a certified breathwork facilitator and a 500-hour yoga, meditation and breathwork instructor, with more than 10,000 coaching hours.\nShe studied at Harvard College and holds an MSc from the University of Oxford. Raised by an astronaut, she has completed an Ironman, run more than 25 marathons and travelled to 54 countries, experiences that taught her it is not what we do, but why we do it, that connects us to ourselves and others.\nMeredith runs Meredith Baker Coaching, offering executive coaching and team facilitation, and co-founded More Of That, which has led thousands of people through connective experiences in Los Angeles and San Francisco. Earlier, she wrote and reported for BBC Worldwide, the Houston Chronicle and KHOU-TV.',
+    shortBio: 'Meredith Baker is a Los Angeles leadership coach and keynote speaker on self-trust, inner confidence and authentic connection. An ICF-credentialed coach, she has over 2,500 hours of coaching experience.',
+    bio: 'Meredith Baker is a leadership coach, keynote speaker and facilitator in Los Angeles who helps leaders connect to themselves so they can inspire others. She is an ICF-credentialed coach, an NLP practitioner, a certified breathwork facilitator and a 500-hour yoga, meditation and breathwork instructor, with over 2,500 hours of coaching experience.\nShe studied at Harvard College and holds an MSc from the University of Oxford. Raised by an astronaut, she has completed an Ironman, run more than 25 marathons and travelled to 54 countries, experiences that taught her it is not what we do, but why we do it, that connects us to ourselves and others.\nMeredith runs Meredith Baker Coaching, offering executive coaching and team facilitation, and co-founded More Of That, which has led thousands of people through connective experiences in Los Angeles and San Francisco. Earlier, she wrote and reported for BBC Worldwide, the Houston Chronicle and KHOU-TV.',
     talks: [
       { title: 'It’s Not What You Do, It’s Why You Do It', format: 'Keynote', length: '',
         summary: 'Lessons from Harvard, Oxford, an Ironman, 25+ marathons and 54 countries on leading from purpose instead of pressure.',
@@ -860,6 +860,7 @@ export const SEEDS = [
 
 // One-time changes to speakers already in storage (applied once, then remembered).
 export const PATCHES = [
+  {"id":"meredith-baker-credential-2026-12-09","slug":"meredith-baker","set":{"headline":"Leadership coach and keynote speaker helping leaders connect to themselves so they can inspire others. ICF-credentialed coach with 2,500+ coaching hours","shortBio":"Meredith Baker is a Los Angeles leadership coach and keynote speaker on self-trust, inner confidence and authentic connection. An ICF-credentialed coach, she has over 2,500 hours of coaching experience.","bio":"Meredith Baker is a leadership coach, keynote speaker and facilitator in Los Angeles who helps leaders connect to themselves so they can inspire others. She is an ICF-credentialed coach, an NLP practitioner, a certified breathwork facilitator and a 500-hour yoga, meditation and breathwork instructor, with over 2,500 hours of coaching experience.\nShe studied at Harvard College and holds an MSc from the University of Oxford. Raised by an astronaut, she has completed an Ironman, run more than 25 marathons and travelled to 54 countries, experiences that taught her it is not what we do, but why we do it, that connects us to ourselves and others.\nMeredith runs Meredith Baker Coaching, offering executive coaching and team facilitation, and co-founded More Of That, which has led thousands of people through connective experiences in Los Angeles and San Francisco. Earlier, she wrote and reported for BBC Worldwide, the Houston Chronicle and KHOU-TV."}},
   { id: 'kudra-mohammed-sync-2026-12-07', slug: 'kudra-mohammed', set: { video: 'https://www.youtube.com/watch?v=UQ0XYKvcNms' } },
   { id: 'atul-jagga-sync-2026-12-07', slug: 'atul-jagga', set: { video: 'https://www.youtube.com/watch?v=GMq6KDZsd-E' } },
   { id: 'nick-jonsson-sync-2026-12-07', slug: 'nick-jonsson', set: { video: 'https://www.youtube.com/watch?v=iVQEv4fxSb0', videoTitle: 'Nick Jonsson speaking' } },
