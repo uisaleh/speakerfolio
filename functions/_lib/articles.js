@@ -2,6 +2,7 @@
 // page design as the static articles: a static article is used as the page template and its content swapped.
 import { Marked } from './marked.js';
 import { esc, sha, SITE } from './speakers.js';
+import { STATIC_DATES } from './article-dates.js';
 
 // The static article whose page is the template, and the exact text in it that gets swapped.
 export const TPL = {
@@ -170,25 +171,48 @@ export function renderArticle(tpl, a) {
 // /articles/ grid: the newest admin article becomes the featured card; the rest follow it
 export function injectArticleIndex(html, list) {
   if (!list.length) return html;
-  const fre = /<a href="\/articles\/([a-z0-9-]+)\/" class="ix-card ix-feat"[\s\S]*?<\/a>/g;
+  const cardRe = /<a href="\/articles\/([a-z0-9-]+)\/" class="ix-card[^"]*"[\s\S]*?<\/a>/g;
   const plainCard = (c) => c.replace('ix-card ix-feat', 'ix-card').replace('sizes="(max-width: 860px) 100vw, 1100px"', 'sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 380px"').replace('fetchpriority="high"', 'loading="lazy" decoding="async"').replace(/<b>Latest · ([^<]*)<\/b>/, '<b>$1</b>');
-  const fill = (c, a, amp, feat) => {
+  const featCard = (c, amp) => {
+    if (c.includes('ix-card ix-feat')) return c;
+    const lab = (c.match(/<span class="ix-meta"><b>([^<]*)<\/b>/) || [])[1] || '';
+    return c.replace('class="ix-card"', 'class="ix-card ix-feat"').replace('sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 380px"', 'sizes="(max-width: 860px) 100vw, 1100px"').replace('loading="lazy" decoding="async"', 'fetchpriority="high"').replace('<span class="ix-meta"><b>' + lab + '</b>', '<span class="ix-meta"><b>Latest · ' + lab + '</b>');
+  };
+  const fill = (c, a, amp) => {
     const base = imgBase(a), lab = amp ? esc(topicLabel(a.topic)) : topicLabel(a.topic).replace(/[<>"]/g, '');
     const q = (a.title + ' ' + a.dek + ' guide').toLowerCase().replace(/&/g, 'and').replace(/["<>]/g, '');
     return c.replace(/href="\/articles\/[a-z0-9-]+\/"/, 'href="/articles/' + a.slug + '/"')
       .replace(/data-topic="[^"]*"/, 'data-topic="' + a.topic + '"').replace(/data-q="[^"]*"/, 'data-q="' + esc(q) + '"')
       .replace(/srcset="[^"]*"/, 'srcset="' + base + '-800.webp 800w, ' + base + '.webp 2400w"')
       .replace(/<img src="[^"]*" alt="[^"]*"/, '<img src="' + base + '.jpg" alt="' + esc(a.alt) + '"')
-      .replace(/<span class="ix-meta"><b>[^<]*<\/b><i><\/i>[^<]*<\/span>/, '<span class="ix-meta"><b>' + (feat ? 'Latest · ' : '') + lab + '</b><i></i>' + a.mins + ' min read</span>')
+      .replace(/<span class="ix-meta"><b>[^<]*<\/b><i><\/i>[^<]*<\/span>/, '<span class="ix-meta"><b>' + lab + '</b><i></i>' + a.mins + ' min read</span>')
       .replace(/<span class="ix-t">[^<]*<\/span>/, '<span class="ix-t">' + esc(a.title) + '</span>')
       .replace(/<span class="ix-d">[^<]*<\/span>/, '<span class="ix-d">' + esc(a.dek) + '</span>');
   };
-  let n = 0;
-  html = html.replace(fre, (c) => {
-    const amp = n++ === 0;
-    const rest = list.slice(1).map((a) => plainCard(fill(c, a, amp, false))).join('');
-    return fill(c, list[0], amp, true) + rest + plainCard(c);
+  // the page holds the card grid more than once; each copy starts with the featured card
+  const cards = [...html.matchAll(cardRe)];
+  const groups = [];
+  for (const m of cards) {
+    if (m[0].slice(0, 200).includes('ix-card ix-feat') || !groups.length) groups.push([]);
+    groups[groups.length - 1].push(m);
+  }
+  let out = '', pos = 0;
+  groups.forEach((g, gi) => {
+    const amp = gi === 0, tmpl = plainCard(g[0][0]);
+    // newest first: admin articles go before the first static article that is older
+    const kv = list.slice().sort((x, y) => String(y.date).localeCompare(String(x.date))), merged = [];
+    for (const m of g) {
+      const d = STATIC_DATES[m[1]] || '';
+      while (kv.length && String(kv[0].date) > d) merged.push(plainCard(fill(tmpl, kv.shift(), amp)));
+      merged.push(plainCard(m[0]));
+    }
+    kv.forEach((a) => merged.push(plainCard(fill(tmpl, a, amp))));
+    merged[0] = featCard(merged[0], amp);
+    const start = g[0].index, last = g[g.length - 1], end = last.index + last[0].length;
+    out += html.slice(pos, start) + merged.join('');
+    pos = end;
   });
+  html = out + html.slice(pos);
   // filter counts
   html = html.replace(/(data-f="([a-z]+)"[^>]*>[^<]*<span>)(\d+)(<\/span>)/g, (m, a, f, num, b) => a + (Number(num) + list.filter((x) => f === 'all' || x.topic === f).length) + b);
   html = html.replace('"blogPost": [', '"blogPost": [' + list.map((a) => JSON.stringify({ '@type': 'BlogPosting', headline: a.title, url: SITE + '/articles/' + a.slug + '/' }).replace(/</g, '\\u003c') + ', ').join(''));
@@ -205,10 +229,12 @@ export function injectHomeArticles(html, list) {
     const feat = fm[0], rowT = rows[0][0];
     const info = (c, slug) => ({ slug, base: '/assets/img/' + slug, alt: (c.match(/alt="([^"]*)"/) || [])[1] || '', title: (c.match(/<h3[^>]*>([^<]*)<\/h3>/) || [])[1] || '', label: ((c.match(/color: #e31837;">([^<]*)<\/span>/) || [])[1] || '').replace(/^New · /, '') });
     const items = list.map((a) => ({ slug: a.slug, base: imgBase(a), alt: esc(a.alt), title: esc(a.title), label: esc(topicLabel(a.topic)) + ' · ' + a.mins + ' min read', dek: esc(a.dek), date: a.date }))
-      .concat([info(feat, fm[1])], rows.map((r) => info(r[0], r[1])));
+      .concat([info(feat, fm[1])], rows.map((r) => info(r[0], r[1])))
+      .map((it, i) => ({ ...it, k: i < list.length ? 1 : 0, date: it.date || STATIC_DATES[it.slug] || '', i }))
+      .sort((x, y) => String(y.date).localeCompare(String(x.date)) || x.k - y.k || x.i - y.i);
     const swapImg = (c, from, it) => c.split('/assets/img/' + from).join(it.base).replace(/href="\/articles\/[a-z0-9-]+\/"/, 'href="/articles/' + it.slug + '/"').replace(/alt="[^"]*"/, 'alt="' + it.alt + '"').replace(/(<h3[^>]*>)[^<]*(<\/h3>)/, '$1' + it.title + '$2');
     const f0 = items[0];
-    let nf = swapImg(feat, fm[1], f0).replace(/(color: #e31837;">)[^<]*(<\/span>)/, '$1New · ' + f0.label + '$2').replace(/(<p[^>]*>)[^<]*(<\/p>)/, '$1' + f0.dek + '$2').replace(/datetime="[^"]*">[^<]*</, 'datetime="' + f0.date + '">' + dateLabel(f0.date) + '<');
+    let nf = f0.slug === fm[1] ? feat : swapImg(feat, fm[1], f0).replace(/(color: #e31837;">)[^<]*(<\/span>)/, '$1New · ' + f0.label + '$2').replace(/(<p[^>]*>)[^<]*(<\/p>)/, '$1' + f0.dek + '$2').replace(/datetime="[^"]*">[^<]*</, 'datetime="' + f0.date + '">' + dateLabel(f0.date) + '<');
     const nr = items.slice(1, 1 + rows.length).map((it) => swapImg(rowT, rows[0][1], it).replace(/(color: #e31837;">)[^<]*(<\/span>)/, '$1' + it.label + '$2')).join('');
     const g2 = g.replace(feat, nf);
     const rs = g2.indexOf(rows[0][0]), last = rows[rows.length - 1][0], re_ = g2.indexOf(last) + last.length;
