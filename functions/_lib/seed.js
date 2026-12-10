@@ -889,6 +889,39 @@ export const SEEDS = [
     links: { website: 'https://richbontrager.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/rich-trigger-bontrager/', youtube: 'https://www.youtube.com/c/RichBontrager', instagram: 'https://www.instagram.com/rich_trigger_bontrager', facebook: 'https://www.facebook.com/RichTriggerBontrager' },
     bookingEmail: 'rich@richbontrager.net',
     published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-4807, Free plan, Headliner template), 10 Dec 2026. Private preview first, not published yet.'
+  },
+  {
+    name: 'George Georgiadis',
+    slug: 'george-georgiadis',
+    photo: '/assets/seed/george-georgiadis.webp',
+    headline: 'AI keynote speaker and founder of Happierleads, bootstrapped to $2.1M ARR with AI agents instead of employees',
+    speakerType: 'Keynote speaker and workshop facilitator',
+    topics: ['Technology', 'Sales', 'Entrepreneurship'],
+    formats: ['Keynote', 'Workshop'],
+    location: 'London, UK',
+    languages: 'English, Greek',
+    travel: 'Available worldwide',
+    audience: 'Conferences, company events, sales and marketing teams, founders and entrepreneurs',
+    fee: '',
+    shortBio: 'George Georgiadis is a London-based AI keynote speaker and the founder of Happierleads, which he bootstrapped to $2.1M ARR with zero employees and a stack of AI agents.',
+    bio: "George Georgiadis is a London-based keynote speaker, software engineer and the founder of Happierleads, a B2B website visitor identification platform used by more than 4,000 B2B customers.\nHe bootstrapped Happierleads to $2.1M ARR with zero employees, running the business with a stack of AI agents instead of a team, with no sales team and no VC funding.\nBefore Happierleads, he spent years as a full-stack developer and technical lead in London, building software for BNP Paribas, Deutsche Bank, John Lewis & Partners, Metro Bank and giffgaff. He speaks on AI in plain English, the one-person company, AI for sales teams and entrepreneurship, through keynotes and hands-on workshops worldwide.",
+    talks: [
+      { title: 'The One-Person Company', format: 'Keynote or workshop', length: '',
+        summary: 'How George built a $2.1M ARR software business with AI agents instead of employees: what he hands to agents, what he still does himself, and how founders and leaders can run leaner.', takeaways: [] },
+      { title: 'AI in Plain English', format: 'Keynote or workshop', length: '',
+        summary: 'What AI and AI agents can actually do for a business today, explained without jargon for people who don’t write code.', takeaways: [] },
+      { title: 'AI for Sales Teams', format: 'Keynote or workshop', length: '',
+        summary: 'How sales and marketing teams use AI and intent data to find warm prospects, qualify them and follow up at the right moment.', takeaways: [] },
+      { title: 'Entrepreneurship', format: 'Keynote', length: '',
+        summary: 'From farm work in Greece to a profitable, bootstrapped software company: building a business alongside a demanding job and growing without investors.', takeaways: [] }
+    ],
+    video: 'https://www.youtube.com/watch?v=LqJlmXZIKAM',
+    videoTitle: 'How a Solo Founder Bootstrapped a B2B SaaS to $2.1M ARR Using AI Agents',
+    events: [],
+    quotes: [],
+    links: { website: 'https://georgegeorgiadis.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/george-georgiadis-uk' },
+    bookingEmail: 'george@happierleads.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-6052, Free plan, template picked by Speakerfolio: Studio), 10 Dec 2026. Private preview first, not published yet.'
   }
 ];
 
