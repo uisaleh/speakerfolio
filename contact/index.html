@@ -529,6 +529,15 @@ var TPLS = [
   { name: 'Studio', brief: 'Charcoal and lilac with a cinematic hero, speaking reel, keynote topics and press. For creative and culture speakers.', t: { id: 'studio' }, slug: 'studio' },
   { name: 'Spotlight', brief: 'Bold condensed type in black, cream and orange, with messages, upcoming gatherings and invite options. For faith and community speakers.', t: { id: 'spotlight' }, slug: 'spotlight' }
 ];
+var PREM = [
+  { name: "DEI and Women's Leadership", brief: "Editorial and cinematic, in deep red and black, with a line-by-line story reveal, a book, a speaking calendar and press. For DEI and women's leadership speakers.", slug: 'dei-womens-leadership', src: '/templates/premium/dei-womens-leadership.html' },
+  { name: 'Motivational', brief: 'A big serif name over full-bleed stage photos, a showreel, an impact numbers band and a story timeline, with a pixel-dissolve hover. For motivational and inspirational speakers.', slug: 'motivational', src: '/templates/premium/motivational.html' },
+  { name: 'Keynote Speaker and Author', brief: 'Bold magenta, black and yellow, with signature keynotes, a book section with buy links, book and keynote packages and a press kit. For keynote speakers who are authors.', slug: 'keynote-author', src: '/templates/premium/keynote-author.html' },
+  { name: 'Leadership', brief: "Huge condensed type in red on espresso, with the speaker's photo following the cursor, programmes, a self-assessment and a speaker kit. For leadership keynote speakers.", slug: 'leadership', src: '/templates/premium/leadership.html' },
+  { name: 'Corporate Trainer', brief: 'Clean and bright, in cream and yellow, with programmes, results, a how-it-works timeline, clear prices and a booking form. For corporate trainers and workshop leaders.', slug: 'corporate-trainer', src: '/templates/premium/corporate-trainer.html' },
+  { name: 'Sales Trainer', brief: 'Warm cream and soft yellow with an elegant serif, an animated speaker-avatar cursor, programmes with prices, results and a sales kick-off keynote. For sales trainers.', slug: 'sales-trainer', src: '/templates/premium/sales-trainer.html' }
+];
+var ALL = TPLS.concat(PREM);
 var TIPS = [
   { kicker: 'Website', mins: 7, title: "What Every Speaker Website Needs: 5 Sections Planners Look For", dek: "The five sections event planners look for, in the order they look, with examples you can copy.", blocks: [
     { p: 'Most planners find you through a referral or a search, then open your site with one question: can this person do the job for my audience? Everything on the page should help them answer yes, quickly.' },
@@ -751,16 +760,16 @@ class Component extends DCLogic {
       planOpts: [['free', 'Free website', '$0, on speakerfolio.com'], ['premium', 'Premium website', offerVals(this.offerAt, st.now).offerPrice + ' a year, your own domain']].map(function (p) {
         var on = st.plan === p[0];
         return { name: p[1], price: p[2], on: on ? 'true' : 'false', bd: on ? '2px solid #e31837' : '1px solid rgba(20,22,26,0.24)', bg: on ? '#fff5f6' : '#ffffff',
-          pick: function () { self.setState({ plan: p[0] }); } };
+          pick: function () { self.setState(p[0] === 'free' ? { plan: p[0], ptpl: '' } : { plan: p[0] }); } };
       }),
       socOn: st.social, socBox: st.social ? '#14161a' : '#ffffff',
       socNote: premium ? '20 posts a month in your brand. Your first month is included with Premium, then $40 a month.' : '20 posts a month in your brand for $40 a month. Stop any month.',
       toggleSocial: function () { self.setState({ social: !st.social }); },
       tplPicked: st.tpl >= 0 || !!st.ptpl, tplBanner: st.ptpl ? 'Premium template selected: ' + st.ptpl : (st.tpl >= 0 ? 'Template selected: ' + TPLS[st.tpl].name : ''), clearTpl: function () { self.setState({ tpl: -1, ptpl: '' }); },
-      tplChips: [{ name: 'Pick for me', i: -1 }].concat(TPLS.map(function (x, i) { return { name: x.name, i: i }; })).map(function (c) {
-        var on = !st.ptpl && st.tpl === c.i;
-        return { name: c.name, hasThumb: c.i >= 0, thumb: c.i >= 0 ? '/assets/thumbs/v4/' + TPLS[c.i].slug + '-desktop.webp' : '', on: on ? 'true' : 'false', bg: on ? '#14161a' : '#ffffff', fg: on ? '#ffffff' : '#14161a', bd: on ? '#14161a' : 'rgba(20,22,26,0.24)',
-          pick: function () { self.setState({ tpl: c.i, ptpl: '' }); } };
+      tplChips: [{ name: 'Pick for me', i: -1 }].concat(TPLS.map(function (x, i) { return { name: x.name, i: i }; }), PREM.map(function (x, k) { return { name: x.name, i: -2, p: x }; })).map(function (c) {
+        var on = c.p ? st.ptpl === c.name : (!st.ptpl && st.tpl === c.i);
+        return { name: c.p ? '★ ' + c.name : c.name, hasThumb: c.i >= 0 || !!c.p, thumb: c.p ? '/assets/thumbs/v4/premium-' + c.p.slug + '-desktop.webp' : (c.i >= 0 ? '/assets/thumbs/v4/' + TPLS[c.i].slug + '-desktop.webp' : ''), on: on ? 'true' : 'false', bg: on ? (c.p ? '#e31837' : '#14161a') : '#ffffff', fg: on ? '#ffffff' : (c.p ? '#e31837' : '#14161a'), bd: on ? (c.p ? '#e31837' : '#14161a') : (c.p ? 'rgba(227,24,55,0.45)' : 'rgba(20,22,26,0.24)'),
+          pick: function () { if (c.p) { self.setState({ ptpl: c.name, tpl: -1, plan: 'premium' }); } else { self.setState({ tpl: c.i, ptpl: '' }); } } };
       }),
 
       vFiles: sfFileRows(self, 'v'), qFiles: sfFileRows(self, 'q'),
