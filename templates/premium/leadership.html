@@ -861,6 +861,8 @@ class Component extends DCLogic {
       raf = (Math.abs(tx - x) > 0.3 || Math.abs(ty - y) > 0.3) ? requestAnimationFrame(tick) : 0;
     };
     this.onMove = (e) => {
+      // Over buttons, links and the header the photo steps aside so they stay readable and clickable.
+      if (e.target.closest && e.target.closest('a,button,header,.nextc')) { if (on) this.onLeave(); return; }
       const p = local(e.clientX, e.clientY);
       tx = p[0]; ty = p[1];
       if (!on) { on = true; x = tx; y = ty; box.classList.add('on'); }
