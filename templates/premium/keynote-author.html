@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keynote Speaker and Author premium template preview | Speakerfolio</title>
+<meta name="description" content="Preview of the Keynote Speaker and Author premium website template by Speakerfolio. Sample content, not a real speaker.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&amp;family=Roboto+Condensed:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--vw:1vw;--mag:#c80052;--pink:#ff1575;--yel:#ffcc00;--ink:#0d0d0d;--off:#f5f5f4}
+body{margin:0;background:#0d0d0d;color:#0d0d0d;font-family:Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+img{display:block;max-width:100%}
+.nc{overflow:clip;background:#0d0d0d}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+.cap{font-family:"Roboto Condensed",Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.cap.m{color:var(--mag)}
+.dark .cap.m,.magbg .cap.m{color:var(--yel)}
+.h2{margin:0;font-weight:300;font-size:clamp(40px,calc(4.2 * var(--vw)),62px);line-height:1.08;letter-spacing:-.02em}
+.h2 b{font-weight:700}
+.txt{font-size:17px;line-height:1.75;color:rgba(0,0,0,.66)}
+.dark .txt,.magbg .txt{color:rgba(255,255,255,.72)}
+.btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 26px;border-radius:6px;background:var(--mag);color:#fff;font-family:"Roboto Condensed",Poppins,sans-serif;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;border:2px solid var(--mag);cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s,box-shadow .3s}
+.btn:hover{background:var(--pink);border-color:var(--pink);color:#fff;transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,21,117,.35)}
+.btn.y{background:var(--yel);border-color:var(--yel);color:#0d0d0d}
+.btn.y:hover{background:#fff;border-color:#fff;color:#0d0d0d;box-shadow:0 12px 30px rgba(255,204,0,.35)}
+.btn.o{background:transparent;color:inherit;border-color:currentColor}
+.btn.o:hover{background:#fff;color:#0d0d0d;border-color:#fff;box-shadow:none}
+.light .btn.o:hover,.off .btn.o:hover{background:#0d0d0d;color:#fff;border-color:#0d0d0d}
+.circ{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:50%;border:2px solid currentColor;transition:background .3s,color .3s,transform .3s,border-color .3s}
+a:hover .circ{background:var(--mag);border-color:var(--mag);color:#fff;transform:rotate(45deg)}
+.ar{display:inline-block;transition:transform .3s}
+a:hover .ar,.btn:hover .ar{transform:translateX(4px)}
+.mark{position:relative;background:linear-gradient(var(--yel),var(--yel)) 0 88%/100% .32em no-repeat}
+.tr{background:linear-gradient(90deg,#fff 0 50%,rgba(255,255,255,.25) 50% 100%);background-size:200% 100%;background-position:0 0;-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* logo */
+.logo{display:inline-flex;align-items:center;gap:12px;color:#fff}
+.logo .lm{width:44px;height:44px;flex:none;transition:transform .5s}
+.logo:hover .lm{transform:rotate(180deg)}
+.logo .lw{display:flex;flex-direction:column;line-height:1}
+.logo .lw b{font-family:"Roboto Condensed",Poppins,sans-serif;font-weight:700;font-size:21px;letter-spacing:.04em}
+.logo .lw span{margin-top:4px;font-size:10.5px;font-weight:500;letter-spacing:.06em;opacity:.75}
+
+/* header + hero */
+.hero{position:relative;min-height:940px;background:radial-gradient(70% 80% at 72% 70%,rgba(200,0,82,.42) 0%,rgba(200,0,82,.08) 45%,rgba(13,13,13,0) 70%),#0d0d0d;color:#fff;overflow:hidden}
+.top{position:relative;z-index:6;display:flex;justify-content:space-between;align-items:center;padding:26px 56px}
+.top nav{display:flex;gap:34px;font-family:"Roboto Condensed",Poppins,sans-serif;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.top nav a{position:relative;padding:6px 0;opacity:.88;transition:opacity .2s}
+.top nav a:hover{opacity:1}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--yel);transform:scaleX(0);transform-origin:right;transition:transform .35s}
+.top nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.top .btn{height:46px;padding:0 20px;font-size:13px}
+.hword{position:absolute;right:2%;top:96px;z-index:1;font-weight:800;font-size:250px;line-height:.8;letter-spacing:-.05em;white-space:nowrap;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.11);pointer-events:none;user-select:none}
+.hcopy{position:relative;z-index:4;max-width:700px;padding:120px 0 0 56px}
+.hcopy h1{margin:22px 0 0;font-weight:300;font-size:clamp(46px,calc(4.6 * var(--vw)),70px);line-height:1.06;letter-spacing:-.025em}
+.hcopy h1 b{font-weight:800;display:block}
+.hcopy h1 span{display:block}
+.hcopy h1 span,.hcopy h1 b{white-space:nowrap}
+.hcopy h1 i{font-style:normal;color:var(--yel)}
+.hcopy p{margin:26px 0 34px;font-size:18px;line-height:1.7;color:rgba(255,255,255,.78);max-width:520px}
+.hbtns{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.hnext{display:inline-flex;align-items:center;gap:12px;margin-top:40px;padding:10px 16px 10px 12px;border-radius:40px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-size:14px;color:rgba(255,255,255,.8);transition:background .3s,border-color .3s}
+.hnext:hover{background:rgba(255,204,0,.12);border-color:rgba(255,204,0,.5)}
+.hnext i{width:10px;height:10px;border-radius:50%;background:#2fd47a;box-shadow:0 0 0 4px rgba(47,212,122,.2)}
+.hnext b{color:#fff;font-weight:600}
+.hstage{position:absolute;right:5%;bottom:64px;width:640px;height:800px;z-index:2}
+.disc{position:absolute;left:20px;bottom:-170px;width:600px;height:600px;border-radius:50%;background:linear-gradient(160deg,#ff1575 0%,#c80052 55%,#7a0032 100%);box-shadow:0 0 140px rgba(255,21,117,.35);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.hstage:hover .disc{transform:scale(1.04)}
+.ring2{position:absolute;left:-12px;bottom:-202px;width:664px;height:664px;border-radius:50%;border:2px dashed rgba(255,204,0,.45);animation:spin 60s linear infinite}
+.hcut{position:absolute;left:50%;bottom:0;width:560px;margin-left:-260px;z-index:2}
+.hcut img{width:100%;height:auto;filter:drop-shadow(0 30px 50px rgba(0,0,0,.45))}
+.fc{position:absolute;z-index:3;border-radius:14px;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.fc:hover{transform:translateY(-8px) scale(1.03)}
+.fc-book{left:-70px;bottom:110px;display:flex;gap:14px;align-items:center;padding:14px 20px 14px 14px;background:#fff;color:#0d0d0d;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.fc-book .mc{flex:none;width:56px;height:80px;border-radius:3px;background:#0d0d0d;color:#fff;padding:8px 7px;display:flex;flex-direction:column;justify-content:flex-end;font-size:11px;line-height:.95;font-weight:300;letter-spacing:-.02em;box-shadow:6px 8px 14px rgba(0,0,0,.25)}
+.fc-book .mc b{display:block;color:var(--yel);font-weight:800;font-size:13px}
+.fc-book strong{display:block;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.fc-book span{display:block;font-size:12.5px;color:rgba(0,0,0,.6)}
+.fc-book em{display:block;margin-top:4px;font-style:normal;font-size:12.5px;font-weight:600}
+.fc-book em i{font-style:normal;color:var(--mag);letter-spacing:1px}
+.fc-stat{right:-30px;top:330px;padding:20px 22px;background:rgba(13,13,13,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.fc-stat b{display:block;font-size:38px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.fc-stat span{display:block;margin-top:6px;font-size:13px;color:rgba(255,255,255,.7)}
+.fc-stat hr{border:0;border-top:1px solid rgba(255,255,255,.12);margin:14px 0}
+.fc-stat .st{color:var(--yel);letter-spacing:2px;font-size:13px}
+.fc-tag{right:60px;top:170px;padding:12px 18px;border-radius:40px;background:var(--yel);color:#0d0d0d;box-shadow:0 16px 30px rgba(255,204,0,.3);transform:rotate(6deg);display:flex;gap:8px;align-items:center}
+.fc-tag:hover{transform:rotate(0) translateY(-6px) scale(1.05)}
+.tick{position:absolute;left:0;right:0;bottom:0;height:64px;z-index:5;background:var(--yel);color:#0d0d0d;display:flex;align-items:center;overflow:hidden}
+.tickrow{display:flex;gap:34px;align-items:center;width:max-content;animation:marq 32s linear infinite}
+.tick:hover .tickrow{animation-play-state:paused}
+.tickrow span{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:17px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tickrow i{font-style:normal;color:var(--mag);font-size:18px}
+
+/* statement */
+.stmt{background:#0d0d0d;color:#fff;padding:150px 0 140px;text-align:center}
+.stmt p{margin:26px auto 0;max-width:1240px;font-weight:300;font-size:clamp(32px,calc(3.2 * var(--vw)),48px);line-height:1.3;letter-spacing:-.015em}
+.stmt p b{font-weight:700}
+.stmt .sig{margin-top:40px;display:inline-flex;gap:14px;align-items:center;font-size:14px;color:rgba(255,255,255,.7)}
+.stmt .sig .av{position:relative;flex:none;width:60px;height:60px;border-radius:50%;overflow:hidden;border:2px solid var(--mag);transition:transform .4s,border-color .4s}
+.stmt .sig .av img{position:absolute;width:210%;max-width:none;left:-107%;top:-24%}
+.stmt .sig:hover .av{transform:scale(1.12) rotate(-6deg);border-color:var(--yel)}
+.stmt p .ln{display:block}
+.stmt p{view-timeline-name:--stl}
+
+/* section bases */
+.off{background:var(--off)}
+.light{background:#fff}
+.dark{background:#0d0d0d;color:#fff}
+.magbg{background:linear-gradient(135deg,#c80052 0%,#8a0039 55%,#3d0019 100%);color:#fff}
+.sec{position:relative;padding:130px 0}
+.chead{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:50px}
+
+/* credibility */
+.lgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(0,0,0,.1);border-left:1px solid rgba(0,0,0,.1)}
+.lgrid .lg{height:130px;display:flex;align-items:center;justify-content:center;gap:10px;border-right:1px solid rgba(0,0,0,.1);border-bottom:1px solid rgba(0,0,0,.1);color:rgba(13,13,13,.5);line-height:1;transition:background .35s,color .35s}
+.lgrid .lg svg{flex:none;width:30px;height:30px;transition:transform .45s}
+.lgrid .lg:hover{background:var(--mag);color:#fff}
+.lgrid .lg:hover svg{transform:rotate(-12deg) scale(1.1)}
+.lg .w1{font-weight:800;font-size:19px;letter-spacing:.08em}
+.lg .w2{font-weight:600;font-size:22px;letter-spacing:-.03em}
+.lg .w3{font-weight:300;font-size:20px;letter-spacing:.22em}
+.lg .w4{font-weight:700;font-size:22px;letter-spacing:-.04em;font-style:italic}
+.lg small{display:block;margin-top:3px;font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:9.5px;letter-spacing:.24em}
+.seen{display:flex;align-items:center;gap:30px;margin-top:46px}
+.seen .cap{flex:none;color:rgba(0,0,0,.5)}
+.mq{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mqrow{display:flex;gap:60px;width:max-content;animation:marq 34s linear infinite}
+.mq:hover .mqrow{animation-play-state:paused}
+.mqrow span{font-size:19px;font-weight:600;color:rgba(0,0,0,.4);white-space:nowrap;transition:color .3s}
+.mqrow span:hover{color:var(--mag)}
+.mqrow span.s{font-weight:300;font-style:italic}
+
+/* keynotes: zig-zag rows */
+.krow{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:70px;align-items:center;padding:60px 0;border-top:1px solid rgba(255,255,255,.1)}
+.krow:nth-child(even) .kimg{order:2}
+.kimg{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3}
+.kimg img{width:100%;height:100%;object-fit:cover;transition:transform .9s,filter .5s;filter:saturate(.9)}
+.krow:hover .kimg img{transform:scale(1.06);filter:saturate(1.1)}
+.kimg .num{position:absolute;left:22px;top:18px;font-weight:800;font-size:90px;line-height:1;color:#fff;letter-spacing:-.04em;text-shadow:0 10px 30px rgba(0,0,0,.4)}
+.kimg .tag{position:absolute;right:18px;bottom:18px;background:var(--yel);color:#0d0d0d;padding:8px 14px;border-radius:4px}
+.kinfo h3{margin:16px 0 14px;font-weight:700;font-size:44px;letter-spacing:-.03em;line-height:1.05}
+.kinfo .prom{margin:0 0 26px;font-weight:300;font-size:22px;line-height:1.45;color:rgba(255,255,255,.85)}
+.kinfo ul{list-style:none;margin:0 0 30px;padding:0;display:flex;flex-direction:column;gap:12px}
+.kinfo li{display:flex;gap:14px;font-size:16px;line-height:1.5;color:rgba(255,255,255,.8);padding:14px 16px;border-radius:8px;background:rgba(255,255,255,.04);transition:background .3s,transform .3s}
+.kinfo li:hover{background:rgba(200,0,82,.25);transform:translateX(6px)}
+.kinfo li::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--mag) radial-gradient(circle,#fff 0 3px,transparent 4px);margin-top:2px}
+.kfoot{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.kfoot .ch{font-size:14px;color:rgba(255,255,255,.55)}
+.kfoot a{display:inline-flex;align-items:center;gap:14px;font-family:"Roboto Condensed",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+
+/* book */
+.bk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:80px;align-items:center}
+.stage{position:relative;perspective:1400px;display:grid;place-items:center;min-height:580px}
+.stage .glow{position:absolute;width:460px;height:460px;border-radius:50%;border:2px dashed rgba(255,204,0,.5);animation:spin 40s linear infinite}
+.book{position:relative;width:310px;height:460px;transform-style:preserve-3d;transform:rotateY(22deg) rotateX(3deg)}
+.bookw{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.stage:hover .bookw{transform:translateY(-14px) rotate(-3deg)}
+.book .spine{position:absolute;left:0;top:0;width:40px;height:100%;background:linear-gradient(90deg,#0d0d0d,#242424);transform-origin:left center;transform:rotateY(90deg)}
+.book .front{position:absolute;inset:0;background:#0d0d0d;color:#fff;padding:34px 30px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:34px 44px 70px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.08)}
+.book .bt{font-weight:300;font-size:58px;line-height:.95;letter-spacing:-.04em}
+.book .bt b{font-weight:800;color:var(--yel);display:block}
+.book .sub{font-size:14px;line-height:1.45;color:rgba(255,255,255,.7)}
+.book .au{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:13px;letter-spacing:.2em}
+.rate{display:flex;align-items:center;gap:12px;font-size:15px;color:rgba(255,255,255,.75)}
+.rate .stars{color:var(--yel);letter-spacing:2px}
+.bk h2{margin:18px 0 16px}
+.buy{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 22px}
+.buy a{display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:6px;background:rgba(255,255,255,.1);font-size:14px;font-weight:500;transition:background .3s,color .3s,transform .3s}
+.buy a:hover{background:#fff;color:#0d0d0d;transform:translateY(-2px)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.badges span{padding:7px 12px;border-radius:4px;border:1px solid rgba(255,204,0,.5);color:var(--yel);font-size:11px}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:80px}
+.note{background:var(--yel);color:#0d0d0d;padding:30px;border-radius:4px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.notew{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.notew:nth-child(1){transform:rotate(-2.5deg)}.notew:nth-child(2){transform:rotate(1.5deg) translateY(16px)}.notew:nth-child(3){transform:rotate(-1deg)}
+.notew:hover{transform:rotate(0) translateY(-8px) scale(1.03)}
+.note .st{letter-spacing:2px;font-size:14px}
+.note p{margin:12px 0 18px;font-size:19px;line-height:1.45;font-weight:500}
+.note span.by{font-size:13px;font-weight:600;opacity:.65}
+
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:90px;align-items:center}
+.ab h2{margin:16px 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}
+.chips span{padding:10px 16px;border-radius:6px;background:var(--off);font-size:14px;font-weight:500;transition:background .3s,color .3s}
+.chips span:hover{background:var(--mag);color:#fff}
+.frame{position:relative}
+.frame::before{content:"";position:absolute;inset:30px -30px -30px 30px;border:3px solid var(--yel);border-radius:10px;transition:inset .5s}
+.frame:hover::before{inset:16px -16px -16px 16px}
+.frame .ph{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/5}
+.frame .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.frame:hover .ph img{transform:scale(1.05)}
+.frame .stat{position:absolute;left:-40px;bottom:40px;background:var(--mag);color:#fff;padding:22px 26px;border-radius:8px;box-shadow:0 20px 40px rgba(200,0,82,.35)}
+.frame .stat b{display:block;font-size:40px;font-weight:800;line-height:1}
+.frame .stat span{font-size:13px;opacity:.85}
+.htl{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:100px;padding-top:40px}
+.htl .bar{position:absolute;left:0;right:0;top:0;height:3px;background:rgba(0,0,0,.08)}
+.htl .bar i{display:block;height:100%;background:var(--mag);transform-origin:left}
+.htl div.s{position:relative}
+.htl div.s::before{content:"";position:absolute;left:0;top:-48px;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--mag);transition:background .3s,transform .3s}
+.htl div.s:hover::before{background:var(--mag);transform:scale(1.3)}
+.htl b{display:block;font-size:30px;font-weight:700;letter-spacing:-.02em;color:var(--mag)}
+.htl span{font-size:15px;line-height:1.5;color:rgba(0,0,0,.65)}
+
+/* reel */
+.vid{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:16/8}
+.vid img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.vid:hover img{transform:scale(1.04)}
+.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,13,.8),rgba(13,13,13,.1) 60%)}
+.play{position:absolute;right:12%;top:50%;width:130px;height:130px;margin-top:-65px;border-radius:50%;background:var(--mag);display:grid;place-items:center;z-index:2;animation:ring 2.4s infinite;transition:transform .35s,background .35s}
+.vid:hover .play{transform:scale(1.1);background:var(--pink)}
+.vcap{position:absolute;left:50px;top:50%;transform:translateY(-50%);z-index:2;color:#fff;max-width:460px}
+.vcap strong{display:block;margin:14px 0 10px;font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-.02em}
+.vcap span.d{font-size:15px;opacity:.8}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.clipc{display:flex;gap:16px;align-items:center;padding:18px;border-radius:10px;background:#1a1a1a;transition:background .3s,transform .3s}
+.clipc:hover{background:var(--mag);transform:translateY(-4px)}
+.clipc .ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--yel);display:grid;place-items:center}
+.clipc b{display:block;font-weight:600;font-size:16px}
+.clipc em{font-style:normal;font-size:13px;opacity:.6}
+.rnote{font-size:14px;color:rgba(255,255,255,.55)}
+
+/* testimonials */
+.tg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:20px}
+.tq{background:#fff;border-radius:10px;padding:32px;display:flex;flex-direction:column;gap:22px;justify-content:space-between;transition:transform .4s,box-shadow .4s}
+.tq:hover{transform:translateY(-8px);box-shadow:0 24px 50px rgba(0,0,0,.1)}
+.tq .qm{font-size:70px;line-height:.5;font-weight:800;color:var(--mag);height:30px}
+.tq blockquote{margin:0;font-size:18px;line-height:1.6;color:rgba(0,0,0,.8)}
+.tq .who{display:flex;gap:12px;align-items:center}
+.tq .who img,.tq .who .ini{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
+.tq .who .ini{display:grid;place-items:center;background:var(--yel);font-weight:700;font-size:16px;color:#0d0d0d}
+.tq .who b{display:block;font-size:15px;font-weight:600}
+.tq .who span{font-size:13px;color:rgba(0,0,0,.55)}
+.tq .kind{align-self:flex-start;padding:5px 10px;border-radius:4px;background:var(--off);color:rgba(0,0,0,.6);font-size:11px}
+.tq.hi{grid-row:span 2;background:var(--mag);color:#fff}
+.tq.hi .qm{color:var(--yel)}
+.tq.hi blockquote{font-size:28px;line-height:1.4;font-weight:300;color:#fff}
+.tq.hi .who span{color:rgba(255,255,255,.75)}
+.tq.hi .kind{background:rgba(255,255,255,.15);color:#fff}
+.score{display:flex;gap:16px;align-items:center}
+.score b{font-size:64px;font-weight:800;letter-spacing:-.04em;color:var(--mag);line-height:1}
+.score span{font-size:14px;line-height:1.4;color:rgba(0,0,0,.6);white-space:nowrap}
+
+/* media */
+.mg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.mfeat{position:relative;border-radius:12px;overflow:hidden;min-height:520px;display:flex;align-items:flex-end;color:#fff}
+.mfeat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.mfeat:hover img{transform:scale(1.06)}
+.mfeat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,13,0) 30%,rgba(13,13,13,.9))}
+.mfeat .in{position:relative;z-index:2;padding:36px}
+.mfeat h3{margin:14px 0 10px;font-weight:700;font-size:34px;line-height:1.1;letter-spacing:-.02em}
+.mfeat p{margin:0 0 18px;font-size:16px;line-height:1.6;color:rgba(255,255,255,.8)}
+.mlist{display:flex;flex-direction:column;gap:12px}
+.mi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:24px 26px;border-radius:12px;background:var(--off);transition:background .35s,color .35s,transform .35s}
+.mi:hover{background:#0d0d0d;color:#fff;transform:translateX(8px)}
+.mi .k{display:flex;gap:10px;align-items:center}
+.mi .k .cap{font-size:11px;color:var(--mag);background:rgba(200,0,82,.1);padding:4px 8px;border-radius:4px}
+.mi:hover .k .cap{color:#fff;background:var(--mag)}
+.mi .k em{font-style:normal;font-size:13px;opacity:.55}
+.mi h4{margin:8px 0 2px;font-weight:600;font-size:21px;letter-spacing:-.01em}
+.mi p{margin:0;font-size:14px;opacity:.6}
+.mi .circ{width:46px;height:46px}
+.press{padding:24px 26px;border-radius:12px;border:2px dashed rgba(0,0,0,.15);display:flex;justify-content:space-between;align-items:center;gap:16px;transition:border-color .3s}
+.press:hover{border-color:var(--mag)}
+
+/* packages */
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.pk{position:relative;padding:36px 30px;display:flex;flex-direction:column;min-height:440px;border-right:1px solid rgba(255,255,255,.12);transition:background .4s}
+.pk:last-child{border-right:0}
+.pk:hover{background:rgba(255,255,255,.06)}
+.pk .n{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:14px;letter-spacing:.14em;color:var(--yel)}
+.pk h3{margin:16px 0 12px;font-weight:700;font-size:26px;letter-spacing:-.02em;transition:transform .35s}
+.pk:hover h3{transform:translateX(6px)}
+.pk p{margin:0;font-size:15px;line-height:1.65;color:rgba(255,255,255,.7)}
+.pk .for{margin-top:auto;padding-top:22px;font-size:13px;font-weight:600;color:rgba(255,255,255,.85);display:flex;gap:8px;align-items:center}
+.pk .for::before{content:"";width:18px;height:2px;background:var(--yel)}
+.pk.feat{background:#fff;color:#0d0d0d}
+.pk.feat p{color:rgba(0,0,0,.65)}
+.pk.feat .for{color:#0d0d0d}
+.pk.feat .n{color:var(--mag)}
+.pk.feat .for::before{background:var(--mag)}
+.pk.feat:hover{background:#fff}
+.ptag{position:absolute;right:20px;top:30px;padding:6px 10px;border-radius:4px;background:var(--mag);color:#fff;font-size:11px}
+.bulk{margin-top:24px;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 32px;border-radius:12px;background:var(--yel);color:#0d0d0d}
+.bulk p{margin:0;font-size:17px;font-weight:500}
+
+/* kit */
+.kg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kr{display:flex;gap:18px;align-items:center;padding:22px 24px;border-radius:12px;background:#1a1a1a;transition:background .3s,transform .3s}
+.kr:hover{background:#262626;transform:translateY(-3px)}
+.kr .fi{flex:none;width:58px;height:58px;border-radius:10px;background:rgba(200,0,82,.18);color:var(--pink);display:grid;place-items:center;font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:12px;letter-spacing:.06em;transition:background .3s,color .3s}
+.kr:hover .fi{background:var(--mag);color:#fff}
+.kr h3{margin:0 0 3px;font-weight:600;font-size:17px}
+.kr p{margin:0;font-size:14px;color:rgba(255,255,255,.55)}
+.kr .dl{margin-left:auto;flex:none;width:42px;height:42px;border-radius:50%;border:2px solid rgba(255,255,255,.2);display:grid;place-items:center;transition:background .3s,border-color .3s,transform .3s,color .3s}
+.kr:hover .dl{background:var(--yel);border-color:var(--yel);color:#0d0d0d;transform:translateY(3px)}
+
+/* booking + faq */
+.bwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:70px;align-items:start}
+.bside h2{margin:16px 0 18px}
+.dates{margin-top:30px;padding:24px;border-radius:14px;background:rgba(13,13,13,.22);border:1px solid rgba(255,255,255,.12)}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.dh .cap{color:var(--yel)}
+.dh em{font-style:normal;font-size:12.5px;color:rgba(255,255,255,.6)}
+.dgrid{display:flex;flex-direction:column;gap:10px}
+.dt{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:center;padding:12px 16px 12px 10px;border-radius:10px;background:rgba(255,255,255,.08);transition:background .3s,color .3s,transform .3s}
+.dt:hover{background:#fff;color:#0d0d0d;transform:translateX(6px)}
+.dd{text-align:center;padding-right:14px;border-right:1px solid rgba(255,255,255,.18);transition:border-color .3s}
+.dt:hover .dd{border-color:rgba(0,0,0,.12)}
+.dd b{display:block;font-size:30px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.dd span{display:block;margin-top:4px;font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:10.5px;letter-spacing:.14em;color:var(--yel);transition:color .3s}
+.dt:hover .dd span{color:var(--mag)}
+.di strong{display:block;font-size:16px;font-weight:600}
+.di span{display:block;margin-top:2px;font-size:13.5px;opacity:.7}
+.ds{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:4px;background:var(--yel);color:#0d0d0d}
+.ds.h{background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;transition:color .3s,border-color .3s}
+.dt:hover .ds.h{color:#0d0d0d;border-color:rgba(0,0,0,.4)}
+.dn{margin:14px 0 0;font-size:14px;color:rgba(255,255,255,.7)}
+.contact{display:flex;flex-direction:column;gap:10px;margin-top:26px}
+.contact a{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-radius:8px;background:rgba(255,255,255,.08);font-size:15px;transition:background .3s}
+.contact a:hover{background:rgba(255,255,255,.18)}
+.form{background:#fff;color:#0d0d0d;border-radius:14px;padding:44px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;box-shadow:0 40px 80px rgba(0,0,0,.3)}
+.fl{display:flex;flex-direction:column;gap:7px}
+.fl.full{grid-column:1/-1}
+.fl label{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(0,0,0,.6)}
+.fl input,.fl select,.fl textarea{height:52px;border-radius:8px;border:1.5px solid rgba(0,0,0,.12);background:var(--off);padding:0 16px;font-family:inherit;font-size:15px;color:#0d0d0d;outline:none;transition:border-color .3s,background .3s,box-shadow .3s}
+.fl textarea{height:120px;padding:14px 16px;resize:vertical}
+.fl input:hover,.fl select:hover,.fl textarea:hover{border-color:rgba(200,0,82,.45)}
+.fl input:focus,.fl select:focus,.fl textarea:focus{border-color:var(--mag);background:#fff;box-shadow:0 0 0 4px rgba(200,0,82,.12)}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:70px}
+.faq details{border-radius:10px;background:var(--off);margin-bottom:12px;transition:background .3s,color .3s}
+.faq details:hover{background:#ebebea}
+.faq details[open]{background:#0d0d0d;color:#fff}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 26px;font-weight:600;font-size:19px}
+.faq summary::-webkit-details-marker{display:none}
+.faq .pl{flex:none;width:36px;height:36px;border-radius:50%;background:var(--mag);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:400;transition:transform .35s,background .35s,color .35s}
+.faq details[open] .pl{transform:rotate(45deg);background:var(--yel);color:#0d0d0d}
+.faq details p{margin:0;padding:0 70px 24px 26px;font-size:16px;line-height:1.7;color:rgba(255,255,255,.75)}
+
+/* newsletter + footer */
+.news{background:var(--yel);padding:70px 0}
+.newsg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:50px;align-items:center}
+.news h2{margin:0;font-weight:300;font-size:46px;line-height:1.05;letter-spacing:-.02em}
+.news h2 b{font-weight:800}
+.news .p{margin:12px 0 0;font-size:16px;line-height:1.6}
+.subf{display:flex;gap:8px;padding:8px;border-radius:10px;background:#fff;box-shadow:0 20px 40px rgba(0,0,0,.12);transition:box-shadow .3s}
+.subf:hover{box-shadow:0 24px 50px rgba(200,0,82,.25)}
+.subf input{flex:1;min-width:0;border:0;background:transparent;padding:0 16px;font-family:inherit;font-size:16px;outline:none}
+.gift{margin-top:14px;font-size:14px;font-weight:500}
+.foot{background:#0d0d0d;color:#fff;padding:90px 0 0;overflow:hidden}
+.fg{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:40px}
+.fg p{margin:18px 0 0;font-size:15px;line-height:1.7;color:rgba(255,255,255,.6);max-width:320px}
+.fg h4{margin:0 0 16px}
+.fg a.l{display:block;padding:5px 0;font-size:15px;color:rgba(255,255,255,.8);transition:color .2s,transform .2s}
+.fg a.l:hover{color:var(--yel);transform:translateX(4px)}
+.big{margin-top:80px;text-align:center;font-weight:800;font-size:clamp(130px,calc(16.5 * var(--vw)),240px);line-height:.9;letter-spacing:-.05em;white-space:nowrap;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.25);background:linear-gradient(90deg,var(--mag),var(--pink)) 0 0/0% 100% no-repeat;-webkit-background-clip:text;background-clip:text;transition:background-size .8s,-webkit-text-stroke-color .8s}
+.big:hover{background-size:100% 100%;-webkit-text-stroke-color:transparent}
+.fbar{display:flex;justify-content:space-between;padding:26px 0 30px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:rgba(255,255,255,.5)}
+.fbar a:hover{color:var(--yel)}
+
+@media (min-width:901px) and (max-width:1200px){.hword{font-size:180px}.fc-book{left:30px;bottom:50px}.fc-stat{right:0}}
+/* motion */
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(255,21,117,.55)}100%{box-shadow:0 0 0 34px rgba(255,21,117,0)}}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes cutIn{from{opacity:0;transform:translateY(80px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes rv{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
+@keyframes rvL{from{opacity:0;transform:translateX(-90px)}to{opacity:1;transform:none}}
+@keyframes rvR{from{opacity:0;transform:translateX(90px)}to{opacity:1;transform:none}}
+@keyframes scIn{from{transform:scale(.86);opacity:.3}to{transform:none;opacity:1}}
+@keyframes clipIn{from{clip-path:inset(0 100% 0 0 round 10px)}to{clip-path:inset(0 0 0 0 round 10px)}}
+@keyframes markIn{from{background-size:0% .32em}to{background-size:100% .32em}}
+@keyframes trFill{from{background-position:100% 0}to{background-position:0 0}}
+@keyframes growX{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes spinB{from{transform:rotateY(70deg) rotateX(12deg) translateY(60px)}to{transform:rotateY(22deg) rotateX(3deg)}}
+@keyframes cutUp{to{transform:translateY(-70px) scale(1.06)}}
+@keyframes wordMove{from{transform:none}to{transform:translateX(-18%)}}
+@keyframes fl{from{translate:0 0}to{translate:0 -10px}}
+@keyframes stageIn{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes noteIn{from{opacity:0;transform:translateY(80px) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes bigFill{from{background-size:0% 100%}to{background-size:100% 100%}}
+@media (prefers-reduced-motion:no-preference){
+.hcopy>*{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.hcopy>*:nth-child(2){animation-delay:.1s}.hcopy>*:nth-child(3){animation-delay:.2s}.hcopy>*:nth-child(4){animation-delay:.3s}
+.hstage{animation:stageIn 1.2s .15s cubic-bezier(.2,.8,.2,1) both}
+.fc-book{animation:fl 3.6s ease-in-out infinite alternate}
+.fc-stat{animation:fl 4.2s .6s ease-in-out infinite alternate}
+.fc-tag{animation:fl 3s .3s ease-in-out infinite alternate}
+@supports (animation-timeline:view()){
+.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.rvL{animation:rvL linear both;animation-timeline:view();animation-range:entry 0% cover 32%}
+.rvR{animation:rvR linear both;animation-timeline:view();animation-range:entry 0% cover 32%}
+.sc{animation:scIn linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+.clip{animation:clipIn linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
+.mark{animation:markIn linear both;animation-timeline:view();animation-range:entry 40% cover 55%}
+.tr{animation:trFill linear both;animation-timeline:view();animation-range:entry 30% cover 60%}
+.stmt .ln{animation:trFill linear both;animation-timeline:--stl}
+.stmt .ln:nth-child(1){animation-range:cover 12% cover 26%}.stmt .ln:nth-child(2){animation-range:cover 26% cover 40%}.stmt .ln:nth-child(3){animation-range:cover 40% cover 54%}.stmt .ln:nth-child(4){animation-range:cover 54% cover 68%}
+.growx{animation:growX linear both;animation-timeline:view();animation-range:entry 20% cover 60%}
+.book{animation:spinB linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+.note{animation:noteIn linear both;animation-timeline:view();animation-range:entry 0% cover 35%}
+.big{animation:bigFill linear both;animation-timeline:view();animation-range:entry 20% cover 70%}
+.hcut img{animation:cutUp linear both;animation-timeline:scroll(root);animation-range:0 800px}
+.hword{animation:wordMove linear both;animation-timeline:scroll(root);animation-range:0 900px}
+}
+}
+
+/* Canvas view: the artboard frame is far taller than any real window, so every section shows finished and still. Play (full window) keeps every animation. */
+@media (min-height:2000px){
+.hcopy>*,.hstage,.fc,.hword,.stmt .ln,.hcut img,.rv,.rvL,.rvR,.sc,.clip,.mark,.tr,.growx,.book,.note,.big{animation:none!important}
+.rv,.rvL,.rvR,.sc,.note,.hcopy>*,.hstage{opacity:1!important}
+.hstage{transform:none!important}
+.stmt .ln{background-position:0 0!important}
+.rv,.rvL,.rvR,.sc,.note{transform:none!important}
+.clip{clip-path:inset(0 round 10px)!important}
+.mark{background-size:100% .32em!important}
+.tr{background-position:0 0!important}
+.growx{transform:none!important}
+.big{background-size:100% 100%!important;-webkit-text-stroke-color:transparent!important}
+.mqrow,.tickrow,.ring2,.play,.stage .glow{animation:none!important}
+:root{--vw:14.4px}
+html{zoom:.547}
+}
+@media (max-width:900px) and (max-height:1999px){
+.wrap{padding:0 20px}
+.top{padding:18px 20px}.top nav{display:none}
+.hero{min-height:auto;padding-bottom:64px}
+.hcopy{padding:40px 20px 0}
+.hcopy h1 span,.hcopy h1 b{white-space:normal}
+.hword{font-size:120px;top:80px;right:10px}
+.hstage{position:relative;right:auto;bottom:auto;width:100%;max-width:400px;height:520px;margin:40px auto 0}
+.disc{width:360px;height:360px;left:50%;margin-left:-180px;bottom:-110px}
+.ring2{display:none}
+.hcut{width:330px;margin-left:-165px}
+.fc-book{left:0;bottom:60px}.fc-stat{right:0;top:150px;padding:14px 16px}.fc-stat b{font-size:28px}.fc-tag{right:10px;top:60px}
+.dt{grid-template-columns:56px minmax(0,1fr)}.dt .ds{grid-column:2;justify-self:start}
+.stmt{padding:90px 0}
+.sec{padding:80px 0}
+.chead{flex-direction:column;align-items:flex-start}
+.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.seen{flex-direction:column;align-items:flex-start}
+.krow,.bk,.ab,.bwrap,.faq,.newsg,.mg,.fg{grid-template-columns:minmax(0,1fr);gap:36px}
+.krow:nth-child(even) .kimg{order:0}
+.notes,.clips,.kg{grid-template-columns:minmax(0,1fr)}
+.tg{grid-template-columns:minmax(0,1fr)}.tq.hi{grid-row:auto}
+.pg{grid-template-columns:minmax(0,1fr)}.pk{border-right:0;border-bottom:1px solid rgba(255,255,255,.12);min-height:0}
+.htl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.frame .stat{left:10px}
+.form{grid-template-columns:minmax(0,1fr);padding:26px}
+.vid{aspect-ratio:4/5}.vcap{left:24px;right:24px;top:auto;bottom:24px;transform:none;max-width:none}.vcap strong{font-size:26px}.play{width:80px;height:80px;margin-top:-40px;right:50%;margin-right:-40px;top:35%}
+.bulk,.press{flex-direction:column;align-items:flex-start}
+.big{font-size:84px}
+.fbar{flex-direction:column;gap:8px}
+}
+@media (max-width:900px) and (max-height:1999px){
+.htl .bar,.htl div.s::before{display:none}.htl{padding-top:0;margin-top:60px;gap:24px}.big{font-size:60px}.hword{display:none}
+.lgrid .lg{height:100px;gap:8px}.lgrid .lg svg{width:22px;height:22px}.lg .w1,.lg .w2,.lg .w3,.lg .w4{font-size:16px!important}.lg .w3{letter-spacing:.1em}.lg small{font-size:8px}
+.chead .h2 br{display:none}
+.frame::before{inset:16px -10px -16px 16px}
+}
+/* select arrow */
+.fl select{-webkit-appearance:none;-moz-appearance:none;appearance:none;cursor:pointer;padding-right:44px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%230d0d0d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right 16px center!important;background-size:12px 8px!important}
+</style>
+</head>
+<body>
+<div class="nc" id="top">
+
+<!-- 1 HEADER AND HERO -->
+<section class="hero">
+  <header class="top">
+    <a class="logo" href="#top" aria-label="Naomi Clarke, home"><svg class="lm" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#c80052"></circle><path d="M19.5 10a12 12 0 0 0 0 24z" fill="#ffffff"></path><path d="M24.5 10a12 12 0 0 1 0 24z" fill="#ffcc00"></path></svg><span class="lw"><b>NAOMI CLARKE</b><span>keynote speaker &amp; author</span></span></a>
+    <nav aria-label="Main"><a href="#speaking">Speaking</a><a href="#book">The Book</a><a href="#about">About</a><a href="#media">Media</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#contact">Book Naomi</a>
+  </header>
+  <div class="hword" aria-hidden="true">TRUST</div>
+  <div class="hcopy">
+    <span class="cap" style="color: var(--yel)">Keynote speaker · Author of The Trust Gap</span>
+    <h1><span>Trust is the strategy</span><b>no one put in<br>the <i>plan.</i></b></h1>
+    <p>I'm Dr. Naomi Clarke. I help leaders build teams where people speak up before problems get expensive.</p>
+    <div class="hbtns"><a class="btn" href="#contact">Check my availability <span class="ar">→</span></a><a class="btn o" href="#book">Get the book</a></div>
+    <a class="hnext" href="#contact"><i></i>Now booking 2027 · next open date <b>21 Jan</b></a>
+  </div>
+  <div class="hstage">
+    <div class="ring2" aria-hidden="true"></div>
+    <div class="disc" aria-hidden="true"></div>
+    <div class="hcut"><img src="/templates/premium/img/4a66c7278184b94360f2417e391849b1.jpg" alt="Dr. Naomi Clarke smiling, wearing glasses and a white shirt"></div>
+    <a class="fc fc-book" href="#book"><span class="mc">the<b>trust gap</b></span><span><strong>The Trust Gap</strong><span>USA Today bestseller</span><em><i>★★★★★</i> 4.8 on Amazon</em></span></a>
+    <div class="fc fc-stat"><b>400+</b><span>events in 14 countries</span><hr><span class="st">★★★★★</span><span style="margin-top: 4px">4.9 average event rating</span></div>
+  </div>
+  <div class="tick" aria-label="Topics I speak on"><div class="tickrow"><span>Trust</span><i>✦</i><span>Psychological safety</span><i>✦</i><span>Honest feedback</span><i>✦</i><span>Leading through change</span><i>✦</i><span>Better decisions</span><i>✦</i><span>Speaking up</span><i>✦</i><span aria-hidden="true">Trust</span><i>✦</i><span aria-hidden="true">Psychological safety</span><i>✦</i><span aria-hidden="true">Honest feedback</span><i>✦</i><span aria-hidden="true">Leading through change</span><i>✦</i><span aria-hidden="true">Better decisions</span><i>✦</i><span aria-hidden="true">Speaking up</span><i>✦</i></div></div>
+</section>
+<section class="stmt">
+  <div class="wrap">
+    <span class="cap m" style="color: var(--yel)">Why I do this</span>
+    <p><span class="ln tr">I've spent 12 years asking one question:</span><span class="ln tr"><b>why do good people stop speaking up at work?</b></span><span class="ln tr">The answer changed how I lead, and it can</span><span class="ln tr">change how your teams decide.</span></p>
+    <div class="sig rv"><span class="av"><img src="/templates/premium/img/367b2ad9707d2fb140d547a3c4ea351e.jpg" alt=""></span>Dr. Naomi Clarke, organisational psychologist</div>
+  </div>
+</section>
+
+<!-- 2 CREDIBILITY STRIP -->
+<section class="sec off" style="padding: 110px 0">
+  <div class="wrap">
+    <div class="chead"><h2 class="h2 rv">Trusted by <b>leadership teams</b> at</h2><p class="txt rv" style="margin: 0; max-width: 360px; width: 261px">Research drawn from <b style="color: var(--mag)">12 years</b> and <b style="color: var(--mag)">200+ companies</b>.</p></div>
+    <div class="lgrid rv">
+      <span class="lg"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M15 2l11 26-11-6-11 6z"></path></svg><span class="w1">NORTHLINE<small>BANK</small></span></span><span class="lg"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="15" height="15" rx="2"></rect><rect x="12" y="12" width="15" height="15" rx="2" fill-opacity=".55"></rect></svg><span class="w2">halvorsen</span></span><span class="lg"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><circle cx="15" cy="15" r="6"></circle><path d="M14 1h2v6h-2zM14 23h2v6h-2zM1 14h6v2H1zM23 14h6v2h-6zM5 6.4L6.4 5l4.2 4.2-1.4 1.4zM19.4 20.8l1.4-1.4 4.2 4.2-1.4 1.4zM5 23.6l4.2-4.2 1.4 1.4L6.4 25zM19.4 9.2l4.2-4.2 1.4 1.4-4.2 4.2z"></path></svg><span class="w2" style="font-size: 20px">Brightfield<small>HEALTH</small></span></span><span class="lg"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M2 24h26v3H2zM4 24V14a11 11 0 0 1 22 0v10h-4V14a7 7 0 0 0-14 0v10z"></path></svg><span class="w3">FAIRBRIDGE</span></span><span class="lg"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M1 26L11 8l5 9 3-5 10 14z"></path></svg><span class="w2">summit<small>HR FORUM</small></span></span><span class="lg"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M15 2C6 8 4 18 15 28 26 18 24 8 15 2zm-1 7h2v16h-2z"></path></svg><span class="w4">oakline.</span></span><span class="lg"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M2 11c4-4 9-4 13 0s9 4 13 0v4c-4 4-9 4-13 0s-9-4-13 0zM2 19c4-4 9-4 13 0s9 4 13 0v4c-4 4-9 4-13 0s-9-4-13 0z"></path></svg><span class="w2" style="font-weight: 500">Lakeview<small>PARTNERS</small></span></span><span class="lg"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M15 2l11 4v8c0 7-5 12-11 14C9 26 4 21 4 14V6z"></path></svg><span class="w1" style="font-size: 21px">CORVUS<small>INSURANCE</small></span></span>
+    </div>
+  </div>
+</section>
+
+<!-- 3 SIGNATURE KEYNOTES -->
+<section class="sec dark" id="speaking">
+  <div class="wrap">
+    <div class="chead"><div><span class="cap m">Signature keynotes</span><h2 class="h2 rv" style="margin-top: 14px">Three talks. <b>One idea <br>that sticks.</b></h2></div><p class="txt rv" style="margin: 0; max-width: 380px">Each keynote comes from a chapter of <em>The Trust Gap</em>, so the talk and the book keep working after the event.</p></div>
+    <div>
+      <article class="krow">
+        <div class="kimg clip"><img src="/templates/premium/img/3edd4a7f6c796aadcc0b8f1f75cf35ac.jpg" alt="Naomi speaking on stage with a microphone"><span class="num">01</span><span class="tag cap">45–60 min</span></div>
+        <div class="kinfo rvR"><span class="cap m">Leadership summits · All-hands</span><h3>The Trust Gap</h3><p class="prom">Why good people go quiet, and how leaders win their voice back.</p><ul><li>The 4 signals that a team has stopped telling you the truth</li><li>Why silence is the most expensive line on your balance sheet</li><li>A 30-day plan to rebuild candour</li></ul><div class="kfoot"><a href="#contact">Ask about this talk <span class="circ">↗</span></a><span class="ch">From chapters 1–3</span></div></div>
+      </article>
+      <article class="krow">
+        <div class="kimg clip"><img src="/templates/premium/img/153b84d5a2fdbf6c0aaad4fd7ca1d87e.jpg" alt="Colleagues laughing together around a table"><span class="num">02</span><span class="tag cap">45 min</span></div>
+        <div class="kinfo rvL"><span class="cap m">Product, tech and sales teams</span><h3>Speak Up, Move Fast</h3><p class="prom">Turn honest feedback into faster decisions.</p><ul><li>The 30-second trust check for any meeting</li><li>How to ask for bad news and actually get it</li><li>Turning disagreement into speed, not drama</li></ul><div class="kfoot"><a href="#contact">Ask about this talk <span class="circ">↗</span></a><span class="ch">From chapters 4–6</span></div></div>
+      </article>
+      <article class="krow">
+        <div class="kimg clip"><img src="/templates/premium/img/ce95c4aa59ee66ba19282bc0c8098f2b.jpg" alt="A team listening to a presentation in a meeting room"><span class="num">03</span><span class="tag cap">60 min</span></div>
+        <div class="kinfo rvR"><span class="cap m">HR conferences · Change programmes</span><h3>Lead Through the Noise</h3><p class="prom">Keep trust high through change, layoffs or mergers.</p><ul><li>What people need to hear in the first 48 hours</li><li>How to stay honest when you can't share everything</li><li>Rebuilding trust after a hard decision</li></ul><div class="kfoot"><a href="#contact">Ask about this talk <span class="circ">↗</span></a><span class="ch">From chapters 7–9</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 THE BOOK -->
+<section class="sec magbg" id="book">
+  <div class="wrap">
+    <div class="bk">
+      <div class="stage"><span class="glow"></span><div class="bookw"><div class="book" role="img" aria-label="Cover of The Trust Gap by Dr. Naomi Clarke"><div class="spine"></div><div class="front"><svg width="52" height="52" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#c80052"></circle><path d="M19.5 10a12 12 0 0 0 0 24z" fill="#ffffff"></path><path d="M24.5 10a12 12 0 0 1 0 24z" fill="#ffcc00"></path></svg><div><div class="bt">the<b>trust gap</b></div><div class="sub" style="margin-top: 14px">Why good teams stop speaking up, and how leaders win them back</div></div><div class="au">DR. NAOMI CLARKE</div></div></div></div></div>
+      <div class="rv">
+        <div class="rate"><span class="stars">★★★★★</span>4.8 on Amazon · 1,240 ratings</div>
+        <h2 class="h2">The book behind the talks: <b>The Trust Gap.</b></h2>
+        <p class="txt" style="margin: 0"><em>The Trust Gap</em> shows why capable people stay quiet when they spot a problem, and gives leaders a 30-day plan to change it.</p>
+        <div class="buy"><a href="#book">Amazon</a><a href="#book">Barnes &amp; Noble</a><a href="#book">Bookshop</a><a href="#book">Apple Books</a><a href="#book">Audible</a></div>
+        <a class="btn y" href="#book">Read chapter one free <span class="ar">→</span></a>
+        <div class="badges"><span class="cap">USA Today bestseller</span><span class="cap">Audiobook narrated by the author</span><span class="cap">Translated into 6 languages</span></div>
+      </div>
+    </div>
+    <div class="notes">
+      <div class="notew"><div class="note"><span class="st">★★★★★</span><p>“The most useful leadership book I've read in years.”</p><span class="by">Mark Jensen, CEO, Halvorsen Group</span></div></div>
+      <div class="notew"><div class="note"><span class="st">★★★★★</span><p>“I bought copies for my whole leadership team after chapter three.”</p><span class="by">Daniel Ortiz, COO, Brightfield Health</span></div></div>
+      <div class="notew"><div class="note"><span class="st">★★★★★</span><p>“Practical, warm and backed by real research. I underlined half of it.”</p><span class="by">Amara Okafor, HR Director, Oakline Software</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 ABOUT -->
+<section class="sec light" id="about">
+  <div class="wrap">
+    <div class="ab">
+      <div class="rvL">
+        <span class="cap m">About me</span>
+        <h2 class="h2">Twelve years of <b>listening to teams.</b></h2>
+        <p class="txt">I spent 12 years studying why good teams stop speaking up. I've interviewed more than 3,000 employees across 200+ companies, from hospitals to software start-ups.</p>
+        <p class="txt">Before the stage, I ran people research inside a global company and watched <span class="mark">great ideas die in meetings</span> because nobody felt safe saying them. Now I help leaders change that.</p>
+        <div class="chips"><span>PhD, Organisational Psychology</span><span>Former Head of People Research, Fairbridge Group</span><span>TEDx speaker</span><span>Author of The Trust Gap</span></div>
+      </div>
+      <div class="frame rvR"><div class="ph"><img src="/templates/premium/img/367b2ad9707d2fb140d547a3c4ea351e.jpg" alt="Dr. Naomi Clarke smiling"></div><div class="stat"><b>3,000+</b><span>employees interviewed</span></div></div>
+    </div>
+    <div class="htl">
+      <div class="bar"><i class="growx"></i></div>
+      <div class="s rv"><b>2014</b><span>My research on workplace silence begins</span></div>
+      <div class="s rv"><b>2019</b><span>First keynote, for 120 hospital leaders</span></div>
+      <div class="s rv"><b>2022</b><span>TEDx talk: Why your team stopped talking</span></div>
+      <div class="s rv"><b>2025</b><span><em>The Trust Gap</em> is published</span></div>
+      <div class="s rv"><b>Today</b><span>400+ events across 14 countries</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 SPEAKING REEL -->
+<section class="sec dark">
+  <div class="wrap">
+    <div class="chead"><div><span class="cap m">Speaking reel</span><h2 class="h2 rv" style="margin-top: 14px">Hear it <b>before you book it.</b></h2></div><p class="rnote rv" style="margin: 0">Full-length keynote recordings are available on request.</p></div>
+    <a class="vid sc" href="#top" aria-label="Play the speaking reel, 2 minutes 40 seconds"><img src="/templates/premium/img/3edd4a7f6c796aadcc0b8f1f75cf35ac.jpg" alt="Naomi on stage, speaking to an audience"><span class="vcap"><span class="cap" style="color: var(--yel)">Speaking reel · 2:40</span><strong>The Trust Gap, live in Toronto</strong><span class="d">Leadership Summit 2026, 1,800 attendees</span></span><span class="play"><svg width="36" height="36" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4l14 8-14 8z"></path></svg></span></a>
+    <div class="clips">
+      <a class="clipc rv" href="#top"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0d0d0d" aria-hidden="true"><path d="M7 4l14 8-14 8z"></path></svg></span><span><b>The moment a team goes quiet</b><em>1:15</em></span></a>
+      <a class="clipc rv" href="#top"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0d0d0d" aria-hidden="true"><path d="M7 4l14 8-14 8z"></path></svg></span><span><b>The 30-second trust check</b><em>0:58</em></span></a>
+      <a class="clipc rv" href="#top"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0d0d0d" aria-hidden="true"><path d="M7 4l14 8-14 8z"></path></svg></span><span><b>Q&amp;A with 2,000 HR leaders</b><em>2:05</em></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 7 TESTIMONIALS -->
+<section class="sec off">
+  <div class="wrap">
+    <div class="chead"><div><span class="cap m">Testimonials</span><h2 class="h2 rv" style="margin-top: 14px">What planners and <br><b>readers say.</b></h2></div><div class="score rv"><b>4.9</b><span>average event<br>rating across<br>2025 sessions</span></div></div>
+    <div class="tg">
+      <div class="tq hi sc"><span class="qm">“</span><span class="kind cap">Event planner</span><blockquote>Naomi was the highest-rated session of our three-day summit. Leaders were still quoting her at dinner.</blockquote><div class="who"><img src="/templates/premium/img/22a98f4e85d605c0510edc050591f9ea.jpg" alt="Portrait of Priya Raman"><div><b>Priya Raman</b><span>Head of Events, Northline Bank</span></div></div></div>
+      <div class="tq rv"><span class="kind cap">Reader</span><blockquote>“I bought copies for my whole leadership team after chapter three.”</blockquote><div class="who"><img src="/templates/premium/img/3e2b611e7bbf751947dd7d43a3d10ced.jpg" alt="Portrait of Daniel Ortiz"><div><b>Daniel Ortiz</b><span>COO, Brightfield Health</span></div></div></div>
+      <div class="tq rv"><span class="kind cap">Event planner</span><blockquote>“She tailored every example to our engineering teams. The 30-second trust check is now in every stand-up.”</blockquote><div class="who"><img src="/templates/premium/img/6f92de80427ab97431edd428e1b827a7.jpg" alt="Portrait of Amara Okafor"><div><b>Amara Okafor</b><span>HR Director, Oakline Software</span></div></div></div>
+      <div class="tq rv"><span class="kind cap">Reader</span><blockquote>“Finally a trust book that isn't fluffy. The chapter on layoffs helped me through the hardest quarter of my career.”</blockquote><div class="who"><span class="ini">TB</span><div><b>Tom Becker</b><span>VP Operations, Lakeview Partners</span></div></div></div>
+      <div class="tq rv"><span class="kind cap">Event planner</span><blockquote>“Easy to work with from the first call. She met our team the night before and it showed on stage.”</blockquote><div class="who"><span class="ini">EM</span><div><b>Elise Moreau</b><span>Conference Lead, Summit HR Forum</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 MEDIA AND PRESS -->
+<section class="sec light" id="media">
+  <div class="wrap">
+    <div class="chead"><div><span class="cap m">Media and press</span><h2 class="h2 rv" style="margin-top: 14px">In the <b>news.</b></h2></div><p class="txt rv" style="margin: 0; max-width: 380px">Articles, podcasts and interviews on trust, silence at work and leading through change.</p></div>
+    <div class="mg">
+      <a class="mfeat sc" href="#media"><img src="/templates/premium/img/e77c7df84c73e67fa079ddc09d21d279.jpg" alt="Podcast interview with a microphone on a table"><div class="in"><span class="cap" style="color: var(--yel)">Podcast · The People Podcast · Oct 2026</span><h3>Why your best people stopped talking</h3><p>A 45-minute conversation on the four signals of team silence, and what leaders can do this week.</p><span class="btn y" style="height: 46px">Listen <span class="ar">→</span></span></div></a>
+      <div class="mlist">
+        <a class="mi rvR" href="#media"><div><div class="k"><span class="cap">Article</span><em>Sep 2026</em></div><h4>The hidden cost of silence at work</h4><p>The Leadership Review</p></div><span class="circ">↗</span></a>
+        <a class="mi rvR" href="#media"><div><div class="k"><span class="cap">Radio</span><em>Jul 2026</em></div><h4>Trust after layoffs</h4><p>Morning Desk Radio, live interview</p></div><span class="circ">↗</span></a>
+        <a class="mi rvR" href="#media"><div><div class="k"><span class="cap">Article</span><em>May 2026</em></div><h4>Five questions every manager should ask</h4><p>Work Life Weekly</p></div><span class="circ">↗</span></a>
+        <div class="press rv"><span style="font-size: 15px"><b>Media requests:</b> press@naomiclarke.com</span><a class="btn" href="#contact" style="height: 46px">Get in touch</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 BOOK PLUS KEYNOTE PACKAGES -->
+<section class="sec dark">
+  <div class="wrap">
+    <div class="chead"><div><span class="cap m">Book plus keynote packages</span><h2 class="h2 rv" style="margin-top: 14px">One booking. <b>The talk and the book.</b></h2></div></div>
+    <div class="pg sc">
+      <div class="pk"><span class="n">PACKAGE 01</span><h3>Keynote</h3><p>45 to 60 minute talk, a planning call and examples tailored to your sector.</p><div class="for">Conferences and summits</div></div>
+      <div class="pk feat"><span class="ptag cap">Most booked</span><span class="n">PACKAGE 02</span><h3>Keynote + books</h3><p>The talk plus a signed copy for every attendee and a book signing after.</p><div class="for">Leadership events up to 1,000 people</div></div>
+      <div class="pk"><span class="n">PACKAGE 03</span><h3>Workshop + books</h3><p>Half-day workshop, a workbook and a copy of the book for each leader.</p><div class="for">Leadership teams of 20 to 60</div></div>
+      <div class="pk"><span class="n">PACKAGE 04</span><h3>Virtual + e-books</h3><p>A live virtual keynote and e-book access for every attendee.</p><div class="for">Remote and hybrid teams</div></div>
+    </div>
+    <div class="bulk rv"><p>Bulk orders of 50+ copies get a volume discount. Ask about custom covers with your event name.</p><a class="btn" href="#contact">Plan my event <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- 10 SPEAKER AND PRESS KIT -->
+<section class="sec dark" style="padding-top: 0">
+  <div class="wrap">
+    <div class="chead"><div><span class="cap m">Speaker and press kit</span><h2 class="h2 rv" style="margin-top: 14px">Everything <b>in one place.</b></h2></div><a class="btn y rv" href="#top">Download the full kit <span class="ar">↓</span></a></div>
+    <div class="kg">
+      <a class="kr rv" href="#top"><span class="fi">DOCX</span><div><h3>Bios</h3><p>50, 100 and 250-word versions</p></div><span class="dl">↓</span></a>
+      <a class="kr rv" href="#top"><span class="fi">ZIP</span><div><h3>Headshots and stage photos</h3><p>10 high-resolution images</p></div><span class="dl">↓</span></a>
+      <a class="kr rv" href="#top"><span class="fi">ZIP</span><div><h3>Book cover and author photo</h3><p>Print-ready files and a sample chapter</p></div><span class="dl">↓</span></a>
+      <a class="kr rv" href="#top"><span class="fi">PDF</span><div><h3>Host introduction</h3><p>A 60-second script to read on stage</p></div><span class="dl">↓</span></a>
+      <a class="kr rv" href="#top"><span class="fi">PDF</span><div><h3>Keynote outlines</h3><p>All 3 talks with takeaways</p></div><span class="dl">↓</span></a>
+      <a class="kr rv" href="#top"><span class="fi">PDF</span><div><h3>Interview topics</h3><p>8 ready-made questions for hosts</p></div><span class="dl">↓</span></a>
+      <a class="kr rv" href="#top"><span class="fi">PDF</span><div><h3>Tech rider</h3><p>Mic, screen and stage needs</p></div><span class="dl">↓</span></a>
+      <a class="kr rv" href="#top" style="background: var(--mag)"><span class="fi" style="background: rgba(255,255,255,.18); color: #fff">ALL</span><div><h3>Full kit · ZIP · 48 MB</h3><p style="color: rgba(255,255,255,.75)">Updated December 2026</p></div><span class="dl">↓</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 11 BOOKING FORM AND FAQ -->
+<section class="sec magbg" id="contact">
+  <div class="wrap bwrap">
+    <div class="bside rvL">
+      <span class="cap m">Book Naomi</span>
+      <h2 class="h2">Let's build a room where <b>people speak up.</b></h2>
+      <p class="txt" style="margin: 0">I reply personally within 2 business days.</p>
+      <div class="contact"><a href="#contact"><span>book@naomiclarke.com</span><span class="ar">→</span></a></div>
+      <div class="dates">
+        <div class="dh"><span class="cap">Next available dates</span><em>Updated December 2026</em></div>
+        <div class="dgrid">
+          <div class="dt"><div class="dd"><b>21</b><span>JAN 2027</span></div><div class="di"><strong>Thursday</strong><span>Toronto, in person or virtual</span></div><span class="ds">Open</span></div>
+          <div class="dt"><div class="dd"><b>09</b><span>FEB 2027</span></div><div class="di"><strong>Tuesday</strong><span>North America, in person</span></div><span class="ds">Open</span></div>
+          <div class="dt"><div class="dd"><b>04</b><span>MAR 2027</span></div><div class="di"><strong>Thursday</strong><span>Virtual keynote</span></div><span class="ds">Open</span></div>
+          <div class="dt"><div class="dd"><b>22</b><span>APR 2027</span></div><div class="di"><strong>Thursday</strong><span>Europe, in person</span></div><span class="ds h">On hold</span></div>
+        </div>
+        <p class="dn">Don't see your date? Send it anyway and I'll check my calendar.</p>
+      </div>
+    </div>
+    <form class="form rvR">
+      <div class="fl"><label for="nc-n">Your name</label><input id="nc-n" type="text" placeholder="Priya Raman"></div>
+      <div class="fl"><label for="nc-e">Work email</label><input id="nc-e" type="email" placeholder="priya@northlinebank.com"></div>
+      <div class="fl"><label for="nc-o">Organisation</label><input id="nc-o" type="text" placeholder="Northline Bank"></div>
+      <div class="fl"><label for="nc-d">Event date</label><input id="nc-d" type="text" placeholder="22 May 2027"></div>
+      <div class="fl"><label for="nc-l">Format</label><select id="nc-l"><option selected="">In person</option><option>Virtual</option><option>Hybrid</option></select></div>
+      <div class="fl"><label for="nc-s">Audience size</label><select id="nc-s"><option>Under 100</option><option selected="">100 to 500</option><option>500 to 2,000</option><option>2,000+</option></select></div>
+      <div class="fl full"><label for="nc-m">Tell me about your event</label><textarea id="nc-m" placeholder="Our leadership summit in Toronto. 300 senior leaders, and we want people to leave ready to have harder conversations."></textarea></div>
+      <div class="fl full" style="flex-direction: row; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap"><span style="font-size: 14px; color: rgba(0,0,0,.6)">No obligation. I'll check the date first.</span><button class="btn" type="submit">Send booking request <span class="ar">→</span></button></div>
+    </form>
+  </div>
+</section>
+<section class="sec light">
+  <div class="wrap faq">
+    <div class="rvL"><span class="cap m">FAQ</span><h2 class="h2" style="margin-top: 14px">Questions, <b>answered.</b></h2><p class="txt" style="margin: 18px 0 0">What planners usually ask before booking.</p></div>
+    <div class="rv">
+      <details open=""><summary>What is your speaking fee?<span class="pl">+</span></summary><p>My keynote fee starts at $15,000 plus travel. Virtual talks are quoted on request.</p></details>
+      <details><summary>Can you tailor the talk to our industry?<span class="pl">+</span></summary><p>Yes. Every booking includes a planning call and examples from your sector.</p></details>
+      <details><summary>Can we add books for attendees?<span class="pl">+</span></summary><p>Yes. See the book and keynote packages above.</p></details>
+      <details><summary>Do you speak virtually?<span class="pl">+</span></summary><p>Yes, from my studio on Zoom, Teams or your event platform.</p></details>
+      <details><summary>How far ahead should we book?<span class="pl">+</span></summary><p>Three to six months for conferences.</p></details>
+      <details><summary>Do you do podcast and media interviews?<span class="pl">+</span></summary><p>Yes. Email press@naomiclarke.com.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12 NEWSLETTER AND FOOTER -->
+<section class="news">
+  <div class="wrap newsg">
+    <div class="rvL"><h2>The <b>Trust Letter.</b></h2><p class="p">One short idea on leading with trust, every other Tuesday. Join 18,000 leaders.</p></div>
+    <div class="rvR"><form class="subf"><label for="nc-sub" style="position: absolute; left: -9999px">Email address</label><input id="nc-sub" type="email" placeholder="you@company.com"><button class="btn" type="submit" style="height: 50px">Subscribe</button></form><div class="gift">★ Free gift: the 10-question Team Trust Check (PDF)</div></div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <div class="fg">
+      <div><a class="logo" href="#top" aria-label="Naomi Clarke, home"><svg class="lm" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#c80052"></circle><path d="M19.5 10a12 12 0 0 0 0 24z" fill="#ffffff"></path><path d="M24.5 10a12 12 0 0 1 0 24z" fill="#ffcc00"></path></svg><span class="lw"><b>NAOMI CLARKE</b><span>keynote speaker &amp; author</span></span></a><p>Keynote speaker and author on trust, leadership and how teams make better decisions. Based in Toronto.</p><div style="display: flex; gap: 10px; margin-top: 22px; flex-wrap: wrap"><a class="btn" href="#contact" style="height: 46px">Book Naomi</a><a class="btn o" href="#book" style="height: 46px">Get the book</a></div></div>
+      <div><h4 class="cap m" style="color: var(--yel)">Explore</h4><a class="l" href="#speaking">Speaking</a><a class="l" href="#book">The Book</a><a class="l" href="#about">About</a><a class="l" href="#media">Media</a><a class="l" href="#contact">Contact</a></div>
+      <div><h4 class="cap m" style="color: var(--yel)">Social</h4><a class="l" href="#top">LinkedIn</a><a class="l" href="#top">Instagram</a><a class="l" href="#top">YouTube</a></div>
+      <div><h4 class="cap m" style="color: var(--yel)">Contact</h4><a class="l" href="#contact">book@naomiclarke.com</a><a class="l" href="#media">press@naomiclarke.com</a><a class="l" href="#top">Speaker kit</a></div>
+    </div>
+    <div class="big" aria-hidden="true">SPEAK UP.</div>
+    <div class="fbar"><span>© 2026 Dr. Naomi Clarke</span><span><a href="#top">Privacy</a> · <a href="#top">Back to top ↑</a></span></div>
+  </div>
+</footer>
+</div>
+</body>
+</html>

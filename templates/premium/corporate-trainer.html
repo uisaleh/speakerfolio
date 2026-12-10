@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corporate Trainer premium template preview | Speakerfolio</title>
+<meta name="description" content="Preview of the Corporate Trainer premium website template by Speakerfolio. Sample content, not a real speaker.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;family=Inter:wght@400;500;600;700&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--vw:1vw;--ink:#1d1f1e;--ink2:#282a29;--ink3:#333534;--cream:#f4f2ec;--paper:#ffffff;--yel:#ffd43b;--yel2:#ffe27a;--mute:#5f625f;--line:rgba(29,31,30,.12);--lineD:rgba(255,255,255,.12)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+img{display:block;max-width:100%}
+.dw{overflow:clip;background:var(--paper)}
+.wrap{max-width:1320px;margin:0 auto;padding:0 48px}
+.h{font-family:Archivo,Inter,sans-serif;font-stretch:118%;font-weight:640;letter-spacing:-.025em;line-height:1.06;margin:0}
+.ey{display:block;font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.dark .ey{color:rgba(255,255,255,.62)}
+.hl{position:relative;display:inline;padding:0 .14em;margin:0 -.02em;background:linear-gradient(100deg,transparent .4%,var(--yel) .5%,var(--yel) 99.4%,transparent 99.5%) 0 58%/100% 86% no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:14px;background:var(--yel);color:var(--ink);border:1.5px solid var(--ink);font-family:Archivo,Inter,sans-serif;font-stretch:112%;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-3px);box-shadow:0 5px 0 var(--ink)}
+.btn.dk{background:var(--ink);color:#fff}
+.btn.dk:hover{box-shadow:0 5px 0 var(--yel)}
+.btn.wt{background:#fff}
+.ar{display:inline-block;transition:transform .3s}
+a:hover .ar,.btn:hover .ar{transform:translateX(4px)}
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .35s}
+.ul:hover{background-size:100% 1.5px}
+.chip{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:999px;background:#ecebe5;font-size:13px;font-weight:600;color:var(--ink);transition:background .25s}
+.chip:hover{background:var(--yel2)}
+.sec{padding:120px 0}
+.cr{background:var(--cream)}
+.dark{background:var(--ink);color:#fff}
+
+/* 0 announcement + header */
+.ann{background:var(--yel);text-align:center;padding:11px 20px;font-size:14.5px;font-weight:600}
+.ann a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 48px;max-width:1416px;margin:0 auto}
+.logo{display:flex;align-items:baseline;gap:8px;line-height:1}
+.logo b{font-family:Caveat,cursive;font-size:40px;font-weight:700;letter-spacing:-.01em}
+.logo span{font-family:Archivo,sans-serif;font-stretch:120%;font-size:13px;font-weight:700;letter-spacing:.24em}
+.nav{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 6px 6px 16px;box-shadow:0 8px 30px -14px rgba(0,0,0,.18)}
+.nav a.l{padding:8px 12px;font-size:14px;font-weight:600;border-radius:9px;transition:background .25s}
+.nav a.l:hover{background:var(--cream)}
+.nav .btn{height:40px;padding:0 16px;font-size:12.5px;border-radius:10px;margin-left:6px}
+.burger{display:none}
+
+/* 2 hero */
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;align-items:center;padding:40px 48px 70px;max-width:1416px;margin:0 auto}
+.hero h1{font-size:calc(5.1 * var(--vw));margin-top:18px}
+.hsub{margin:26px 0 0;font-size:19px;line-height:1.55;color:#3d403e;max-width:600px}
+.hlab{margin:34px 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:620px}
+.tile{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:var(--ink);color:#fff;border:1px solid var(--ink);transition:transform .25s,background .25s}
+.tile:hover{transform:translateY(-3px);background:var(--ink3)}
+.tile i{flex:none;width:38px;height:38px;border-radius:10px;background:var(--yel);color:var(--ink);display:flex;align-items:center;justify-content:center}
+.tile small{display:block;font-size:11.5px;color:rgba(255,255,255,.62);line-height:1.3}
+.tile b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-size:16px;font-weight:650;line-height:1.25}
+.tile.yl{background:var(--yel);color:var(--ink)}
+.tile.yl i{background:var(--ink);color:var(--yel)}
+.tile.yl small{color:rgba(29,31,30,.65)}
+.tile.yl:hover{background:var(--yel2)}
+.hpic{position:relative;height:640px}
+.hdisc{position:absolute;right:-30px;top:30px;width:540px;height:540px;border-radius:50%;background:var(--yel)}
+.hframe{position:absolute;left:40px;right:30px;top:0;bottom:0;border-radius:28px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(0,0,0,.45)}
+.hframe img{width:100%;height:100%;object-fit:cover;object-position:62% 30%;transition:transform 1.2s}
+.hpic:hover .hframe img{transform:scale(1.04)}
+.fcard{position:absolute;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 22px 40px -22px rgba(0,0,0,.4);display:flex;align-items:center;gap:12px;z-index:2}
+.fcard b{font-family:Archivo,sans-serif;font-stretch:115%;font-size:26px;font-weight:700;line-height:1}
+.fcard span{font-size:13px;line-height:1.3;color:var(--mute)}
+.fc1{left:0;bottom:90px}
+.fc2{right:0;top:60px}
+.stars{color:#f2b705;letter-spacing:2px;font-size:14px}
+.facts{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1416px;margin:0 auto;padding:0 48px}
+.fact{padding:26px 0;display:flex;align-items:baseline;gap:12px;border-right:1px solid var(--line);padding-left:24px}
+.fact:first-child{padding-left:0}.fact:last-child{border-right:0}
+.fact b{font-family:Archivo,sans-serif;font-stretch:118%;font-size:30px;font-weight:700;letter-spacing:-.02em}
+.fact span{font-size:14px;color:var(--mute);line-height:1.35}
+
+/* 3 logos + quote */
+.trust{padding:90px 0 110px}
+.lgrow{display:flex;align-items:center;gap:40px;border-bottom:1px solid var(--lineD);padding-bottom:44px}
+.lgrow .ey{flex:none;width:150px}
+.marq{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mtrack{display:flex;gap:64px;width:max-content;animation:marq 38s linear infinite}
+.lg{display:flex;align-items:center;gap:10px;font-family:Archivo,sans-serif;font-stretch:115%;font-size:22px;font-weight:700;color:rgba(255,255,255,.55);white-space:nowrap;transition:color .3s}
+.lg:hover{color:var(--yel)}
+.lg svg{flex:none}
+.bigq{text-align:center;max-width:1040px;margin:70px auto 0}
+.bigq p{font-size:calc(3.3 * var(--vw))}
+.bigq .who{margin-top:28px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:15px;color:rgba(255,255,255,.7)}
+.bigq .who b{color:#fff}
+.bigq .qm{font-family:Archivo,sans-serif;color:var(--yel)}
+
+/* section heads */
+.shd{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+.shd h2{font-size:calc(4 * var(--vw))}
+.shd p{margin:0;max-width:420px;font-size:17px;color:var(--mute)}
+.dark .shd p{color:rgba(255,255,255,.66)}
+
+/* 4 programmes */
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.pcard{display:flex;flex-direction:column;gap:14px;transition:transform .35s}
+.pcard:hover{transform:translateY(-6px)}
+.pimg{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#ddd}
+.pimg img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.pcard:hover .pimg img{transform:scale(1.07)}
+.pnum{position:absolute;left:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:var(--yel);display:flex;align-items:center;justify-content:center;font-family:Archivo,sans-serif;font-stretch:115%;font-weight:700;font-size:15px;transition:transform .35s}
+.pcard:hover .pnum{transform:rotate(-12deg) scale(1.08)}
+.pmeta{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.pcard h3{font-family:Archivo,sans-serif;font-stretch:112%;font-size:23px;font-weight:650;letter-spacing:-.02em;line-height:1.15;margin:0}
+.pfor{margin:0;font-size:14.5px;color:var(--mute)}
+.pout{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.pout li{display:flex;gap:10px;font-size:14.5px;line-height:1.4}
+.pout li::before{content:"";flex:none;width:16px;height:16px;margin-top:2px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.3 2.2 4.7-4.8' fill='none' stroke='%231d1f1e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.pgo{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700}
+.pnote{margin-top:48px;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 26px;border-radius:16px;background:var(--cream)}
+.pnote p{margin:0;font-size:16px}
+
+/* 5 results */
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:center}
+.rgrid h2{font-size:calc(4 * var(--vw));margin-top:16px}
+.rtxt{margin:24px 0 0;font-size:17px;color:var(--mute);max-width:520px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:40px}
+.st{background:#fff;border-radius:18px;padding:22px 22px 20px;border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.st:hover{transform:translateY(-4px);border-color:var(--ink)}
+.st b{display:block;font-family:Archivo,sans-serif;font-stretch:120%;font-size:46px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.st p{margin:10px 0 0;font-size:14px;line-height:1.45}
+.st small{display:block;margin-top:8px;font-size:12px;color:var(--mute)}
+.st.y{background:var(--yel);border-color:var(--yel)}
+.rpic{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.rpic img{width:100%;height:100%;object-fit:cover}
+.rchip{position:absolute;left:20px;right:20px;bottom:20px;background:rgba(29,31,30,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;border-radius:16px;padding:18px 20px;display:flex;gap:16px;align-items:center}
+.rchip b{font-family:Archivo,sans-serif;font-stretch:118%;font-size:34px;color:var(--yel);line-height:1}
+.rchip span{font-size:14px;line-height:1.4}
+.rnote{margin:22px 0 0;font-size:13px;color:var(--mute)}
+
+/* 6 how it works */
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.track{position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.track i{position:absolute;left:0;top:0;bottom:0;width:100%;background:var(--ink);transform-origin:left}
+.step{position:relative;padding-top:42px}
+.dot{position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--yel);border:2px solid var(--ink);transition:transform .3s}
+.step:hover .dot{transform:scale(1.3)}
+.when{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.step h3{font-family:Archivo,sans-serif;font-stretch:115%;font-size:26px;font-weight:650;letter-spacing:-.02em;margin:10px 0 10px}
+.step p{margin:0 0 16px;font-size:15px;color:var(--mute);padding-right:12px}
+.step .cs{display:flex;flex-wrap:wrap;gap:6px}
+.nohid{margin-top:64px;display:flex;justify-content:space-between;align-items:center;gap:30px;background:var(--ink);color:#fff;border-radius:20px;padding:30px 34px}
+.nohid p{margin:0;font-size:18px;max-width:780px;color:rgba(255,255,255,.8)}
+.nohid p b{color:var(--yel)}
+
+/* 7 testimonials */
+.tfeat{display:grid;grid-template-columns:380px minmax(0,1fr);gap:64px;align-items:center}
+.tph{border-radius:24px;overflow:hidden;aspect-ratio:1/1}
+.tph img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.tfeat:hover .tph img{transform:scale(1.05)}
+.tfeat blockquote{margin:0}
+.tfeat blockquote p{font-size:calc(2.5 * var(--vw))}
+.tby{margin-top:28px;display:flex;align-items:center;gap:18px}
+.tby b{display:block;font-size:17px}
+.tby span{font-size:14.5px;color:rgba(255,255,255,.62)}
+.tby .lgb{margin-left:auto;font-family:Archivo,sans-serif;font-stretch:118%;font-weight:700;font-size:18px;color:rgba(255,255,255,.5)}
+.tcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:70px}
+.tc{background:var(--ink2);border:1px solid var(--lineD);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:20px;transition:transform .3s,border-color .3s}
+.tc:hover{transform:translateY(-5px);border-color:var(--yel)}
+.tc p{margin:0;font-size:17px;line-height:1.5}
+.tc .stars{font-size:13px}
+.tc .nm{margin-top:auto;display:flex;align-items:center;gap:12px}
+.tc .av{width:42px;height:42px;border-radius:50%;background:var(--yel);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:none}
+.tc .nm b{display:block;font-size:15px}
+.tc .nm span{font-size:13px;color:rgba(255,255,255,.6)}
+.tnav{display:flex;gap:10px}
+.tnav span{width:46px;height:46px;border-radius:50%;background:var(--ink2);border:1px solid var(--lineD);display:flex;align-items:center;justify-content:center;transition:background .25s,color .25s}
+.tnav span:hover{background:var(--yel);color:var(--ink)}
+
+/* 8 about */
+.agrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:80px;align-items:start}
+.acar{position:sticky;top:30px}
+.aph{border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#ddd}
+.aph img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.actl{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.actl .r{width:42px;height:42px;border-radius:50%;background:#e6e4dc;display:flex;align-items:center;justify-content:center;transition:background .25s}
+.actl .r:hover{background:var(--yel)}
+.dots{display:flex;gap:8px}.dots i{width:7px;height:7px;border-radius:50%;background:#c9c7bf}.dots i:first-child{background:var(--ink)}
+.agrid h2{font-size:calc(3.9 * var(--vw));margin-top:16px}
+.astory{margin:26px 0 0;font-size:18px;line-height:1.65;color:#3d403e}
+.astory b{color:var(--ink)}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.creds .chip{background:#fff;border:1px solid var(--line);height:34px}
+.meth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px}
+.mp{background:#fff;border-radius:16px;padding:20px;border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.mp:hover{transform:translateY(-4px);border-color:var(--ink)}
+.mp i{width:36px;height:36px;border-radius:10px;background:var(--yel);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.mp b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-size:17px;font-weight:650;line-height:1.25}
+.mp span{display:block;margin-top:6px;font-size:14px;color:var(--mute);line-height:1.45}
+.bio{margin-top:36px;background:#fff;border-radius:18px;border:1px solid var(--line);padding:22px}
+.btabs{display:flex;gap:6px;margin-bottom:14px}
+.btabs span{height:32px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:700;display:inline-flex;align-items:center;background:#ecebe5}
+.btabs span.on{background:var(--ink);color:#fff}
+.bio p{margin:0;font-size:15px;line-height:1.6;color:#3d403e}
+.bio .bb{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.bio .btn{height:44px;font-size:12.5px;padding:0 18px}
+
+/* 9 pricing */
+.prgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.pr{border:1.5px solid var(--line);border-radius:22px;padding:32px 30px;display:flex;flex-direction:column;gap:18px;background:#fff;transition:transform .3s,border-color .3s,box-shadow .3s}
+.pr:hover{transform:translateY(-6px);border-color:var(--ink);box-shadow:0 8px 0 var(--ink)}
+.pr .tag{align-self:flex-start;height:28px;padding:0 12px;border-radius:999px;background:var(--ink);color:#fff;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;display:inline-flex;align-items:center}
+.pr h3{font-family:Archivo,sans-serif;font-stretch:115%;font-size:24px;font-weight:650;margin:0;letter-spacing:-.02em}
+.pr .fr{font-size:13px;color:var(--mute);font-weight:600}
+.pr .pz{font-family:Archivo,sans-serif;font-stretch:120%;font-size:50px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.pr .bf{margin:0;font-size:14.5px;color:var(--mute)}
+.pr ul{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.pr li{display:flex;gap:10px;font-size:14.5px;line-height:1.4}
+.pr li::before{content:"";flex:none;width:16px;height:16px;margin-top:2px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.3 2.2 4.7-4.8' fill='none' stroke='%231d1f1e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.pr .btn{margin-top:auto;width:100%}
+.pr.pop{background:var(--yel);border-color:var(--ink)}
+.pr.pop .fr,.pr.pop .bf{color:rgba(29,31,30,.72)}
+.pr.pop ul{border-color:rgba(29,31,30,.2)}
+.pr.pop li::before{background-color:#fff}
+.prx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
+.prx div{padding:18px 20px;border-radius:16px;background:var(--cream);font-size:14.5px;line-height:1.5}
+.prx b{display:block;font-size:14px;margin-bottom:4px}
+
+/* 10 free resource */
+.fres{padding:120px 0}
+.fbox{max-width:1120px;margin:0 auto;border-radius:28px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);background:linear-gradient(140deg,var(--yel) 0%,#ffe9a3 100%)}
+.fcov{position:relative;background:var(--ink);display:flex;align-items:center;justify-content:center;padding:50px 30px;overflow:hidden}
+.book{position:relative;width:250px;aspect-ratio:3/4;background:#fff;border-radius:6px 14px 14px 6px;box-shadow:18px 22px 0 -4px var(--yel),0 30px 50px -20px rgba(0,0,0,.6);padding:26px 22px;display:flex;flex-direction:column;transform:rotate(-5deg);transition:transform .5s}
+.fbox:hover .book{transform:rotate(0) translateY(-6px)}
+.book small{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.book b{font-family:Archivo,sans-serif;font-stretch:118%;font-size:30px;font-weight:700;line-height:1;letter-spacing:-.02em;margin-top:14px}
+.book b em{font-style:normal;background:var(--yel);padding:0 4px}
+.book .ls{margin-top:auto;display:flex;flex-direction:column;gap:7px}
+.book .ls i{display:block;height:6px;border-radius:3px;background:#e9e7e0}
+.book .ls i:nth-child(2){width:80%}.book .ls i:nth-child(3){width:60%}
+.book .sg{font-family:Caveat,cursive;font-size:22px;margin-top:14px}
+.fbody{padding:56px 56px 50px}
+.fbody h2{font-size:calc(3.1 * var(--vw))}
+.fbody p{margin:18px 0 0;font-size:17px;color:#3a3a2c}
+.fbody ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:9px}
+.fbody li{display:flex;gap:10px;font-size:15.5px;font-weight:600}
+.fbody li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--yel);font-size:12px;display:flex;align-items:center;justify-content:center}
+.fform{display:flex;gap:10px;margin-top:28px}
+.fform input{flex:1;height:52px;border-radius:14px;border:1.5px solid var(--ink);background:#fff;padding:0 16px;font:inherit;font-size:15px}
+.fbody .fine{font-size:12.5px;margin-top:12px;color:rgba(29,31,30,.7)}
+
+/* 11 faq */
+.fqgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:80px;align-items:start}
+.fqgrid h2{font-size:calc(4 * var(--vw));margin-top:16px}
+.fqside p{margin:22px 0 26px;font-size:16.5px;color:var(--mute)}
+.qa{border-bottom:1px solid var(--line)}
+.qa:first-child{border-top:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-family:Archivo,sans-serif;font-stretch:112%;font-size:20px;font-weight:620;letter-spacing:-.01em;transition:color .25s}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{flex:none;width:34px;height:34px;border-radius:50%;background:#e6e4dc;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:20px;transition:transform .3s,background .3s}
+.qa summary:hover i{background:var(--yel)}
+.qa[open] summary i{transform:rotate(45deg);background:var(--yel)}
+.qa p{margin:0;padding:0 60px 24px 0;font-size:16px;color:var(--mute);line-height:1.6}
+
+/* 12 booking + footer */
+.bgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:70px;align-items:start}
+.bgrid h2{font-size:calc(4.2 * var(--vw));margin-top:16px}
+.bgrid .lead{margin:24px 0 0;font-size:17px;color:rgba(255,255,255,.7);max-width:440px}
+.cont{margin-top:40px;display:flex;flex-direction:column;gap:12px}
+.cont a,.cont span{display:flex;align-items:center;gap:14px;font-size:17px}
+.cont i{width:42px;height:42px;border-radius:12px;background:var(--ink2);border:1px solid var(--lineD);display:flex;align-items:center;justify-content:center;color:var(--yel);flex:none}
+.form{background:#fff;color:var(--ink);border-radius:24px;padding:34px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fld{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:700}
+.fld input,.fld select,.fld textarea{height:50px;border-radius:12px;border:1.5px solid #d9d7cf;background:#fbfaf7;padding:0 14px;font:inherit;font-size:15px;font-weight:400;color:var(--ink);transition:border-color .25s}
+.fld textarea{height:110px;padding:12px 14px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--ink)}
+.fld.w2{grid-column:1/-1}
+.fsub{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:4px}
+.fsub span{font-size:13px;color:var(--mute)}
+.foot{background:var(--cream);padding:80px 0 30px}
+.fcols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr));gap:30px}
+.fcols h4{margin:0 0 14px;font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.fcols a,.fcols span{display:block;font-size:15px;margin-bottom:9px;color:#3d403e}
+.fsig{font-family:Caveat,cursive;font-size:30px;white-space:nowrap;margin-top:16px;transform:rotate(-3deg);transform-origin:left}
+.fbar{margin-top:60px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:13.5px;color:var(--mute)}
+.bubble{position:fixed;right:22px;bottom:22px;z-index:40;width:96px;height:96px;border-radius:50%;background:var(--yel);border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;font-size:14px;line-height:1.15;box-shadow:0 14px 30px -12px rgba(0,0,0,.4);transition:transform .3s}
+.bubble:hover{transform:scale(1.08) rotate(-6deg)}
+
+/* clean hero (image left) */
+.hgrid{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:72px;padding:48px 48px 80px}
+.hframe{left:0;right:0;border-radius:24px;box-shadow:none}
+.hframe img{object-position:50% 40%}
+.hbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hlink{display:inline-block;line-height:1.6;margin-top:22px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--yel);text-decoration-thickness:3px;text-underline-offset:5px}
+.hlink .ar{transition:transform .25s}.hlink:hover .ar{transform:translateX(4px)}
+.bubble{display:none!important}
+.trust{padding:48px 0}.lgrow{border-bottom:0;padding-bottom:0}.fsig{white-space:normal;max-width:240px}
+/* cleaner highlight: marker underline instead of a full block */
+.hl{padding:0 .06em;background-position:0 88%;background-size:100% 32%;color:inherit}
+@keyframes mark{from{background-size:0% 32%}to{background-size:100% 32%}}
+@media (min-width:901px) and (max-width:1200px) and (max-height:1999px){
+.nav a.l{padding:8px 8px;font-size:13px}
+.hgrid{gap:30px}.hpic{height:560px}.hdisc{width:420px;height:420px}
+.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tcards{grid-template-columns:1fr 1fr}
+.meth{grid-template-columns:1fr}
+.fcols{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+/* motion */
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}
+@keyframes mark{from{background-size:0% 86%}to{background-size:100% 86%}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes popIn{from{opacity:0;transform:scale(.85) translateY(20px)}to{opacity:1;transform:none}}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes discIn{from{transform:scale(.6)}to{transform:none}}
+@keyframes zoomOut{from{transform:scale(1.15)}to{transform:none}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:no-preference){
+.hero .hl{animation:mark .9s .5s cubic-bezier(.7,0,.2,1) both}
+.hero h1,.hero .ey{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.hsub,.hlab,.tiles{animation:rise .9s .2s cubic-bezier(.2,.8,.2,1) both}
+.hdisc{animation:discIn 1.2s .1s cubic-bezier(.2,.8,.2,1) both}
+.hframe{animation:popIn 1s .15s cubic-bezier(.2,.8,.2,1) both}
+.fc1{animation:floatY 5s 1.2s ease-in-out infinite}
+.fc2{animation:floatY 6s 1.6s ease-in-out infinite}
+@supports (animation-timeline:view()){
+.rv{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.rv2{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 10% cover 36%}
+.rv3{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 20% cover 44%}
+.rv4{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 30% cover 52%}
+.sec .hl,.trust .hl,.fres .hl{animation:mark linear both;animation-timeline:view();animation-range:entry 40% cover 45%}
+.track i{animation:fill linear both;animation-timeline:view();animation-range:entry 30% cover 60%}
+.zo img{animation:zoomOut linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
+}
+}
+
+/* Canvas view: the artboard frame is far taller than any real window, so every section shows finished and still. Play (full window) keeps every animation. */
+@media (min-height:2000px){
+.hero .hl,.hero h1,.hero .ey,.hsub,.hlab,.tiles,.hdisc,.hframe,.fc1,.fc2,.rv,.rv2,.rv3,.rv4,.sec .hl,.trust .hl,.fres .hl,.track i,.zo img,.mtrack{animation:none!important}
+.bubble{display:none}
+.acar{position:relative;top:auto}
+:root{--vw:14.4px}
+html{zoom:.906}
+}
+@media (max-width:900px) and (max-height:1999px){
+.wrap{padding:0 20px}
+.ann{font-size:13px;padding:10px 16px}
+.top{padding:16px 20px}
+.logo b{font-size:34px}.logo span{font-size:11px;letter-spacing:.2em}
+.nav{display:none}
+.burger{display:flex;align-items:center;gap:8px}
+.burger .btn{height:40px;padding:0 14px;font-size:12px;border-radius:10px}
+.burger i{width:40px;height:40px;border-radius:10px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.hgrid{grid-template-columns:minmax(0,1fr);gap:34px;padding:20px 20px 50px}
+.hero h1{font-size:42px;margin-top:14px}
+.hsub{font-size:16.5px;margin-top:18px}
+.hlab{margin:26px 0 12px}
+.tiles{grid-template-columns:minmax(0,1fr);gap:10px}
+.hpic{height:440px;order:-1}
+.hdisc{width:300px;height:300px;right:-40px;top:20px}
+.hframe{left:0;right:16px}
+.fc1{left:-4px;bottom:24px}.fc2{right:-4px;top:24px}
+.fcard{padding:10px 12px}.fcard b{font-size:20px}.fcard span{font-size:11.5px}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 20px}
+.fact{flex-direction:column;gap:2px;padding:18px 0 18px 16px;border-bottom:1px solid var(--line)}
+.fact:nth-child(odd){padding-left:0}.fact:nth-child(2){border-right:0}.fact:nth-child(3),.fact:nth-child(4){border-bottom:0}
+.fact b{font-size:24px}.fact span{font-size:12.5px}
+.sec,.fres{padding:72px 0}
+.trust{padding:60px 0 70px}
+.lgrow{flex-direction:column;align-items:flex-start;gap:20px;padding-bottom:32px}
+.marq{width:100%}
+.lg{font-size:18px}
+.bigq{margin-top:44px}
+.bigq p{font-size:27px}
+.bigq .who{flex-direction:column;gap:4px;font-size:14px}
+.shd{flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:34px}
+.shd h2,.rgrid h2,.agrid h2,.fqgrid h2,.bgrid h2{font-size:36px}
+.shd p{font-size:16px}
+.pgrid{grid-template-columns:minmax(0,1fr);gap:34px}
+.pcard h3{font-size:22px}
+.pnote{flex-direction:column;align-items:flex-start;padding:20px}
+.rgrid,.agrid,.fqgrid,.bgrid{grid-template-columns:minmax(0,1fr);gap:40px}
+.rtxt{font-size:16px}
+.stats{gap:10px;margin-top:28px}
+.st{padding:16px}.st b{font-size:32px}.st p{font-size:13px}.st small{font-size:11px}
+.rpic{aspect-ratio:4/4.4}
+.rchip{left:12px;right:12px;bottom:12px;padding:14px}.rchip b{font-size:26px}.rchip span{font-size:13px}
+.steps{grid-template-columns:minmax(0,1fr);gap:30px;padding-left:34px}
+.track{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}
+.track i{transform-origin:top}
+.step{padding-top:0}
+.dot{left:-34px;top:2px}
+.step h3{font-size:22px}
+.nohid{flex-direction:column;align-items:flex-start;padding:24px;margin-top:44px}
+.nohid p{font-size:16px}
+.tfeat{grid-template-columns:minmax(0,1fr);gap:28px}
+.tph{aspect-ratio:4/3.4}
+.tfeat blockquote p{font-size:24px}
+.tby{flex-wrap:wrap}.tby .lgb{margin-left:0;width:100%}
+.tcards{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:40px}
+.tc{padding:22px}.tc p{font-size:16px}
+.shd .tnav{display:none}
+.acar{position:relative;top:auto}
+.astory{font-size:16.5px}
+.meth{grid-template-columns:minmax(0,1fr)}
+.bio .bb .btn{flex:1}
+.prgrid,.prx{grid-template-columns:minmax(0,1fr)}
+.pr{padding:26px 22px}.pr .pz{font-size:42px}
+.fres{padding:56px 16px}
+.fbox{grid-template-columns:minmax(0,1fr);border-radius:22px}
+.fcov{padding:40px 20px}
+.book{width:190px}
+.book b{font-size:24px}
+.fbody{padding:30px 22px 30px}
+.fbody h2{font-size:30px}
+.fbody p{font-size:16px}
+.fform{flex-direction:column}
+.fform input{flex:none;width:100%}
+.creds .chip{height:auto;min-height:34px;padding:7px 12px;line-height:1.3}
+.meth{gap:10px}.mp{padding:16px;display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:14px}.mp i{margin:0;grid-row:span 2}.mp span{margin-top:2px}
+.fform .btn{width:100%}
+.qa summary{font-size:17px;padding:20px 0}
+.qa p{padding-right:0;font-size:15px}
+.form{grid-template-columns:minmax(0,1fr);padding:22px;border-radius:20px}
+.fsub{flex-direction:column;align-items:stretch}
+.fsub .btn{width:100%}
+.cont a,.cont span{font-size:15.5px}
+.foot{padding:56px 0 24px}
+.fcols{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px}
+.fcols>div:first-child{grid-column:1/-1}
+.fbar{flex-direction:column;gap:6px;margin-top:40px}
+.bubble{width:76px;height:76px;font-size:12px;right:14px;bottom:14px}
+.hgrid{gap:30px;padding:20px 20px 50px}.hpic{height:400px}.hbtns{margin-top:26px}.hbtns .btn{flex:1 1 auto;margin-left:0}.hlink{font-size:14px;margin-top:18px}
+.trust{padding:36px 0}
+}
+/* select arrow */
+.fld select{-webkit-appearance:none;-moz-appearance:none;appearance:none;cursor:pointer;padding-right:40px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231d1f1e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right 14px center!important;background-size:12px 8px!important}
+</style>
+</head>
+<body>
+<div class="dw">
+
+<!-- 1 HEADER -->
+<section class="hero" id="top">
+  <header class="top">
+    <a class="logo" href="#top" aria-label="Dana Whitfield, home"><b>Dana</b><span>WHITFIELD</span></a>
+    <nav class="nav" aria-label="Main"><a class="l" href="#programmes">Programmes</a><a class="l" href="#results">Results</a><a class="l" href="#how">How it works</a><a class="l" href="#about">About</a><a class="l" href="#pricing">Pricing</a><a class="btn" href="#book">Check availability</a></nav>
+    <div class="burger"><a class="btn" href="#book">Book</a><i aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></i></div>
+  </header>
+
+  <!-- 2 HERO -->
+  <div class="hgrid">
+    <div class="hpic">
+      <div class="hframe"><img src="/templates/premium/img/7b9e23bb0ac4b45ecd5e05b669666e4a.jpg" alt="Dana Whitfield, corporate trainer, leading a management workshop for a group of new managers"></div>
+    </div>
+    <div>
+      <span class="ey">Corporate trainer · Management and communication skills</span>
+      <h1 class="h">I train managers to lead teams people <span class="hl">want to stay in.</span></h1>
+      <p class="hsub">Practical, workshop-based programmes for first-time and middle managers. Built around your real situations, measured against your own engagement and retention numbers.</p>
+      <div class="hbtns"><a class="btn" href="#book">Check availability <span class="ar">→</span></a><a class="btn wt" href="#programmes">See programmes</a></div>
+      <a class="hlink" href="#resource">Free download: The New Manager's First 90 Days checklist <span class="ar">→</span></a>
+    </div>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>11 years</b><span>training managers</span></div>
+    <div class="fact"><b>240+</b><span>programmes delivered</span></div>
+    <div class="fact"><b>4.9/5</b><span>average session rating</span></div>
+    <div class="fact"><b>14</b><span>countries, in person and live online</span></div>
+  </div>
+</section>
+
+<!-- 3 CLIENT LOGOS -->
+<section class="dark trust">
+  <div class="wrap">
+    <div class="lgrow">
+      <span class="ey">Trusted by L&amp;D teams at</span>
+      <div class="marq"><div class="mtrack">
+        <span class="lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>Northwell Health</span>
+        <span class="lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="18"/><rect x="13" y="3" width="8" height="8"/></svg>Halden &amp; Co.</span>
+        <span class="lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M3 17l6-6 4 4 8-8"/></svg>Brightpath Logistics</span>
+        <span class="lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L22 20H2z"/></svg>Corvex Engineering</span>
+        <span class="lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>Meridian Bank</span>
+        <span class="lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v4H14v12h-4V8H4z"/></svg>Tallis Retail Group</span>
+        <span class="lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M2 12L12 3l10 9-10 9z"/></svg>Kestrel Software</span>
+        <span class="lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>Northwell Health</span>
+        <span class="lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="18"/><rect x="13" y="3" width="8" height="8"/></svg>Halden &amp; Co.</span>
+        <span class="lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M3 17l6-6 4 4 8-8"/></svg>Brightpath Logistics</span>
+        <span class="lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L22 20H2z"/></svg>Corvex Engineering</span>
+        <span class="lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>Meridian Bank</span>
+        <span class="lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v4H14v12h-4V8H4z"/></svg>Tallis Retail Group</span>
+        <span class="lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M2 12L12 3l10 9-10 9z"/></svg>Kestrel Software</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 PROGRAMMES -->
+<section class="sec" id="programmes">
+  <div class="wrap">
+    <div class="shd rv">
+      <div><span class="ey">Training programmes</span><h2 class="h" style="margin-top:16px">Four programmes.<br>Built around <span class="hl">your managers.</span></h2></div>
+      <p>Pick the programme that fits where your managers are now. Each one is tailored to your company, your situations and your goals.</p>
+    </div>
+    <div class="pgrid">
+      <a class="pcard rv" href="#book">
+        <div class="pimg zo"><img src="/templates/premium/img/d384a674cf69f44ba2a44a43ba839731.jpg" alt="New manager sketching a plan on a flipchart during a corporate training workshop"><span class="pnum">01</span></div>
+        <span class="pmeta">2 days · up to 16 people</span>
+        <h3>First 90 Days as a Manager</h3>
+        <p class="pfor">For new managers, 0 to 18 months in role</p>
+        <span class="pgo">Ask about this programme <span class="ar">→</span></span>
+      </a>
+      <a class="pcard rv2" href="#book">
+        <div class="pimg zo"><img src="/templates/premium/img/8a6bcf1de49aa71bd8609aab1b377621.jpg" alt="Team leaders around a boardroom table in a difficult conversations training session"><span class="pnum">02</span></div>
+        <span class="pmeta">1 day · up to 14 people</span>
+        <h3>Difficult Conversations at Work</h3>
+        <p class="pfor">For team leaders and middle managers</p>
+        <span class="pgo">Ask about this programme <span class="ar">→</span></span>
+      </a>
+      <a class="pcard rv3" href="#book">
+        <div class="pimg zo"><img src="/templates/premium/img/63195613bb336c5f3342260ebe0240d1.jpg" alt="Trainer leading a hybrid team workshop with a screen in a modern meeting room"><span class="pnum">03</span></div>
+        <span class="pmeta">1 day or 3 × 2 hours online · up to 20</span>
+        <h3>Leading Hybrid Teams</h3>
+        <p class="pfor">For managers of remote and hybrid teams</p>
+        <span class="pgo">Ask about this programme <span class="ar">→</span></span>
+      </a>
+      <a class="pcard rv4" href="#book">
+        <div class="pimg zo"><img src="/templates/premium/img/22ca082119313512fa36aac783bf2b49.jpg" alt="Managers practising presentations in a training room with a projector"><span class="pnum">04</span></div>
+        <span class="pmeta">1 day · up to 10 people, with video</span>
+        <h3>Presenting with Confidence</h3>
+        <p class="pfor">For managers and specialists who present to leaders or clients</p>
+        <span class="pgo">Ask about this programme <span class="ar">→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 5 RESULTS -->
+<section class="sec cr" id="results">
+  <div class="wrap rgrid">
+    <div>
+      <span class="ey rv">Results and impact</span>
+      <h2 class="h rv">Training that shows up in <span class="hl">your numbers.</span></h2>
+      <p class="rtxt rv">Every programme ends with an impact summary for your leadership team. These are the results clients have shared with me.</p>
+      <div class="stats">
+        <div class="st y rv"><b>92%</b><p>of managers used a tool from the session within 2 weeks</p><small>Post-programme survey, 2024 to 2026</small></div>
+        <div class="st rv2"><b>31%</b><p>drop in first-year staff turnover in teams led by trained managers</p><small>Brightpath Logistics, 12-month review</small></div>
+        <div class="st rv3"><b>+18</b><p>points in the "my manager gives useful feedback" engagement score</p><small>Northwell Health, 2025</small></div>
+        <div class="st rv4"><b>4.9/5</b><p>average session rating across 240+ programmes</p><small>All programmes since 2015</small></div>
+      </div>
+      <p class="rnote">Figures come from client surveys and reviews shared with permission.</p>
+    </div>
+    <div class="rpic zo rv2">
+      <img src="/templates/premium/img/b94ca1d668cb7c6e1c4b0d46a5c968f4.jpg" alt="Managers smiling around a long table during a corporate training programme">
+    </div>
+  </div>
+</section>
+
+<!-- 6 HOW IT WORKS -->
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="shd rv">
+      <div><span class="ey">How training works</span><h2 class="h" style="margin-top:16px">From first call to <span class="hl">real change.</span></h2></div>
+      <p>What happens before, during and after, and the little you need to do.</p>
+    </div>
+    <div class="steps">
+      <div class="track"><i></i></div>
+      <div class="step rv"><span class="dot"></span><span class="when">01 · 4 to 6 weeks before</span><h3>Planning call</h3><p>A 30-minute call to agree goals, the group and how we'll measure success. I read your engagement data if you share it.</p></div>
+      <div class="step rv2"><span class="dot"></span><span class="when">02 · 2 weeks before</span><h3>Tailoring</h3><p>I build the case studies and role plays from your real situations. You review the outline before anything is final.</p></div>
+      <div class="step rv3"><span class="dot"></span><span class="when">03 · On the day</span><h3>Delivery</h3><p>Short input, then practice in pairs and small groups. Nobody is put on the spot, and everyone leaves with tools.</p></div>
+      <div class="step rv4"><span class="dot"></span><span class="when">04 · 30 and 90 days after</span><h3>Follow-up</h3><p>An online follow-up session and a short survey, so you can see what changed and show it to your leaders.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 TESTIMONIALS -->
+<section class="sec dark">
+  <div class="wrap">
+    <div class="shd rv">
+      <div><span class="ey">Testimonials</span><h2 class="h" style="margin-top:16px">What L&amp;D teams <span class="hl">say after.</span></h2></div>
+    </div>
+    <div class="tfeat rv">
+      <div class="tph"><img src="/templates/premium/img/13a1b8b2aea16cf574aa966ac14e0b80.jpg" alt="Rachel Moore, Head of L&amp;D at Brightpath Logistics"></div>
+      <blockquote>
+        <span class="stars">★★★★★</span>
+        <p class="h" style="margin-top:16px">“We've run management training for years, but this is the first time our managers asked for more. Dana built every exercise around our own situations, and our exit interviews mention managers far less now.”</p>
+        <div class="tby"><div><b>Rachel Moore</b><span>Head of L&amp;D, Brightpath Logistics</span></div><span class="lgb">BRIGHTPATH</span></div>
+      </blockquote>
+    </div>  </div>
+</section>
+
+<!-- 8 ABOUT -->
+<section class="sec cr" id="about">
+  <div class="wrap agrid">
+    <div class="acar rv">
+      <div class="aph zo"><img src="/templates/premium/img/0285f56bbadb28b27fbbbceaf15397dd.jpg" alt="Portrait of Dana Whitfield, corporate trainer for managers, in Manchester"></div>
+    </div>
+    <div>
+      <span class="ey rv">About Dana</span>
+      <h2 class="h rv">From managing teams to <span class="hl">training the people</span> who do.</h2>
+      <p class="astory rv">I spent 9 years in operations management at a logistics company, leading teams of up to 60 people. I made most of the mistakes new managers make, and I saw how much a good manager changes whether people stay. <b>Since 2015 I've trained more than 3,000 managers in 14 countries.</b></p>
+      <div class="creds rv"><span class="chip">CIPD Level 7, Learning and Development</span><span class="chip">ILM Level 5, Leadership and Management</span><span class="chip">Certified MBTI practitioner</span><span class="chip">MSc Organisational Psychology, University of Manchester</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 FORMATS AND PRICING -->
+<section class="sec" id="pricing">
+  <div class="wrap">
+    <div class="shd rv">
+      <div><span class="ey">Formats and pricing</span><h2 class="h" style="margin-top:16px">Clear prices. <span class="hl">No surprises.</span></h2></div>
+      <p>In person across the UK and Europe, or live online worldwide. Every quote is confirmed after the planning call.</p>
+    </div>
+    <div class="prgrid">
+      <div class="pr rv"><h3>Half-day workshop</h3><span class="fr">From</span><span class="pz">£1,950</span><p class="bf">One focused topic, up to 16 people</p><ul><li>Planning call</li><li>Tailored session</li><li>Workbook</li><li>30-day follow-up survey</li></ul><a class="btn wt" href="#book">Get a quote</a></div>
+      <div class="pr pop rv2"><span class="tag">Most booked</span><h3>Full-day programme</h3><span class="fr">From</span><span class="pz">£3,400</span><p class="bf">A full programme, up to 16 people</p><ul><li>Everything in half-day</li><li>Pre-work for participants</li><li>Online follow-up session</li><li>Impact summary</li></ul><a class="btn dk" href="#book">Get a quote <span class="ar">→</span></a></div>
+      <div class="pr rv3"><h3>Manager development series</h3><span class="fr">From</span><span class="pz">£9,800</span><p class="bf">4 to 6 sessions over 3 months for one cohort</p><ul><li>Everything in full-day</li><li>Group coaching calls</li><li>90-day review with your leadership team</li></ul><a class="btn wt" href="#book">Get a quote</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 FREE RESOURCE -->
+<section class="fres cr" id="resource">
+  <div class="fbox rv">
+    <div class="fcov"><div class="book"><small>Free checklist · 12 pages</small><b>The New Manager's <em>First 90 Days</em></b><div class="ls"><i></i><i></i><i></i></div><span class="sg">Dana Whitfield</span></div></div>
+    <div class="fbody">
+      <h2 class="h">Starting someone new as a manager? <span class="hl">Start here.</span></h2>
+      <p>The 12-page checklist I give every new manager in my programmes. Share it with your team before you book anything.</p>
+      <form class="fform"><input type="email" placeholder="Work email" aria-label="Work email"><button class="btn dk" type="button">Send me the checklist</button></form>
+      <p class="fine">One email with the checklist, then a short monthly note. Unsubscribe any time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11 FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap fqgrid">
+    <div class="fqside rv">
+      <span class="ey">FAQ</span>
+      <h2 class="h">Questions L&amp;D teams <span class="hl">ask first.</span></h2>
+      <p>Still have a question? Ask it on the booking form and I'll reply within one working day.</p>
+      <a class="btn" href="#book">Check availability <span class="ar">→</span></a>
+    </div>
+    <div class="rv2">
+      <details class="qa" open><summary>How far ahead should we book?<i>+</i></summary><p>6 to 8 weeks is ideal. I can often run a single workshop in 3 weeks if dates allow.</p></details>
+      <details class="qa"><summary>Can you tailor the programme to our company?<i>+</i></summary><p>Yes. Every programme is tailored after a free 30-minute planning call, using your situations and, if you share it, your engagement data.</p></details>
+      <details class="qa"><summary>What group size works best?<i>+</i></summary><p>10 to 16 people for in-person workshops, up to 20 online. Larger groups can be split into cohorts.</p></details>
+      <details class="qa"><summary>Do you deliver online?<i>+</i></summary><p>Yes. Every programme runs live online in shorter sessions, with breakout rooms and the same workbook.</p></details>
+      <details class="qa"><summary>How do we measure the impact?<i>+</i></summary><p>We agree success measures on the planning call. You get a 30-day survey and an impact summary for your leadership team.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12 BOOKING + FOOTER -->
+<section class="sec dark" id="book">
+  <div class="wrap bgrid">
+    <div class="rv">
+      <span class="ey">Book a planning call</span>
+      <h2 class="h">Let's plan training your managers <span class="hl">will use.</span></h2>
+      <p class="lead">Tell me about your team and goals. You'll get a reply within one working day.</p>
+      <div class="cont">
+        <a class="ul" href="mailto:hello@danawhitfield.co.uk"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i>hello@danawhitfield.co.uk</a>
+        <a class="ul" href="tel:+441614960723"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></i>+44 161 496 0723</a>
+        <span><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i>Manchester, UK · in person and online</span>
+      </div>
+    </div>
+    <form class="form rv2">
+      <label class="fld">Your name<input type="text" placeholder="Rachel Moore"></label>
+      <label class="fld">Work email<input type="email" placeholder="rachel@brightpath.co.uk"></label>
+      <label class="fld">Company<input type="text" placeholder="Brightpath Logistics"></label>
+      <label class="fld">Programme<select><option>First 90 Days as a Manager</option><option>Difficult Conversations at Work</option><option>Leading Hybrid Teams</option><option>Presenting with Confidence</option><option>Not sure yet</option></select></label>
+      <label class="fld">Number of participants<input type="text" placeholder="14 new managers"></label>
+      <label class="fld">Preferred dates<input type="text" placeholder="March 2027"></label>
+      <label class="fld w2">In person or online<select><option>In person</option><option>Live online</option><option>Not sure yet</option></select></label>
+      <label class="fld w2">Tell me about your team<textarea placeholder="We promoted 14 people into their first manager role this year and want them confident with 1:1s and feedback."></textarea></label>
+      <div class="fsub"><span>No spam. Your details are only used to reply.</span><button class="btn" type="button">Send my request <span class="ar">→</span></button></div>
+    </form>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <div class="fcols">
+      <div><a class="logo" href="#top"><b>Dana</b><span>WHITFIELD</span></a><div class="fsig">Better managers, better teams.</div></div>
+      <div><h4>Programmes</h4><a class="ul" href="#programmes">First 90 Days</a><a class="ul" href="#programmes">Difficult Conversations</a><a class="ul" href="#programmes">Leading Hybrid Teams</a><a class="ul" href="#programmes">Presenting with Confidence</a></div>
+      <div><h4>Explore</h4><a class="ul" href="#results">Results</a><a class="ul" href="#about">About</a><a class="ul" href="#pricing">Pricing</a><a class="ul" href="#faq">FAQ</a></div>
+      <div><h4>Contact</h4><a class="ul" href="#book">Book a call</a><a class="ul" href="mailto:hello@danawhitfield.co.uk">Email</a><span>Manchester, UK</span></div>
+      <div><h4>Follow</h4><a class="ul" href="#top">LinkedIn</a><a class="ul" href="#top">YouTube</a><a class="ul" href="#resource">Monthly note</a></div>
+    </div>
+    <div class="fbar"><span>© 2026 Dana Whitfield Training Ltd</span><span><a class="ul" href="#top">Privacy policy</a> · <a class="ul" href="#top">Back to top ↑</a></span></div>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

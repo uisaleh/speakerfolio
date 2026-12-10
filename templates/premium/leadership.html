@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leadership Speaker premium template preview | Speakerfolio</title>
+<meta name="description" content="Preview of the Leadership Speaker premium website template by Speakerfolio. Sample content, not a real speaker.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter+Tight:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--vw:1vw;--bg:#241514;--bg2:#2e1d1b;--red:#e0261f;--red2:#ff3b2f;--cream:#f3f1ea;--card:rgba(150,130,126,.2);--mute:rgba(243,241,234,.62);--line:rgba(243,241,234,.14)}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:"Inter Tight",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+img{display:block;max-width:100%}
+.rc{overflow:clip;background:var(--bg)}
+.wrap{max-width:1360px;margin:0 auto;padding:0 40px}
+.d{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.9;letter-spacing:.005em}
+.ey{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.ey::before{content:"";width:7px;height:7px;background:var(--red)}
+.ln{display:block;overflow:hidden;padding-bottom:.04em}
+.ln>span{display:block}
+.btn{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 26px;background:var(--red);color:var(--cream);font-family:Anton,Impact,sans-serif;font-size:17px;letter-spacing:.06em;text-transform:uppercase;border:0;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:color .35s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--cream);transform:translateY(101%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1}
+.btn:hover{color:var(--bg)}
+.btn:hover::before{transform:none}
+.btn.ln2{background:transparent;box-shadow:inset 0 0 0 1.5px var(--cream)}
+.btn.dk{background:var(--bg);color:var(--cream)}
+.btn.dk::before{background:var(--red)}
+.btn.dk:hover{color:var(--cream)}
+.ar{display:inline-block;transition:transform .35s}
+.btn:hover .ar,a:hover .ar{transform:translateX(5px)}
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .4s}
+.ul:hover{background-size:100% 1.5px}
+.pill{display:inline-block;padding:7px 12px;background:rgba(36,21,20,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:14px;color:var(--cream);transition:background .3s}
+.mark{display:inline-block;width:38px;height:38px}
+
+/* header + hero */
+.hero{position:relative;padding-bottom:40px;overflow:hidden}
+.hgrid{position:relative;z-index:2}
+.hhw{position:relative}
+.hh.hh2{position:absolute;inset:0;color:var(--cream);clip-path:inset(0 100% 100% 0);pointer-events:none}
+.cimg{position:absolute;left:0;top:0;z-index:1;width:300px;height:340px;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .35s;will-change:transform}
+.cimg.on{opacity:1}
+.cimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.cimg img.act{opacity:1}
+.top{position:relative;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:20px 28px}
+.top .lft{display:flex;align-items:center;gap:40px}
+.wm{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:.03em;color:var(--red);transition:color .3s}
+.wm:hover{color:var(--cream)}
+.top nav{display:flex;gap:24px;font-size:15px}
+.top nav a{opacity:.85;transition:opacity .2s,color .2s}
+.top nav a:hover{opacity:1;color:var(--red2)}
+.top .mk{color:var(--red);transition:transform .6s cubic-bezier(.7,0,.2,1)}
+.top .mk:hover{transform:rotate(180deg)}
+.top .rgt{display:flex;justify-content:flex-end;align-items:center;gap:24px;font-size:15px}
+.top .rgt small{font-size:15px;color:var(--mute)}
+.top .rgt small b{font-weight:500;color:var(--red2)}
+.top .btn{height:44px;padding:0 18px;font-size:15px}
+.hgrid{display:grid;grid-template-columns:190px minmax(0,1fr) 230px;gap:30px;align-items:center;padding:110px 28px 0}
+.hside{margin:0;font-size:16px;line-height:1.5;color:var(--cream)}
+.hside.l{text-align:center}
+.hside.r{text-align:center;color:var(--mute)}
+.hh{margin:0;text-align:center;color:var(--red);font-size:clamp(90px,calc(8.7 * var(--vw)),126px);line-height:.88}
+.hcta{display:flex;justify-content:center;gap:14px;margin-top:54px;flex-wrap:wrap}
+.htrust{margin-top:22px;text-align:center;font-size:15px;color:var(--mute)}
+.htrust b{color:var(--cream);font-weight:600}
+.hstrip{position:relative;display:grid;grid-template-columns:1.1fr 1.4fr 1fr 1.2fr 1fr;gap:10px;margin-top:90px;padding:0 10px}
+.hs{position:relative;overflow:hidden;height:300px}
+.hs:nth-child(2){height:360px;margin-top:-30px}
+.hs:nth-child(4){height:340px;margin-top:-10px}
+.hs img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .6s;filter:saturate(.85)}
+.hs:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.hs .pill{position:absolute;left:12px;bottom:12px}
+.hs:hover .pill{background:var(--red)}
+.nextc{position:absolute;right:30px;top:-56px;z-index:3;padding:16px 20px;background:var(--red);color:var(--cream);transition:transform .4s}
+.nextc:hover{transform:translateY(-6px) rotate(-2deg)}
+.nextc span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.nextc b{display:block;margin-top:4px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:30px;letter-spacing:.02em}
+
+/* credibility */
+.cred{padding:130px 0 120px;border-top:1px solid var(--line)}
+.crhd{display:flex;justify-content:space-between;align-items:end;gap:30px;padding:0 40px;margin-bottom:46px}
+.crhd p{margin:0;font-size:20px;max-width:420px;line-height:1.4}
+.mrow{white-space:nowrap;font-size:118px;line-height:1.02}
+.mrow span{display:inline-block;margin-right:.35em;transition:color .3s,-webkit-text-stroke-color .3s}
+.mrow i{display:inline-block;width:.32em;height:.32em;margin:0 .35em .14em 0;background:var(--red);vertical-align:middle}
+.mrow.o span{color:transparent;-webkit-text-stroke:1.5px rgba(243,241,234,.5)}
+.mrow span:hover{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.mrow.b{margin-left:-420px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:80px 40px 0;border-top:1px solid var(--line)}
+.stat{padding:34px 0 0;border-right:1px solid var(--line);padding-left:30px;transition:background .35s}
+.stat:first-child{padding-left:0}.stat:last-child{border-right:0}
+.stat b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:110px;line-height:.9;color:var(--red);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.stat:hover b{transform:translateY(-8px)}
+.stat span{display:block;margin-top:12px;font-size:17px;color:var(--mute)}
+
+/* problem */
+.prob{padding:130px 0 140px;text-align:center}
+.prob h2{margin:22px 0 0;color:var(--red);font-size:clamp(70px,calc(7.6 * var(--vw)),112px)}
+.brk{position:relative;display:flex;justify-content:center;align-items:stretch;gap:16px;margin:40px auto 0;max-width:1100px;height:420px}
+.brk svg{flex:none;width:120px;height:100%;color:var(--red)}
+.bimg{position:relative;flex:1;margin:0;overflow:hidden;clip-path:inset(0 0 0 0)}
+.bimg img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.brk:hover .bimg img{transform:scale(1.05)}
+.brk:hover .bl{transform:translateX(-10px)}
+.brk:hover .br{transform:translateX(10px)}
+.bl,.br{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.pbody{max-width:760px;margin:40px auto 0;font-size:22px;line-height:1.55}
+.pbody span{color:var(--mute)}
+.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:1180px;margin:60px auto 0;text-align:left}
+.pc{padding:34px 30px 36px;background:var(--card);transition:background .4s,transform .4s}
+.pc:hover{background:var(--red);transform:translateY(-6px)}
+.pc em{font-style:normal;font-family:Anton,Impact,sans-serif;font-size:20px;color:var(--red2);transition:color .3s}
+.pc:hover em{color:var(--cream)}
+.pc h3{margin:18px 0 10px;font-size:28px;font-weight:600;letter-spacing:-.01em}
+.pc p{margin:0;font-size:17px;line-height:1.5;color:var(--mute);transition:color .3s}
+.pc:hover p{color:var(--cream)}
+.pnote{margin:40px auto 0;font-size:18px}
+.pnote b{color:var(--red2);font-weight:600}
+
+/* keynotes */
+.keys{position:relative;padding:60px 0 150px}
+.kbg{position:absolute;left:20px;top:10px;margin:0;color:var(--red);font-size:clamp(200px,calc(22 * var(--vw)),330px);filter:blur(9px);opacity:.85;pointer-events:none}
+.khd{position:relative;display:flex;justify-content:space-between;align-items:end;gap:30px;padding:250px 40px 40px}
+.khd h2{margin:0;font-size:46px;font-weight:500;letter-spacing:-.02em;line-height:1.1;max-width:620px}
+.khd p{margin:0;max-width:360px;font-size:17px;line-height:1.5;color:var(--mute)}
+.kg{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 10px;align-items:start}
+.kc{position:relative;display:flex;flex-direction:column;min-height:760px;padding:26px 26px 0;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .45s,transform .45s}
+.kc:nth-child(2){margin-top:90px}.kc:nth-child(3){margin-top:180px}
+.kc:hover{background:var(--red);transform:translateY(-10px)}
+.kc .ct{font-size:15px;color:var(--mute);transition:color .3s}
+.kc:hover .ct,.kc:hover .kd dd,.kc:hover li{color:var(--cream)}
+.kc h3{margin:18px 0 12px;font-size:40px;font-weight:500;letter-spacing:-.025em;line-height:1.05}
+.kc .pr{margin:0 0 24px;font-size:18px;line-height:1.45}
+.kd{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0 0 22px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:15px}
+.kd dt{color:var(--mute)}
+.kc:hover .kd dt{color:rgba(243,241,234,.8)}
+.kd dd{margin:0;color:var(--cream)}
+.kc ul{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-direction:column;gap:10px}
+.kc li{position:relative;padding-left:20px;font-size:16px;line-height:1.45;color:var(--mute);transition:color .3s}
+.kc li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;background:var(--red)}
+.kc:hover li::before{background:var(--cream)}
+.kc .ask{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 0;font-family:Anton,Impact,sans-serif;font-size:17px;letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--line)}
+.kc .ask b{font-weight:400;font-size:26px;transition:transform .4s}
+.kc:hover .ask b{transform:rotate(90deg)}
+.kc .ki{margin:0 -26px;height:230px;overflow:hidden}
+.kc .ki img{width:100%;height:100%;object-fit:cover;filter:grayscale(.7);transition:filter .5s,transform .9s}
+.kc:hover .ki img{filter:none;transform:scale(1.06)}
+.kfmt{margin:60px 40px 0;font-size:17px;color:var(--mute)}
+.kfmt b{color:var(--cream);font-weight:600}
+
+/* programmes */
+.prog{background:var(--cream);color:var(--bg);padding:130px 0}
+.prog .ey{color:rgba(36,21,20,.6)}
+.phd{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:50px}
+.phd h2{margin:18px 0 0;font-size:clamp(80px,calc(8.4 * var(--vw)),124px)}
+.phd p{margin:0;max-width:340px;font-size:20px;line-height:1.45}
+.pr-row{position:relative;display:grid;grid-template-columns:60px minmax(0,1.3fr) minmax(0,1.3fr) minmax(0,1fr) 150px 40px;gap:24px;align-items:center;padding:30px 20px;border-top:1px solid rgba(36,21,20,.18);transition:background .4s,color .4s}
+.pr-row:last-of-type{border-bottom:1px solid rgba(36,21,20,.18)}
+.pr-row:hover{background:var(--red);color:var(--cream)}
+.pr-row .n{font-family:Anton,Impact,sans-serif;font-size:20px;color:var(--red);transition:color .3s}
+.pr-row:hover .n{color:var(--cream)}
+.pr-row h3{margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:44px;line-height:.95;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.pr-row:hover h3{transform:translateX(10px)}
+.pr-row p{margin:0;font-size:16px;line-height:1.45}
+.pr-row .w{font-size:15px;opacity:.75}
+.pr-row .f{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.pr-row .go{font-size:26px;transition:transform .4s}
+.pr-row:hover .go{transform:rotate(-45deg)}
+.pr-row .th{position:absolute;right:220px;top:50%;width:220px;height:150px;margin-top:-75px;overflow:hidden;opacity:0;transform:scale(.6) rotate(-6deg);transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1);pointer-events:none;z-index:2}
+.pr-row .th img{width:100%;height:100%;object-fit:cover}
+.pr-row:hover .th{opacity:1;transform:scale(1) rotate(-4deg)}
+.pcta{margin-top:44px}
+
+/* framework */
+.frm{padding:150px 0 140px}
+.frm .big{margin:26px 0 0;font-size:clamp(46px,calc(5 * var(--vw)),74px);font-weight:400;line-height:1.08;letter-spacing:-.03em}
+.frm .big .q{display:block}
+.frm .sub{margin:30px 0 0;max-width:560px;font-size:19px;line-height:1.5;color:var(--mute)}
+.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:80px}
+.pl{position:relative;padding:28px 26px 30px;border-top:2px solid var(--red);background:linear-gradient(var(--red),var(--red)) 0 100%/100% 0 no-repeat;transition:background-size .5s cubic-bezier(.7,0,.2,1)}
+.pl:hover{background-size:100% 100%}
+.pl .lt{display:block;font-family:Anton,Impact,sans-serif;font-size:170px;line-height:.85;color:var(--red);transition:color .4s,transform .5s}
+.pl:hover .lt{color:var(--cream);transform:translateY(-6px)}
+.pl h3{margin:20px 0 8px;font-size:26px;font-weight:600;letter-spacing:-.01em}
+.pl p{margin:0;font-size:16px;line-height:1.5;color:var(--mute);transition:color .3s}
+.pl:hover p{color:var(--cream)}
+.pl .hb{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+.pl .hb b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red2);margin-bottom:6px;font-weight:600;transition:color .3s}
+.pl:hover .hb b{color:var(--cream)}
+
+/* results */
+.res{position:relative;padding:120px 0 140px;border-top:1px solid var(--line)}
+.rstage{position:relative;height:1180px;margin-top:20px}
+.rhd{position:relative;z-index:1;text-align:center}
+.rhd h2{margin:20px 0 0;color:var(--red);font-size:clamp(80px,calc(8.4 * var(--vw)),124px)}
+.rmark{position:absolute;left:50%;top:330px;width:420px;height:420px;margin-left:-210px;color:var(--cream);opacity:.95}
+.case{position:absolute;z-index:2;width:470px;background:var(--bg2);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.case:hover{transform:scale(1.03)}
+.case .ci{position:relative;height:290px;overflow:hidden}
+.case .ci img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.case:hover .ci img{transform:scale(1.07)}
+.case .pill{position:absolute;left:12px;bottom:12px}
+.case:hover .pill{background:var(--red)}
+.case .cb{padding:22px 24px 26px}
+.case .mt{font-family:Anton,Impact,sans-serif;font-size:62px;line-height:.9;color:var(--red2)}
+.case .mt small{font-size:26px}
+.case p{margin:10px 0 0;font-size:16px;line-height:1.5;color:var(--mute)}
+.case p b{color:var(--cream);font-weight:600}
+.c1{left:4%;top:120px}.c2{right:4%;top:300px}.c3{left:26%;top:700px}
+.rnote{text-align:center;margin:0;font-size:15px;color:var(--mute)}
+
+/* about */
+.about{background:var(--red);color:var(--cream);padding:40px 0 130px;overflow:hidden}
+.abig{margin:0;white-space:nowrap;text-align:center;color:var(--bg);font-size:clamp(150px,calc(15.4 * var(--vw)),222px);line-height:.86}
+.abg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:80px;align-items:start;margin-top:60px}
+.aph{position:relative;transform:rotate(-3deg);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.aph:hover{transform:rotate(0)}
+.aph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.aph .pill{position:absolute;left:14px;bottom:14px;background:var(--bg)}
+.about .ey{color:rgba(243,241,234,.8)}
+.about .ey::before{background:var(--bg)}
+.about h3{margin:18px 0 22px;font-size:46px;font-weight:500;line-height:1.08;letter-spacing:-.025em}
+.about p{margin:0 0 16px;font-size:18px;line-height:1.6;color:rgba(243,241,234,.88)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0}
+.chips span{padding:10px 14px;box-shadow:inset 0 0 0 1.5px rgba(36,21,20,.6);font-size:14px;font-weight:500;transition:background .3s,color .3s}
+.chips span:hover{background:var(--bg);color:var(--cream)}
+.tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:80px;border-top:2px solid var(--bg)}
+.tl div{padding:20px 18px 0 0;transition:transform .4s}
+.tl div:hover{transform:translateY(-6px)}
+.tl b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:46px;line-height:1;color:var(--bg)}
+.tl span{display:block;margin-top:8px;font-size:15px;line-height:1.45}
+
+/* reel */
+.reel{padding:140px 0 130px;text-align:center}
+.reel h2{margin:20px 0 0;color:var(--red);font-size:clamp(80px,calc(8.4 * var(--vw)),124px)}
+.vf{position:relative;display:block;max-width:1200px;margin:50px auto 0;aspect-ratio:16/8.4;overflow:hidden}
+.vf img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.vf:hover img{transform:scale(1.04)}
+.vf::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(36,21,20,.7),rgba(36,21,20,0) 50%)}
+.vf .pl2{position:absolute;left:50%;top:50%;width:140px;height:140px;margin:-70px 0 0 -70px;border-radius:50%;background:var(--cream);display:grid;place-items:center;z-index:2;transition:transform .45s cubic-bezier(.2,.8,.2,1),background .3s}
+.vf:hover .pl2{transform:scale(1.12);background:var(--red)}
+.vf .pl2 svg{fill:var(--red);transition:fill .3s}
+.vf:hover .pl2 svg{fill:var(--cream)}
+.vf .vc{position:absolute;left:24px;bottom:22px;z-index:2;text-align:left}
+.vf .vc b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;text-transform:uppercase;letter-spacing:.01em}
+.vf .vc span{font-size:15px;color:rgba(243,241,234,.8)}
+.vf .vt{position:absolute;right:24px;bottom:26px;z-index:2;font-family:Anton,Impact,sans-serif;font-size:22px}
+.vcorner{position:absolute;width:44px;height:44px;border:4px solid var(--red);z-index:3;pointer-events:none}
+.vcorner.a{left:10px;top:10px;border-right:0;border-bottom:0}.vcorner.b{right:10px;top:10px;border-left:0;border-bottom:0}.vcorner.c{left:10px;bottom:10px;border-right:0;border-top:0}.vcorner.e{right:10px;bottom:10px;border-left:0;border-top:0}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:1200px;margin:10px auto 0;text-align:left}
+.clp{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;background:var(--card);transition:background .35s}
+.clp:hover{background:var(--red)}
+.clp b{font-weight:500;font-size:17px}
+.clp span{font-family:Anton,Impact,sans-serif;font-size:18px;color:var(--red2);transition:color .3s}
+.clp:hover span{color:var(--cream)}
+.rline{margin:26px 0 0;font-size:15px;color:var(--mute)}
+
+/* testimonials */
+.tst{background:var(--bg2);padding:140px 0}
+.thd{display:flex;justify-content:space-between;align-items:center;gap:30px}
+.rate{display:flex;align-items:center;gap:14px;padding:14px 20px;background:var(--red);transition:transform .4s}
+.rate:hover{transform:rotate(-2deg) scale(1.03)}
+.rate b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:44px;line-height:1}
+.rate span{font-size:14px;line-height:1.3}
+.fq{margin:50px 0 0;font-size:clamp(40px,calc(4.4 * var(--vw)),64px);font-weight:400;line-height:1.12;letter-spacing:-.03em}
+.fq .q{display:block}
+.fby{display:flex;align-items:center;gap:14px;margin-top:34px}
+.fby img{width:58px;height:58px;border-radius:50%;object-fit:cover}
+.fby b{display:block;font-size:17px;font-weight:600}
+.fby span{font-size:15px;color:var(--mute)}
+.tg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:80px}
+.tc{display:flex;flex-direction:column;justify-content:space-between;gap:26px;padding:28px 24px;background:var(--card);transition:background .4s,transform .4s}
+.tc:hover{background:var(--red);transform:translateY(-8px)}
+.tc blockquote{margin:0;font-size:18px;line-height:1.5}
+.tc .who{display:flex;align-items:center;gap:12px}
+.tc .who img,.tc .who .ini{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
+.tc .who .ini{display:grid;place-items:center;background:var(--cream);color:var(--bg);font-weight:700;font-size:15px}
+.tc .who b{display:block;font-size:15px;font-weight:600}
+.tc .who span{font-size:13px;color:var(--mute);transition:color .3s}
+.tc:hover .who span{color:var(--cream)}
+.tnote{margin:24px 0 0;font-size:14px;color:var(--mute)}
+
+/* assessment */
+.asm{background:var(--cream);color:var(--bg);padding:130px 0}
+.asm .ey{color:rgba(36,21,20,.6)}
+.asg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:70px;align-items:center}
+.asm h2{margin:18px 0 0;font-size:clamp(76px,calc(7.8 * var(--vw)),116px)}
+.asm .bd{margin:24px 0 0;max-width:560px;font-size:20px;line-height:1.5}
+.af{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:34px}
+.af label{display:flex;flex-direction:column;gap:7px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(36,21,20,.65)}
+.af input,.af select{height:54px;border:0;border-bottom:2px solid rgba(36,21,20,.35);background:transparent;padding:0 2px;font:inherit;font-size:17px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--bg);outline:none;transition:border-color .3s}
+.af input:hover,.af select:hover,.af input:focus,.af select:focus{border-color:var(--red)}
+.af .btn{grid-column:1/-1;justify-self:start;margin-top:14px}
+.small{margin:16px 0 0;font-size:14px;color:rgba(36,21,20,.6)}
+.score{background:var(--bg);color:var(--cream);padding:34px;transform:rotate(2deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.score:hover{transform:rotate(0)}
+.score .sh{display:flex;justify-content:space-between;align-items:end;margin-bottom:26px}
+.score .sh span{font-size:14px;color:var(--mute)}
+.score .sh b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:64px;line-height:.9;color:var(--red2)}
+.score .sh b small{font-size:24px;color:var(--mute)}
+.bar{margin-bottom:18px}
+.bar div{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}
+.bar i{display:block;height:12px;background:rgba(243,241,234,.12)}
+.bar i em{display:block;height:100%;background:var(--red);transform-origin:left;transition:background .3s}
+.score:hover .bar i em{background:var(--red2)}
+.score .fa{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:15px}
+.score .fa b{color:var(--red2);font-weight:600}
+
+/* media */
+.med{padding:140px 0}
+.mhd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px}
+.mhd h2{margin:18px 0 0;color:var(--red);font-size:clamp(80px,calc(8.4 * var(--vw)),124px)}
+.mg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.mf{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:540px;overflow:hidden}
+.mf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.mf:hover img{transform:scale(1.06)}
+.mf::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(36,21,20,.92),rgba(36,21,20,0) 60%)}
+.mf .in{position:relative;z-index:2;padding:30px}
+.mf h3{margin:14px 0 8px;font-size:36px;font-weight:500;line-height:1.1;letter-spacing:-.02em}
+.mf p{margin:0 0 20px;font-size:16px;color:var(--mute)}
+.ml{display:flex;flex-direction:column}
+.mr{display:grid;grid-template-columns:110px minmax(0,1fr) 40px;gap:20px;align-items:center;padding:26px 20px;border-top:1px solid var(--line);transition:background .35s}
+.mr:hover{background:var(--red)}
+.mr .t{justify-self:start;padding:5px 9px;box-shadow:inset 0 0 0 1px var(--line);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.mr h4{margin:0 0 4px;font-size:21px;font-weight:500;letter-spacing:-.01em}
+.mr span{font-size:14px;color:var(--mute);transition:color .3s}
+.mr:hover span{color:var(--cream)}
+.mr .go{font-size:24px;transition:transform .4s}
+.mr:hover .go{transform:rotate(-45deg)}
+.seen{display:flex;flex-wrap:wrap;align-items:center;gap:14px 34px;margin-top:auto;padding:24px 20px;border-top:1px solid var(--line)}
+.seen small{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.seen span{font-family:Anton,Impact,sans-serif;font-size:20px;text-transform:uppercase;color:rgba(243,241,234,.5);transition:color .3s}
+.seen span:hover{color:var(--red2)}
+.press{padding:20px;font-size:15px;color:var(--mute)}
+.press a{color:var(--cream)}
+
+/* kit */
+.kit{padding:0 0 140px}
+.kith{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px;padding-top:110px;border-top:1px solid var(--line)}
+.kith h2{margin:18px 0 0;font-size:clamp(70px,calc(7 * var(--vw)),100px)}
+.kgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kf{display:flex;flex-direction:column;justify-content:space-between;gap:40px;min-height:220px;padding:26px;background:var(--card);transition:background .4s,transform .4s}
+.kf:hover{background:var(--red);transform:translateY(-6px)}
+.kf .tp{display:flex;justify-content:space-between;align-items:center}
+.kf .tp em{font-style:normal;font-family:Anton,Impact,sans-serif;font-size:18px;color:var(--red2);transition:color .3s}
+.kf:hover .tp em{color:var(--cream)}
+.kf .dl{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line);display:grid;place-items:center;transition:background .3s,color .3s,transform .4s}
+.kf:hover .dl{background:var(--cream);color:var(--red);transform:translateY(4px)}
+.kf h3{margin:0 0 6px;font-size:24px;font-weight:500;letter-spacing:-.01em}
+.kf p{margin:0;font-size:15px;color:var(--mute);transition:color .3s}
+.kf:hover p{color:var(--cream)}
+
+/* booking */
+.book{background:var(--bg2);padding:140px 0 120px}
+.bg2{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:60px;align-items:start}
+.book h2{margin:18px 0 0;color:var(--red);font-size:clamp(70px,calc(7.2 * var(--vw)),104px)}
+.book .lead{margin:22px 0 0;font-size:19px}
+.book .lead a{color:var(--red2)}
+.dates{margin-top:36px}
+.dh{display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.dh span{color:var(--mute);font-weight:400;letter-spacing:0;text-transform:none;font-size:14px}
+.dt{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px 10px;border-bottom:1px solid var(--line);transition:background .35s,padding .35s}
+.dt:hover{background:var(--red);padding-left:18px}
+.dt b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:40px;line-height:.9}
+.dt b small{display:block;font-size:15px;letter-spacing:.06em;margin-top:4px;color:var(--mute);transition:color .3s}
+.dt:hover b small{color:var(--cream)}
+.dt .w{font-size:16px}
+.dt .w span{display:block;font-size:14px;color:var(--mute);transition:color .3s}
+.dt:hover .w span{color:var(--cream)}
+.st{padding:6px 10px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--cream);color:var(--bg)}
+.st.h{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px rgba(243,241,234,.5)}
+.form{background:var(--cream);color:var(--bg);padding:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 18px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(36,21,20,.62)}
+.form label.full{grid-column:1/-1}
+.form input,.form select,.form textarea{height:50px;border:0;border-bottom:2px solid rgba(36,21,20,.28);background:transparent;padding:0 2px;font:inherit;font-size:16px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--bg);outline:none;transition:border-color .3s}
+.form textarea{height:100px;padding-top:12px;resize:vertical}
+.form input:hover,.form select:hover,.form textarea:hover,.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--red)}
+.form .sub{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:8px}
+.form .sub span{font-size:14px;color:rgba(36,21,20,.6)}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:60px;margin-top:130px;padding-top:80px;border-top:1px solid var(--line)}
+.faq h2{margin:16px 0 0;font-size:clamp(70px,calc(7 * var(--vw)),100px);color:var(--cream)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;font-size:21px;font-weight:500;transition:color .3s,padding .3s}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--red2);padding-left:12px}
+.faq summary b{flex:none;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;color:var(--red);transition:transform .4s}
+.faq details[open] summary b{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 60px 24px 4px;font-size:17px;line-height:1.6;color:var(--mute)}
+
+/* newsletter + footer */
+.foot{background:var(--red);color:var(--cream);overflow:hidden}
+.fbig{margin:0;padding-top:30px;white-space:nowrap;text-align:center;color:var(--bg);font-size:clamp(150px,calc(17.6 * var(--vw)),254px);line-height:.86}
+.nl{text-align:center;padding:60px 20px 80px}
+.nl .mk{width:110px;height:110px;color:var(--bg);transition:transform .7s cubic-bezier(.7,0,.2,1)}
+.nl .mk:hover{transform:rotate(180deg)}
+.nl h3{margin:26px 0 10px;font-size:46px;font-weight:500;letter-spacing:-.025em}
+.nl p{margin:0 auto;max-width:520px;font-size:18px;line-height:1.5}
+.nf{display:flex;max-width:560px;margin:28px auto 0;background:var(--bg)}
+.nf input{flex:1;min-width:0;height:60px;border:0;background:transparent;padding:0 20px;font:inherit;font-size:16px;color:var(--cream);outline:none}
+.nf input::placeholder{color:rgba(243,241,234,.5)}
+.nf .btn{height:60px}
+.nf .btn{background:var(--cream);color:var(--bg)}
+.nf .btn::before{background:var(--bg)}
+.nf .btn:hover{color:var(--cream)}
+.fbtns .btn.dk::before{background:var(--cream)}
+.fbtns .btn.dk:hover{color:var(--bg)!important}
+.gift{margin-top:16px;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.band{background:var(--bg);overflow:hidden;padding:14px 0 8px}
+.brow{display:flex;width:max-content;animation:marq 28s linear infinite;font-size:120px;color:var(--cream);white-space:nowrap}
+.band:hover .brow{animation-play-state:paused}
+.brow span{display:inline-flex;align-items:center;gap:.3em;padding-right:.3em}
+.brow svg{width:.62em;height:.62em;color:var(--red)}
+.fcols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px;padding:60px 40px 40px}
+.fcols p{margin:0 0 20px;font-size:16px;line-height:1.5;max-width:320px}
+.fcols h4{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,241,234,.75)}
+.fcols a.l{display:block;padding:4px 0;font-size:16px}
+.fbtns{display:flex;gap:10px;flex-wrap:wrap}
+.fbtns .btn{height:48px;font-size:15px;padding:0 18px}
+.fbar{display:flex;justify-content:space-between;padding:20px 40px 26px;border-top:1px solid rgba(36,21,20,.3);font-size:14px}
+
+.hin{display:inline-block;width:1.55em;height:.74em;border-radius:999px;overflow:hidden;vertical-align:.04em;margin:0 -.06em;background:#3a2a28}
+.hin img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hh2 .hin{visibility:hidden}
+@media (min-width:901px) and (max-width:1200px){
+.top .lft{gap:22px}.top nav{gap:16px;font-size:14px}.top .rgt small{display:none}.wm{white-space:nowrap;font-size:20px}
+.hgrid{grid-template-columns:170px minmax(0,1fr) 200px;gap:20px}.hh{font-size:calc(7.4 * var(--vw))}
+.nextc{top:-70px}
+}
+/* motion */
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes slideL{from{transform:translateX(0)}to{transform:translateX(-24%)}}
+@keyframes slideR{from{transform:translateX(-24%)}to{transform:translateX(0)}}
+@keyframes bOpen{from{clip-path:inset(0 46% 0 46%)}to{clip-path:inset(0 0 0 0)}}
+@keyframes bL{from{transform:translateX(420px)}to{transform:none}}
+@keyframes bR{from{transform:translateX(-420px)}to{transform:none}}
+@keyframes stair{from{opacity:0;transform:translateY(160px)}to{opacity:1;transform:none}}
+@keyframes lit{from{opacity:.18}to{opacity:1}}
+@keyframes parA{from{transform:translateY(140px)}to{transform:translateY(-140px)}}
+@keyframes parB{from{transform:translateY(260px)}to{transform:translateY(-260px)}}
+@keyframes parS{from{transform:translateY(40px)}to{transform:translateY(-40px)}}
+@keyframes grow{from{transform:scale(.8)}to{transform:none}}
+@keyframes barG{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes spinM{from{transform:rotate(-90deg) scale(.7)}to{transform:none}}
+@keyframes blurIn{from{filter:blur(30px);opacity:.3}to{filter:blur(9px);opacity:.85}}
+@media (prefers-reduced-motion:no-preference){
+.hh .ln>span{animation:rise 1.1s cubic-bezier(.7,0,.2,1) both}
+.hh .ln:nth-child(2)>span{animation-delay:.08s}.hh .ln:nth-child(3)>span{animation-delay:.16s}.hh .ln:nth-child(4)>span{animation-delay:.24s}
+.hside,.hcta,.htrust{animation:fadeUp 1s .5s cubic-bezier(.2,.8,.2,1) both}
+.hstrip{animation:fadeUp 1.2s .7s cubic-bezier(.2,.8,.2,1) both}
+@supports (animation-timeline:view()){
+.rv .ln>span{animation:rise linear both;animation-timeline:view();animation-range:entry 10% cover 30%}
+.fu{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 0% cover 25%}
+.mrow.a{animation:slideL linear both;animation-timeline:view()}
+.mrow.b{animation:slideR linear both;animation-timeline:view()}
+.bimg{animation:bOpen linear both;animation-timeline:view();animation-range:entry 20% cover 50%}
+.brk .bl{animation:bL linear both;animation-timeline:view();animation-range:entry 20% cover 50%}
+.brk .br{animation:bR linear both;animation-timeline:view();animation-range:entry 20% cover 50%}
+.kc{animation:stair linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+.kbg{animation:blurIn linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+.frm .q,.fq .q{animation:lit linear both;animation-timeline:view();animation-range:entry 70% cover 45%}
+.pl{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+.pl:nth-child(2){animation-range:entry 10% cover 36%}.pl:nth-child(3){animation-range:entry 20% cover 42%}.pl:nth-child(4){animation-range:entry 30% cover 48%}
+.c1,.c3{animation:parA linear both;animation-timeline:view()}
+.c2{animation:parB linear both;animation-timeline:view()}
+.rmark{animation:spinM linear both;animation-timeline:view();animation-range:entry 0% cover 50%}
+.abig .ln>span,.fbig .ln>span{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 25%}
+.vf{animation:grow linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+.bar i em{animation:barG linear both;animation-timeline:view();animation-range:entry 20% cover 50%}
+.hs:nth-child(odd){animation:parS linear both;animation-timeline:view();animation-range:cover 30% exit 100%}
+}
+}
+
+/* Canvas view: the artboard frame is far taller than any real window, so every section shows finished and still. Play (full window) keeps every animation. */
+@media (min-height:2000px){
+.hh .ln>span,.hside,.hcta,.htrust,.hstrip,.rv .ln>span,.fu,.mrow,.bimg,.brk .bl,.brk .br,.kc,.kbg,.frm .q,.fq .q,.pl,.c1,.c2,.c3,.rmark,.abig .ln>span,.fbig .ln>span,.vf,.bar i em,.hs,.brow{animation:none!important}
+.mrow.b{margin-left:-420px}
+:root{--vw:14.4px}
+html{zoom:.423}
+}
+@media (max-width:900px) and (max-height:1999px){
+.wrap{padding:0 20px}
+.top{grid-template-columns:1fr auto;padding:16px 18px}.top nav,.top .rgt small,.top .mk{display:none}
+.hgrid{grid-template-columns:1fr;padding:60px 20px 0;gap:20px}
+.hh{font-size:64px;order:-1}
+.hstrip{grid-template-columns:1fr 1fr;margin-top:70px}.hs,.hs:nth-child(2),.hs:nth-child(4){height:200px;margin-top:0}.hs:nth-child(5){display:none}
+.nextc{top:-50px;right:16px}
+.crhd,.khd,.phd,.mhd,.kith,.thd{flex-direction:column;align-items:flex-start;padding-left:20px;padding-right:20px}
+.mrow{font-size:58px}
+.stats{grid-template-columns:1fr;margin:50px 20px 0}.stat{border-right:0;padding:24px 0 0;border-bottom:1px solid var(--line);padding-bottom:20px}
+.prob h2,.rhd h2,.reel h2,.mhd h2,.phd h2,.asm h2,.book h2{font-size:54px}
+.brk{height:240px}.brk svg{width:44px}
+.pains,.pil,.tg,.kgrid,.clips{grid-template-columns:1fr}
+.kbg{font-size:120px}.khd{padding-top:140px}
+.kg{grid-template-columns:1fr}.kc,.kc:nth-child(2),.kc:nth-child(3){margin-top:0;min-height:0}
+.pr-row{grid-template-columns:40px 1fr;gap:10px}.pr-row p,.pr-row .w,.pr-row .f,.pr-row .go,.pr-row .th{grid-column:2}.pr-row .th{display:none}
+.pr-row h3{font-size:32px}
+.rstage{height:auto;display:flex;flex-direction:column;gap:16px;padding:0 20px}.rmark{display:none}.case{position:relative;left:auto;right:auto;top:auto;width:100%}
+.abig,.fbig{font-size:64px}
+.abg,.asg,.bg2,.faq,.mg,.fcols{grid-template-columns:1fr;gap:40px}
+.tl{grid-template-columns:1fr 1fr}
+.fq{font-size:32px}
+.af,.form{grid-template-columns:1fr}
+.brow{font-size:56px}
+.fbar{flex-direction:column;gap:8px;padding:20px}
+}
+@media (max-width:900px) and (max-height:1999px){
+.hh{font-size:52px}.vf{aspect-ratio:4/5}.vf .vc b{font-size:22px}.vf .vt{display:none}.mr{grid-template-columns:minmax(0,1fr) 30px}.mr .t{grid-column:1/-1}
+.nextc{grid-column:1/-1;justify-self:start;position:relative;top:auto;right:auto;margin:0 0 4px}
+.hs,.case,.c1,.c2,.c3{animation:none!important}
+.case .mt{font-size:44px}
+}
+/* select arrow */
+.af select,.form select{-webkit-appearance:none;-moz-appearance:none;appearance:none;cursor:pointer;padding-right:30px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23241514' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right 4px center!important;background-size:12px 8px!important}
+</style>
+</head>
+<body>
+<div class="rc">
+
+<!-- 1 HEADER AND HERO -->
+<section class="hero" id="top" data-dc-ref="setHero">
+  <div class="cimg" data-dc-ref="setCimg" aria-hidden="true"><img class="act" src="/templates/premium/img/ae287c5147fdcca48fd150b7dd26b549.jpg" alt=""><img src="/templates/premium/img/bb34ef9fdcad8c79727464cc81b69fdf.jpg" alt=""><img src="/templates/premium/img/c1d8a6784a93891cef9473bbb64c809b.jpg" alt=""><img src="/templates/premium/img/a30dc3bda2bb1021264d063641086f5d.jpg" alt=""></div>
+  <header class="top">
+    <div class="lft"><a class="wm" href="#top">Ryan Caldwell</a><nav aria-label="Main"><a href="#keynotes">Keynotes</a><a href="#programmes">Programmes</a><a href="#about">About</a><a href="#results">Results</a><a href="#media">Media</a></nav></div>
+    <a class="mk" href="#top" aria-label="Ryan Caldwell, home"><svg class="mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="2.5" y="12.5" width="35" height="15" rx="7.5" stroke="currentColor" stroke-width="3.5"></rect><rect x="15" y="17" width="10" height="6" rx="3" fill="currentColor"></rect><path d="M20 3v7M20 30v7" stroke="currentColor" stroke-width="3.5"></path></svg></a>
+    <div class="rgt"><small>Chicago <b>·</b> CST</small><a class="ul" href="#contact">Contact</a><a class="btn" href="#contact">Book Ryan</a></div>
+  </header>
+  <div class="hgrid">
+    <p class="hside l">Leadership<br>keynote speaker<br>Former COO</p>
+    <div class="hhw" data-dc-ref="setHhw"><h1 class="d hh"><span class="ln"><span>Calm leaders</span></span><span class="ln"><span>build <i class="hin"><img src="/templates/premium/img/ae287c5147fdcca48fd150b7dd26b549.jpg" alt=""></i> teams</span></span><span class="ln"><span>that win under</span></span><span class="ln"><span>pressure.</span></span></h1><div class="d hh hh2" aria-hidden="true"><span class="ln"><span>Calm leaders</span></span><span class="ln"><span>build <i class="hin"><img src="/templates/premium/img/ae287c5147fdcca48fd150b7dd26b549.jpg" alt=""></i> teams</span></span><span class="ln"><span>that win under</span></span><span class="ln"><span>pressure.</span></span></div></div>
+    <p class="hside r">I spent 18 years running operations for teams of 4,000 people. Now I help leaders stay steady, decide faster and keep their best people when things get hard.</p>
+  </div>
+  <div class="hcta"><a class="btn" href="#contact">Check my availability <span class="ar">→</span></a><a class="btn ln2" href="#reel">▶ Watch me speak (2 min)</a></div>
+  <p class="htrust"><b>350+</b> keynotes · <b>22</b> countries · <b>4.9/5</b> average event rating</p>
+  <div class="hstrip">
+    <a class="nextc" href="#contact"><span>Next open date</span><b>18 Feb 2027</b></a>
+    <figure class="hs" style="margin: 0"><img src="/templates/premium/img/ae287c5147fdcca48fd150b7dd26b549.jpg" alt="Ryan Caldwell smiling in a dark blazer"><span class="pill">Ryan Caldwell</span></figure>
+    <figure class="hs" style="margin: 0"><img src="/templates/premium/img/bb34ef9fdcad8c79727464cc81b69fdf.jpg" alt="A full auditorium listening to a keynote"><span class="pill">Steady Under Pressure · 1,800 leaders</span></figure>
+    <figure class="hs" style="margin: 0"><img src="/templates/premium/img/a30dc3bda2bb1021264d063641086f5d.jpg" alt="A speaker leading a workshop for a seated group"><span class="pill">Leadership workshop</span></figure>
+    <figure class="hs" style="margin: 0"><img src="/templates/premium/img/ce95c4aa59ee66ba19282bc0c8098f2b.jpg" alt="A senior team around a meeting table with laptops"><span class="pill">Executive offsite</span></figure>
+    <figure class="hs" style="margin: 0"><img src="/templates/premium/img/24fa6bd94c60713f16cb64128d8b0811.jpg" alt="An audience clapping and smiling"><span class="pill">Change Without the Chaos</span></figure>
+  </div>
+</section>
+
+<!-- 2 CREDIBILITY STRIP -->
+<section class="cred">
+  <div class="crhd"><span class="ey">Trusted by</span><p class="fu" style="width: 278px">Leaders at these organisations have heard me speak.</p></div>
+  <div class="d mrow a" aria-label="Clients"><span>Northgate Bank</span><i></i><span>Meridian Health</span><i></i><span>Brightline Software</span><i></i><span>Halcyon Insurance</span><i></i><span>Corbel Retail</span><i></i></div>
+  <div class="d mrow o b" aria-hidden="true"><span>Atlas Freight</span><i></i><span>Kestrel Energy</span><i></i><span>Summit Ops Council</span><i></i><span>Larkspur Hotels</span><i></i><span>Union Ridge Credit</span><i></i><span>Atlas Freight</span><i></i></div>
+  <div class="stats">
+    <div class="stat fu"><b>350+</b><span>keynotes delivered</span></div>
+    <div class="stat fu"><b>120K+</b><span>leaders in the audience</span></div>
+    <div class="stat fu"><b>22</b><span>countries</span></div>
+  </div>
+</section>
+
+<!-- 3 THE LEADERSHIP PROBLEM -->
+<section class="prob">
+  <div class="wrap">
+    <span class="ey">Why leaders book me</span>
+    <h2 class="d rv"><span class="ln"><span>Promoted for the work.</span></span><span class="ln"><span>Not for leading people.</span></span></h2>
+    <div class="brk">
+      <svg class="bl" viewBox="0 0 120 420" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H120V44H44V376H120V420H0Z" fill="currentColor"></path></svg>
+      <figure class="bimg"><img src="/templates/premium/img/c1d8a6784a93891cef9473bbb64c809b.jpg" alt="A room of managers listening to a speaker on stage"></figure>
+      <svg class="br" viewBox="0 0 120 420" preserveAspectRatio="none" aria-hidden="true"><path d="M120 0H0V44H76V376H0V420H120Z" fill="currentColor"></path></svg>
+    </div>
+    <p class="pbody fu">Then the pressure hits. A reorg, a missed target, a team that stops talking. <span>Good people burn out or quietly leave. I've been that leader, and I've coached hundreds more through it.</span></p>
+    <div class="pains">
+      <div class="pc fu"><em>01</em><h3>Decisions stall.</h3><p>Everything waits for the person at the top.</p></div>
+      <div class="pc fu"><em>02</em><h3>Good people leave.</h3><p>Your best performers walk out over the manager, not the pay.</p></div>
+      <div class="pc fu"><em>03</em><h3>Change wears teams down.</h3><p>Every new plan lands on a team that is already tired.</p></div>
+    </div>
+    <p class="pnote fu">My talks give leaders <b>simple habits they can use on Monday morning.</b></p>
+  </div>
+</section>
+
+<!-- 4 SIGNATURE KEYNOTES -->
+<section class="keys" id="keynotes">
+  <p class="d kbg" aria-hidden="true">Keynotes</p>
+  <div class="khd"><h2>Three keynotes. One goal: steadier leaders.</h2><p>In person, virtual or hybrid. Every talk is tailored after a 30-minute planning call.</p></div>
+  <div class="kg">
+    <article class="kc">
+      <span class="ct">(1 – 3)</span><h3>Steady Under Pressure</h3><p class="pr">How calm leaders make better calls when everything is on fire.</p>
+      <dl class="kd"><dt>Best for</dt><dd>Leadership summits, sales kick-offs</dd><dt>Length</dt><dd>45–60 min</dd></dl>
+      <ul><li>The 10-minute reset before hard decisions</li><li>How to stop panic spreading down the chain</li><li>Saying "I don't know yet" without losing trust</li></ul>
+      <a class="ask" href="#contact">Ask about this talk <b>+</b></a>
+      <div class="ki"><img src="/templates/premium/img/bb34ef9fdcad8c79727464cc81b69fdf.jpg" alt="A keynote in a packed auditorium"></div>
+    </article>
+    <article class="kc">
+      <span class="ct">(2 – 3)</span><h3>Lead the Team You Have</h3><p class="pr">Get more from the people already in the room.</p>
+      <dl class="kd"><dt>Best for</dt><dd>New and mid-level managers</dd><dt>Length</dt><dd>45 min</dd></dl>
+      <ul><li>The 3 conversations every manager skips</li><li>Delegating outcomes, not tasks</li><li>Spotting burnout 6 weeks early</li></ul>
+      <a class="ask" href="#contact">Ask about this talk <b>+</b></a>
+      <div class="ki"><img src="/templates/premium/img/153b84d5a2fdbf6c0aaad4fd7ca1d87e.jpg" alt="Three colleagues laughing over laptops"></div>
+    </article>
+    <article class="kc">
+      <span class="ct">(3 – 3)</span><h3>Change Without the Chaos</h3><p class="pr">Keep people with you through reorgs, mergers and new strategy.</p>
+      <dl class="kd"><dt>Best for</dt><dd>HR conferences, change programmes</dd><dt>Length</dt><dd>60 min</dd></dl>
+      <ul><li>What people need to hear in the first 48 hours</li><li>Turning resistance into questions</li><li>The weekly rhythm that keeps change on track</li></ul>
+      <a class="ask" href="#contact">Ask about this talk <b>+</b></a>
+      <div class="ki"><img src="/templates/premium/img/e62acdbe8a6641d2b295f08788e4f559.jpg" alt="Audience members raising their hands"></div>
+    </article>
+  </div>
+  <p class="kfmt fu"><b>Format:</b> in person, virtual or hybrid. Every talk is tailored to your industry and audience.</p>
+</section>
+
+<!-- 5 PROGRAMMES AND WORKSHOPS -->
+<section class="prog" id="programmes">
+  <div class="wrap">
+    <div class="phd"><div><span class="ey">Programmes and workshops</span><h2 class="d rv"><span class="ln"><span>Beyond the keynote</span></span></h2></div><p class="fu">A keynote sparks the change. These programmes make it stick.</p></div>
+    <a class="pr-row" href="#contact"><span class="n">01</span><h3>Leadership workshop</h3><p>Half-day, hands-on session built on the keynote, with a workbook.</p><span class="w">Teams of 20–60 managers</span><span class="f">In person or virtual</span><span class="go">→</span><span class="th"><img src="/templates/premium/img/a30dc3bda2bb1021264d063641086f5d.jpg" alt=""></span></a>
+    <a class="pr-row" href="#contact"><span class="n">02</span><h3>Executive offsite</h3><p>A full day with the senior team on decisions, roles and trust.</p><span class="w">C-suite and top 15 leaders</span><span class="f">In person</span><span class="go">→</span><span class="th"><img src="/templates/premium/img/7f8e4fafc1ceda7f7ba278efab4355bc.jpg" alt=""></span></a>
+    <a class="pr-row" href="#contact"><span class="n">03</span><h3>Manager development series</h3><p>6 live sessions over 3 months, 90 minutes each.</p><span class="w">New managers, cohorts of up to 40</span><span class="f">Virtual</span><span class="go">→</span><span class="th"><img src="/templates/premium/img/153b84d5a2fdbf6c0aaad4fd7ca1d87e.jpg" alt=""></span></a>
+    <a class="pr-row" href="#contact"><span class="n">04</span><h3>Keynote + fireside chat</h3><p>The talk, then a moderated Q&amp;A with your CEO on stage.</p><span class="w">Conferences and town halls</span><span class="f">In person or hybrid</span><span class="go">→</span><span class="th"><img src="/templates/premium/img/24fa6bd94c60713f16cb64128d8b0811.jpg" alt=""></span></a>
+    <div class="pcta"><a class="btn dk" href="#contact">Plan a programme with me <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- 6 MY LEADERSHIP FRAMEWORK -->
+<section class="frm">
+  <div class="wrap">
+    <span class="ey">The STEADY model</span>
+    <p class="big"><span class="q">Four habits behind every leader</span><span class="q">people want to follow.</span></p>
+    <p class="sub fu">I built this model from 18 years in operations and 300+ interviews with managers.</p>
+    <div class="pil">
+      <div class="pl"><span class="lt">S</span><h3>Stay calm</h3><p>Your mood sets the team's mood.</p><div class="hb"><b>Habit I teach</b>A 10-minute reset before every hard call</div></div>
+      <div class="pl"><span class="lt">T</span><h3>Tell the truth early</h3><p>Bad news gets worse with age.</p><div class="hb"><b>Habit I teach</b>Share what you know, what you don't, and when you'll know</div></div>
+      <div class="pl"><span class="lt">E</span><h3>Empower decisions</h3><p>Push choices to the people closest to the work.</p><div class="hb"><b>Habit I teach</b>Delegate the outcome, agree the limits</div></div>
+      <div class="pl"><span class="lt">D</span><h3>Do the follow-up</h3><p>Trust is built in the week after.</p><div class="hb"><b>Habit I teach</b>One 15-minute check-in per person, every week</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 RESULTS -->
+<section class="res" id="results">
+  <div class="rhd"><span class="ey">Results</span><h2 class="d rv"><span class="ln"><span>What changed</span></span><span class="ln"><span>after I spoke</span></span></h2></div>
+  <div class="rstage">
+    <svg class="rmark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="2.5" y="12.5" width="35" height="15" rx="7.5" stroke="currentColor" stroke-width="3.5"></rect><rect x="15" y="17" width="10" height="6" rx="3" fill="currentColor"></rect><path d="M20 3v7M20 30v7" stroke="currentColor" stroke-width="3.5"></path></svg>
+    <div class="case c1"><div class="ci"><img src="/templates/premium/img/7f8e4fafc1ceda7f7ba278efab4355bc.jpg" alt="Managers taking notes around a table"><span class="pill">Regional bank · 900 managers</span></div><div class="cb"><div class="mt">+18 <small>pts</small></div><p><b>Employee trust score in 6 months.</b> Low trust after a merger. Change Without the Chaos keynote + 3 workshops.</p></div></div>
+    <div class="case c2"><div class="ci"><img src="/templates/premium/img/153b84d5a2fdbf6c0aaad4fd7ca1d87e.jpg" alt="A software team working together"><span class="pill">Software company · 250 leaders</span></div><div class="cb"><div class="mt">3 wks → 6 days</div><p><b>Project approval time.</b> Slow decisions, everything escalated. Steady Under Pressure + executive offsite.</p></div></div>
+    <div class="case c3"><div class="ci"><img src="/templates/premium/img/e62acdbe8a6641d2b295f08788e4f559.jpg" alt="Healthcare leaders raising hands in a session"><span class="pill">Hospital group · 400 nurse leaders</span></div><div class="cb"><div class="mt">−11%</div><p><b>Voluntary turnover the next year.</b> Burnout and staff leaving. Lead the Team You Have + manager series.</p></div></div>
+  </div>
+  <p class="rnote">Results reported by each client after the programme.</p>
+</section>
+
+<!-- 8 ABOUT ME -->
+<section class="about" id="about">
+  <h2 class="d abig"><span class="ln"><span>Ryan Caldwell</span></span></h2>
+  <div class="wrap abg">
+    <div class="aph fu"><img src="/templates/premium/img/ae287c5147fdcca48fd150b7dd26b549.jpg" alt="Portrait of Ryan Caldwell"><span class="pill">Former COO · 18 years in operations</span></div>
+    <div class="fu">
+      <span class="ey">About me</span>
+      <h3>I learned leadership the hard way, on the operations floor.</h3>
+      <p>I started as a shift supervisor at 23. By 38 I was COO of a logistics company with 4,000 people across 9 sites. I made every leadership mistake there is, and I kept notes on what fixed them.</p>
+      <p>Those notes became my talks. Since 2018 I've spoken to more than 120,000 leaders, from first-time managers to boards.</p>
+      <div class="chips"><span>Former COO, 18 years in operations</span><span>MBA</span><span>Certified executive coach</span><span>TEDx speaker</span><span>Author of the Steady Leader letter</span></div>
+    </div>
+  </div>
+  <div class="wrap"><div class="tl">
+    <div class="fu"><b>2006</b><span>First management role</span></div>
+    <div class="fu"><b>2014</b><span>COO at 38</span></div>
+    <div class="fu"><b>2018</b><span>First paid keynote</span></div>
+    <div class="fu"><b>2022</b><span>TEDx talk</span></div>
+    <div class="fu"><b>Today</b><span>350+ keynotes in 22 countries</span></div>
+  </div></div>
+</section>
+
+<!-- 9 SPEAKING REEL -->
+<section class="reel" id="reel">
+  <div class="wrap">
+    <span class="ey">Speaking reel</span>
+    <h2 class="d rv"><span class="ln"><span>See me on stage</span></span></h2>
+    <a class="vf" href="#reel" aria-label="Play the speaking reel, 2 minutes 30 seconds"><img src="/templates/premium/img/bb34ef9fdcad8c79727464cc81b69fdf.jpg" alt="Keynote at a 2,000-person leadership summit"><i class="vcorner a"></i><i class="vcorner b"></i><i class="vcorner c"></i><i class="vcorner e"></i><span class="pl2"><svg width="46" height="46" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l14 8-14 8z"></path></svg></span><span class="vc"><b>Steady Under Pressure</b><span>Live at a 2,000-person leadership summit</span></span><span class="vt">2:30</span></a>
+    <div class="clips">
+      <a class="clp" href="#reel"><b>The 10-minute reset</b><span>1:10</span></a>
+      <a class="clp" href="#reel"><b>Why your team stopped telling you things</b><span>0:55</span></a>
+      <a class="clp" href="#reel"><b>Q&amp;A with 600 managers</b><span>2:05</span></a>
+    </div>
+    <p class="rline">Full-length recordings are available on request.</p>
+  </div>
+</section>
+
+<!-- 10 TESTIMONIALS -->
+<section class="tst">
+  <div class="wrap">
+    <div class="thd"><span class="ey">What planners and leaders say</span><div class="rate"><b>4.9</b><span>out of 5<br>average event rating</span></div></div>
+    <p class="fq"><span class="q">“Ryan was the highest-rated session of our</span><span class="q">conference two years running. Our managers</span><span class="q">still use his reset every week.”</span></p>
+    <div class="fby fu"><img src="/templates/premium/img/22a98f4e85d605c0510edc050591f9ea.jpg" alt="Portrait of Priya Raman"><div><b>Priya Raman</b><span>Head of Events, Northgate Bank</span></div></div>
+    <div class="tg">
+      <div class="tc fu"><blockquote>“He spoke like someone who has actually run a team, because he has.”</blockquote><div class="who"><img src="/templates/premium/img/3e2b611e7bbf751947dd7d43a3d10ced.jpg" alt="Portrait of Daniel Ortiz"><div><b>Daniel Ortiz</b><span>VP People, Brightline Software</span></div></div></div>
+      <div class="tc fu"><blockquote>“The easiest speaker I've ever booked. He tailored every example to our industry.”</blockquote><div class="who"><span class="ini">EM</span><div><b>Elise Moreau</b><span>Conference Director, Summit HR Association</span></div></div></div>
+      <div class="tc fu"><blockquote>“Our leadership team changed how we run Monday meetings the week after.”</blockquote><div class="who"><span class="ini">TB</span><div><b>Tom Becker</b><span>CEO, Corbel Retail Group</span></div></div></div>
+      <div class="tc fu"><blockquote>“Practical, funny and honest. Exactly what our new managers needed.”</blockquote><div class="who"><img src="/templates/premium/img/6f92de80427ab97431edd428e1b827a7.jpg" alt="Portrait of Amara Okafor"><div><b>Amara Okafor</b><span>L&amp;D Lead, Meridian Health</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 FREE LEADERSHIP ASSESSMENT -->
+<section class="asm">
+  <div class="wrap asg">
+    <div>
+      <span class="ey">Free leadership assessment</span>
+      <h2 class="d rv"><span class="ln"><span>How steady is</span></span><span class="ln"><span>your leadership?</span></span></h2>
+      <p class="bd fu">Take my 12-question STEADY check. It takes 4 minutes and shows which of the 4 habits is holding your team back.</p>
+      <form class="af">
+        <label>First name<input type="text" placeholder="Jordan"></label>
+        <label>Work email<input type="email" placeholder="jordan@company.com"></label>
+        <label>Job title<select><option>Team lead</option><option selected="">Manager</option><option>Director</option><option>Executive</option></select></label>
+        <button class="btn" type="submit">Get my score <span class="ar">→</span></button>
+      </form>
+      <p class="small">Free. Your results arrive by email. Unsubscribe any time.</p>
+    </div>
+    <div class="score fu">
+      <div class="sh"><span>Sample result<br>STEADY score</span><b>66<small>/100</small></b></div>
+      <div class="bar"><div><span>Stay calm</span><span>82</span></div><i><em style="width: 82%"></em></i></div>
+      <div class="bar"><div><span>Tell the truth early</span><span>64</span></div><i><em style="width: 64%"></em></i></div>
+      <div class="bar"><div><span>Empower decisions</span><span>48</span></div><i><em style="width: 48%"></em></i></div>
+      <div class="bar"><div><span>Do the follow-up</span><span>71</span></div><i><em style="width: 71%"></em></i></div>
+      <p class="fa">Focus area: <b>Empower decisions</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- 12 MEDIA AND PODCAST -->
+<section class="med" id="media">
+  <div class="wrap">
+    <div class="mhd"><div><span class="ey">Media and podcast</span><h2 class="d rv"><span class="ln"><span>In the media</span></span></h2></div></div>
+    <div class="mg">
+      <a class="mf fu" href="#media"><img src="/templates/premium/img/e77c7df84c73e67fa079ddc09d21d279.jpg" alt="Podcast recording with a microphone"><div class="in"><span class="pill" style="background: var(--red)">Podcast · The Operator's Hour</span><h3>The 10-minute reset that saved my career</h3><p>A 40-minute conversation on staying calm when the plan falls apart.</p><span class="btn">Listen <span class="ar">→</span></span></div></a>
+      <div class="ml">
+        <a class="mr fu" href="#media"><span class="t">Article</span><div><h4>Why your best managers are burning out</h4><span>Leadership Weekly · Oct 2026</span></div><span class="go">→</span></a>
+        <a class="mr fu" href="#media"><span class="t">Interview</span><div><h4>Leading through layoffs with honesty</h4><span>Morning Desk Radio · Aug 2026</span></div><span class="go">→</span></a>
+        <a class="mr fu" href="#media"><span class="t">Podcast</span><div><h4>What operations taught me about people</h4><span>People &amp; Work Podcast · Jun 2026</span></div><span class="go">→</span></a>
+        <div class="seen"><small>As seen in</small><span>Leadership Weekly</span><span>Midwest Business Review</span><span>Morning Desk Radio</span></div>
+        <p class="press">Media requests: <a class="ul" href="#contact">press@ryancaldwell.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 SPEAKER KIT -->
+<section class="kit">
+  <div class="wrap">
+    <div class="kith"><div><span class="ey">For planners</span><h2 class="d rv"><span class="ln"><span>Speaker kit</span></span></h2></div><a class="btn" href="#top">Download the full kit (ZIP) <span class="ar">↓</span></a></div>
+    <div class="kgrid">
+      <a class="kf fu" href="#top"><div class="tp"><em>DOCX</em><span class="dl">↓</span></div><div><h3>Bios</h3><p>50, 100 and 250 words</p></div></a>
+      <a class="kf fu" href="#top"><div class="tp"><em>ZIP</em><span class="dl">↓</span></div><div><h3>Headshots and stage photos</h3><p>10 high-res images</p></div></a>
+      <a class="kf fu" href="#top"><div class="tp"><em>PDF</em><span class="dl">↓</span></div><div><h3>Keynote outlines</h3><p>All 3 talks with takeaways</p></div></a>
+      <a class="kf fu" href="#top"><div class="tp"><em>PDF</em><span class="dl">↓</span></div><div><h3>Host introduction</h3><p>A 60-second script</p></div></a>
+      <a class="kf fu" href="#top"><div class="tp"><em>PDF</em><span class="dl">↓</span></div><div><h3>Tech rider</h3><p>Mic, screen and stage needs</p></div></a>
+      <a class="kf fu" href="#top"><div class="tp"><em>PDF</em><span class="dl">↓</span></div><div><h3>Promo copy</h3><p>For event pages and social posts</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- 14 BOOKING FORM AND FAQ -->
+<section class="book" id="contact">
+  <div class="wrap">
+    <div class="bg2">
+      <div>
+        <span class="ey">Book Ryan</span>
+        <h2 class="d rv"><span class="ln"><span>Let's make your</span></span><span class="ln"><span>leaders steadier.</span></span></h2>
+        <p class="lead fu">I reply personally within 2 business days. Or email <a class="ul" href="#contact">book@ryancaldwell.com</a></p>
+        <div class="dates fu">
+          <div class="dh">Next available dates <span>Updated December 2026</span></div>
+          <div class="dt"><b>18<small>FEB 2027</small></b><div class="w">Thursday<span>Chicago, in person or virtual</span></div><span class="st">Open</span></div>
+          <div class="dt"><b>04<small>MAR 2027</small></b><div class="w">Thursday<span>North America, in person</span></div><span class="st">Open</span></div>
+          <div class="dt"><b>25<small>MAR 2027</small></b><div class="w">Thursday<span>Europe, in person</span></div><span class="st h">On hold</span></div>
+          <div class="dt"><b>15<small>APR 2027</small></b><div class="w">Thursday<span>Virtual keynote</span></div><span class="st">Open</span></div>
+        </div>
+      </div>
+      <form class="form fu">
+        <label>Name<input type="text" placeholder="Priya Raman"></label>
+        <label>Work email<input type="email" placeholder="priya@northgatebank.com"></label>
+        <label>Organisation<input type="text" placeholder="Northgate Bank"></label>
+        <label>Event date<input type="text" placeholder="18 Feb 2027"></label>
+        <label>Format<select><option selected="">In person</option><option>Virtual</option><option>Hybrid</option></select></label>
+        <label>Audience size<select><option>Under 100</option><option selected="">100–500</option><option>500–2,000</option><option>2,000+</option></select></label>
+        <label>Audience type<select><option>Executives</option><option selected="">Managers</option><option>All staff</option></select></label>
+        <label>Budget range<select><option>Under $10,000</option><option selected="">$10,000–$20,000</option><option>$20,000+</option></select></label>
+        <label class="full">Tell me about your event<textarea placeholder="Annual leadership summit in Chicago. 400 managers after a big reorg, and we want them leaving with habits they'll actually use."></textarea></label>
+        <div class="sub"><span>No obligation. I'll check the date first.</span><button class="btn" type="submit">Send booking request <span class="ar">→</span></button></div>
+      </form>
+    </div>
+    <div class="faq">
+      <div><span class="ey">FAQ</span><h2 class="d rv"><span class="ln"><span>Questions</span></span></h2></div>
+      <div class="fu">
+        <details open=""><summary>What is your speaking fee?<b>+</b></summary><p>My keynote fee starts at $12,500 plus travel. Workshops and programmes are quoted after a call.</p></details>
+        <details><summary>Can you tailor the talk to our industry?<b>+</b></summary><p>Yes. Every booking includes a 30-minute planning call and examples from your sector.</p></details>
+        <details><summary>Do you speak virtually?<b>+</b></summary><p>Yes, from my studio, on Zoom, Teams or your event platform.</p></details>
+        <details><summary>Can you work with our senior team after the keynote?<b>+</b></summary><p>Yes. Executive offsites and manager series are listed under Programmes.</p></details>
+        <details><summary>How far ahead should we book?<b>+</b></summary><p>3 to 6 months for conferences. I sometimes have short-notice dates.</p></details>
+        <details><summary>Do you travel internationally?<b>+</b></summary><p>Yes. I've spoken in 22 countries.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 NEWSLETTER AND FOOTER -->
+<footer class="foot">
+  <h2 class="d fbig"><span class="ln"><span>Stay steady.</span></span></h2>
+  <div class="nl">
+    <svg class="mk" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="2.5" y="12.5" width="35" height="15" rx="7.5" stroke="currentColor" stroke-width="3.5"></rect><rect x="15" y="17" width="10" height="6" rx="3" fill="currentColor"></rect><path d="M20 3v7M20 30v7" stroke="currentColor" stroke-width="3.5"></path></svg>
+    <h3>The Steady Leader letter</h3>
+    <p>One practical leadership habit, every Tuesday, in under 3 minutes. Join 14,000 leaders.</p>
+    <form class="nf"><label for="rc-nl" style="position: absolute; left: -9999px">Work email</label><input id="rc-nl" type="email" placeholder="you@company.com"><button class="btn" type="submit">Subscribe</button></form>
+    <p class="gift">Free when you join: the 1-page STEADY checklist (PDF)</p>
+  </div>
+  <div class="band" aria-hidden="true"><div class="d brow"><span>book@ryancaldwell.com <svg viewBox="0 0 40 40" fill="none"><rect x="2.5" y="12.5" width="35" height="15" rx="7.5" stroke="currentColor" stroke-width="3.5"></rect><rect x="15" y="17" width="10" height="6" rx="3" fill="currentColor"></rect><path d="M20 3v7M20 30v7" stroke="currentColor" stroke-width="3.5"></path></svg></span><span>book@ryancaldwell.com <svg viewBox="0 0 40 40" fill="none"><rect x="2.5" y="12.5" width="35" height="15" rx="7.5" stroke="currentColor" stroke-width="3.5"></rect><rect x="15" y="17" width="10" height="6" rx="3" fill="currentColor"></rect><path d="M20 3v7M20 30v7" stroke="currentColor" stroke-width="3.5"></path></svg></span><span>book@ryancaldwell.com <svg viewBox="0 0 40 40" fill="none"><rect x="2.5" y="12.5" width="35" height="15" rx="7.5" stroke="currentColor" stroke-width="3.5"></rect><rect x="15" y="17" width="10" height="6" rx="3" fill="currentColor"></rect><path d="M20 3v7M20 30v7" stroke="currentColor" stroke-width="3.5"></path></svg></span><span>book@ryancaldwell.com <svg viewBox="0 0 40 40" fill="none"><rect x="2.5" y="12.5" width="35" height="15" rx="7.5" stroke="currentColor" stroke-width="3.5"></rect><rect x="15" y="17" width="10" height="6" rx="3" fill="currentColor"></rect><path d="M20 3v7M20 30v7" stroke="currentColor" stroke-width="3.5"></path></svg></span></div></div>
+  <div class="fcols">
+    <div><a class="wm" href="#top" style="color: var(--bg)">Ryan Caldwell</a><p style="margin-top: 12px">Leadership keynote speaker and former COO, based in Chicago.</p><div class="fbtns"><a class="btn dk" href="#contact">Book Ryan</a><a class="btn dk" href="#top" style="background: transparent; box-shadow: inset 0 0 0 1.5px var(--bg); color: var(--bg)">Take the free assessment</a></div></div>
+    <div><h4>Explore</h4><a class="l ul" href="#keynotes">Keynotes</a><a class="l ul" href="#programmes">Programmes</a><a class="l ul" href="#about">About</a><a class="l ul" href="#results">Results</a><a class="l ul" href="#media">Media</a><a class="l ul" href="#top">Speaker kit</a><a class="l ul" href="#contact">Contact</a></div>
+    <div><h4>Social</h4><a class="l ul" href="#top">LinkedIn</a><a class="l ul" href="#top">YouTube</a><a class="l ul" href="#top">Instagram</a></div>
+    <div><h4>Contact</h4><a class="l ul" href="#contact">book@ryancaldwell.com</a><a class="l ul" href="#media">press@ryancaldwell.com</a></div>
+  </div>
+  <div class="fbar"><span>© 2026 Ryan Caldwell</span><span><a class="ul" href="#top">Privacy</a> · <a class="ul" href="#top">Back to top ↑</a></span></div>
+</footer>
+</div>
+<script>window.DCLogic=class{constructor(p){this.props=p||{};this.state={};}setState(p){Object.assign(this.state,typeof p==="function"?p(this.state):p);if(window.__dcApply)window.__dcApply();}};</script>
+<script>
+class Component extends DCLogic {
+  componentDidMount() {
+    // Canvas view (artboard taller than any window) and touch screens: no cursor image.
+    if (window.innerHeight >= 2000) return;
+    if (!window.matchMedia || !window.matchMedia('(hover: hover)').matches) return;
+    const hero = this.heroEl, box = this.cimgEl, wrap = this.hhwEl;
+    if (!hero || !box || !wrap) return;
+    const copy = wrap.querySelector('.hh2');
+    const imgs = Array.from(box.querySelectorAll('img'));
+    const W = 300, H = 340, HIDE = 'inset(0 100% 100% 0)';
+    let i = 0, tx = 0, ty = 0, x = 0, y = 0, on = false, raf = 0;
+    // A new photo every 3 seconds.
+    this.iv = setInterval(() => {
+      imgs[i].classList.remove('act');
+      i = (i + 1) % imgs.length;
+      imgs[i].classList.add('act');
+    }, 3000);
+    // Positions are worked out in the hero's own CSS pixels, so page zoom does not throw them off.
+    const local = (cx, cy) => {
+      const r = hero.getBoundingClientRect(), k = hero.offsetWidth / r.width;
+      return [(cx - r.left) * k, (cy - r.top) * k, r, k];
+    };
+    const tick = () => {
+      x += (tx - x) * 0.2; y += (ty - y) * 0.2;
+      const l = x - W / 2, t = y - H / 2;
+      box.style.transform = 'translate(' + l + 'px,' + t + 'px)';
+      const hr = hero.getBoundingClientRect(), k = hero.offsetWidth / hr.width, wr = wrap.getBoundingClientRect();
+      const wl = (wr.left - hr.left) * k, wt = (wr.top - hr.top) * k, ww = wr.width * k, wh = wr.height * k;
+      // The white copy of the headline shows only where it sits over the photo.
+      copy.style.clipPath = on
+        ? 'inset(' + Math.max(0, t - wt) + 'px ' + Math.max(0, ww - (l + W - wl)) + 'px ' + Math.max(0, wh - (t + H - wt)) + 'px ' + Math.max(0, l - wl) + 'px)'
+        : HIDE;
+      raf = (Math.abs(tx - x) > 0.3 || Math.abs(ty - y) > 0.3) ? requestAnimationFrame(tick) : 0;
+    };
+    this.onMove = (e) => {
+      const p = local(e.clientX, e.clientY);
+      tx = p[0]; ty = p[1];
+      if (!on) { on = true; x = tx; y = ty; box.classList.add('on'); }
+      if (!raf) raf = requestAnimationFrame(tick);
+    };
+    this.onLeave = () => { on = false; box.classList.remove('on'); copy.style.clipPath = HIDE; };
+    hero.addEventListener('pointermove', this.onMove);
+    hero.addEventListener('pointerleave', this.onLeave);
+    this.cleanup = () => {
+      clearInterval(this.iv);
+      cancelAnimationFrame(raf);
+      hero.removeEventListener('pointermove', this.onMove);
+      hero.removeEventListener('pointerleave', this.onLeave);
+    };
+  }
+  componentWillUnmount() {
+    if (this.cleanup) this.cleanup();
+  }
+  renderVals() {
+    return {
+      setHero: (e) => { this.heroEl = e; },
+      setCimg: (e) => { this.cimgEl = e; },
+      setHhw: (e) => { this.hhwEl = e; },
+    };
+  }
+}
+
+</script>
+<script>(function(){var c=new Component({});function apply(){var v=c.renderVals()||{};document.querySelectorAll("[data-dc-ref]").forEach(function(e){if(e.__dcr)return;var f=v[e.getAttribute("data-dc-ref")];if(typeof f==="function"){f(e);e.__dcr=1;}});document.querySelectorAll("[data-dc-cls]").forEach(function(e){var k=e.getAttribute("data-dc-cls"),p=e.__dcc||"",n=v[k]||"";if(p)e.classList.remove(p);if(n)e.classList.add(n);e.__dcc=n;});}window.__dcApply=apply;apply();if(c.componentDidMount)c.componentDidMount();})();</script>
+</body>
+</html>

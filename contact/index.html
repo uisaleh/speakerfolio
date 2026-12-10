@@ -614,7 +614,7 @@ function sfUpload(self, pr, n) {
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { now: Date.now(), bar: true, menu: false, hero: 1, pv: -1, dev: 'desk', vw: 1440, tip: -1, faq: 0, tab: 'site', plan: 'free', social: false, tpl: -1, err: {}, done: '', who: '', mail: '', ref: '', by: '', live: '' };
+    this.state = { now: Date.now(), bar: true, menu: false, hero: 1, pv: -1, dev: 'desk', vw: 1440, tip: -1, faq: 0, tab: 'site', plan: 'free', social: false, tpl: -1, ptpl: '', err: {}, done: '', who: '', mail: '', ref: '', by: '', live: '' };
     this.offerAt = Date.now();
   }
   componentDidMount() {
@@ -756,11 +756,11 @@ class Component extends DCLogic {
       socOn: st.social, socBox: st.social ? '#14161a' : '#ffffff',
       socNote: premium ? '20 posts a month in your brand. Your first month is included with Premium, then $40 a month.' : '20 posts a month in your brand for $40 a month. Stop any month.',
       toggleSocial: function () { self.setState({ social: !st.social }); },
-      tplPicked: st.tpl >= 0, tplBanner: st.tpl >= 0 ? 'Template selected: ' + TPLS[st.tpl].name : '', clearTpl: function () { self.setState({ tpl: -1 }); },
+      tplPicked: st.tpl >= 0 || !!st.ptpl, tplBanner: st.ptpl ? 'Premium template selected: ' + st.ptpl : (st.tpl >= 0 ? 'Template selected: ' + TPLS[st.tpl].name : ''), clearTpl: function () { self.setState({ tpl: -1, ptpl: '' }); },
       tplChips: [{ name: 'Pick for me', i: -1 }].concat(TPLS.map(function (x, i) { return { name: x.name, i: i }; })).map(function (c) {
-        var on = st.tpl === c.i;
+        var on = !st.ptpl && st.tpl === c.i;
         return { name: c.name, hasThumb: c.i >= 0, thumb: c.i >= 0 ? '/assets/thumbs/v4/' + TPLS[c.i].slug + '-desktop.webp' : '', on: on ? 'true' : 'false', bg: on ? '#14161a' : '#ffffff', fg: on ? '#ffffff' : '#14161a', bd: on ? '#14161a' : 'rgba(20,22,26,0.24)',
-          pick: function () { self.setState({ tpl: c.i }); } };
+          pick: function () { self.setState({ tpl: c.i, ptpl: '' }); } };
       }),
 
       vFiles: sfFileRows(self, 'v'), qFiles: sfFileRows(self, 'q'),
@@ -780,10 +780,10 @@ class Component extends DCLogic {
         if (Object.keys(e).length) { showErr(e, [['name', 'v-name'], ['email', 'v-email'], ['li', 'v-li'], ['yt', 'v-yt']]); return; }
         var now = Date.now(), ref = 'SF-' + String(1000 + Math.floor(now / 1000) % 9000);
         store('speakerfolio_applications', { id: ref, submitted: now, quick: true, source: 'v2', name: f.name, email: f.email, city: '', positioning: '', topics: [], formats: [],
-          plan: premium ? 'Premium' : 'Free', socialPosts: st.social, template: st.tpl >= 0 ? TPLS[st.tpl].name : 'We pick for them', talks: [], shortBio: '',
+          plan: premium ? 'Premium' : 'Free', socialPosts: st.social, template: st.ptpl ? st.ptpl + ' (Premium template)' : (st.tpl >= 0 ? TPLS[st.tpl].name : 'We pick for them'), talks: [], shortBio: '',
           links: { linkedin: f.li, youtube: '', video: f.yt, website: '', instagram: '', x: '', bookingLink: '' }, bookingEmail: f.email, hasPhoto: false, status: 'new' });
         var vf = self._vf || [], note = val('v-note');
-        if (window.sfSend) { sfUpload(self, window.sfSend('Website request', { Name: f.name, Email: f.email, LinkedIn: f.li, YouTube: f.yt || '-', Plan: premium ? 'Premium' : 'Free', 'Social media design': st.social ? 'Yes' : 'No', Template: st.tpl >= 0 ? TPLS[st.tpl].name : 'Pick for me', Note: note || '-', Reference: ref }, vf), vf.length); }
+        if (window.sfSend) { sfUpload(self, window.sfSend('Website request', { Name: f.name, Email: f.email, LinkedIn: f.li, YouTube: f.yt || '-', Plan: premium ? 'Premium' : 'Free', 'Social media design': st.social ? 'Yes' : 'No', Template: st.ptpl ? st.ptpl + ' (Premium template)' : (st.tpl >= 0 ? TPLS[st.tpl].name : 'Pick for me'), Note: note || '-', Reference: ref }, vf), vf.length); }
         self._vf = [];
         self.setState({ done: 'site', err: {}, who: f.name, mail: f.email, ref: ref, by: fmtDay(addWorkingDays(now, 2)), live: fmtDay(addWorkingDays(now, 3)) });
         goTo('start', 60);
