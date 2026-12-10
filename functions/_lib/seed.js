@@ -855,6 +855,40 @@ export const SEEDS = [
     links: { website: 'https://jeffhatch.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/jeff-hatch-b0295a191', instagram: 'https://www.instagram.com/oldkidhatch/' },
     bookingEmail: 'artbyhatch@gmail.com',
     published: true, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-6911, Free plan, Headliner template), 7 Dec 2026. Reviewed the private preview and approved publication by email, 7 Dec 2026.'
+  },
+  {
+    name: 'Rich “Trigger” Bontrager',
+    slug: 'rich-bontrager',
+    photo: '/assets/seed/rich-bontrager.webp',
+    headline: 'America’s Leadership Broadcaster™. Leadership communication strategist and keynote speaker with 35+ years in broadcasting, creator of Lead Through The Lens™ and the H.E.A.R.T. Method™',
+    speakerType: 'Keynote speaker and workshop facilitator',
+    topics: ['Leadership', 'Communication', 'HR and culture'],
+    formats: ['Keynote', 'Workshop', 'Virtual'],
+    location: 'Washington, DC area, USA',
+    languages: 'English',
+    travel: 'In-person and virtual events',
+    audience: 'Corporate event planners, association conferences, HR and learning leaders, executives and leadership teams',
+    fee: '',
+    shortBio: 'Rich “Trigger” Bontrager is America’s Leadership Broadcaster™, a leadership communication strategist and keynote speaker with more than 35 years of broadcast experience.',
+    bio: "Rich “Trigger” Bontrager is America’s Leadership Broadcaster™, a leadership communication strategist, keynote speaker and working broadcaster based in the Washington, DC area.\nHe grew up with a severe stutter and went on to build a career of more than 35 years in professional broadcasting as a talk show host, play-by-play announcer, producer and voice talent for national brands. He is the executive producer and host of The Rock The Stage Show.\nHe created Lead Through The Lens™ and the H.E.A.R.T. Method™, which bring the disciplines of professional broadcasting to leadership communication, and helps executives, leadership teams and organizations build trust and communicate with clarity, in person and on camera.",
+    talks: [
+      { title: 'Lead Through The Lens™', format: 'Keynote', length: '',
+        summary: 'Signature keynote. Lead confidently, connect deeply: how leaders apply the H.E.A.R.T. Method™ to communicate with clarity, authentic presence and human connection, in the room and through the camera.', takeaways: ['Sharpen the message', 'Connect in the room and through the camera', 'Give people a clear next step'] },
+      { title: 'Every Leader Is Now a Broadcaster', format: 'Keynote', length: '',
+        summary: 'Leaders now lead through video calls, stages, town halls, podcasts and media interviews. The habits of professional broadcasting for leaders who communicate on camera every day.', takeaways: [] },
+      { title: 'Communicate to Connect', format: 'Keynote or workshop', length: '',
+        summary: 'Built on the H.E.A.R.T. Method™: why leaders need stronger connections, not louder voices, and practical tools to build trust.', takeaways: ['Renewed perspective on the power of human connection', 'Practical communication tools they can use right away', 'Greater confidence in leading through conversations', 'A clear path to building trust and stronger relationships'] }
+    ],
+    video: 'https://www.youtube.com/watch?v=hxOFz9vbC6s',
+    videoTitle: 'Rich “Trigger” Bontrager, 2027 official speaker reel',
+    events: [],
+    quotes: [
+      { quote: 'I highly recommend working with Trigger Bontrager as he is a world-class professional who is at the top of his field.', name: 'Scott Love', role: 'President, Attorney Search Group' },
+      { quote: 'Trigger is a wealth of information and my media “go to guru” as his experience and insight is invaluable.', name: 'Chuck Gallagher', role: 'Ethics Resource Group' }
+    ],
+    links: { website: 'https://richbontrager.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/rich-trigger-bontrager/', youtube: 'https://www.youtube.com/c/RichBontrager', instagram: 'https://www.instagram.com/rich_trigger_bontrager', facebook: 'https://www.facebook.com/RichTriggerBontrager' },
+    bookingEmail: 'rich@richbontrager.net',
+    published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-4807, Free plan, Headliner template), 10 Dec 2026. Private preview first, not published yet.'
   }
 ];
 
