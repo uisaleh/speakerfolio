@@ -4,6 +4,308 @@
 
 ---
 
+# Sales Trainer Website Examples That Convert Visitors into Bookings: 6 Layouts to Copy
+
+URL: https://speakerfolio.com/articles/sales-trainer-website-examples/
+Published: 2026-12-10 · Author: Saleh, Speakerfolio
+
+**The sales trainer website examples that convert visitors into bookings all do the same four things. They name the sales result in the first line, show a short menu of programmes with a starting price, put proof from sales leaders next to every claim, and give one clear next step: book a 20 or 30-minute call. Everything below is built around those four moves, with six example layouts you can copy. If you don't have a site yet, Speakerfolio builds sales trainers a free one-page website that already follows this structure.**
+
+> **Key takeaways**
+> - Sales leaders judge your site the way they judge a sales call: is this about my problem, is there proof, and what happens next?
+> - Lead with an outcome a VP of Sales already tracks, such as ramp time, win rate or pipeline coverage, not with your biography.
+> - Show three programmes at most, each with a format, group size and a "from" price. Hidden pricing slows bookings.
+> - One primary call to action, repeated, beats five different buttons. "Book a 30-minute planning call" works better than "Contact me".
+
+## Why most sales trainer websites don't get bookings
+
+Picture a Head of Sales at a 200-person software company. Her new SDRs are taking five months to hit quota, the board wants that number down, and she has been asked to find a sales trainer by Friday. She opens six tabs.
+
+The first site opens with "Passionate about helping people reach their potential." She closes it. The second has a photo slider, a blog, a podcast and a newsletter pop-up, but she can't find what a workshop costs or how long it lasts. The third says "Sales training for SDR teams. Cut ramp time with a 6-week programme built on your own calls." She reads the whole page and books a call.
+
+That third site isn't prettier. It is easier to buy from. Sales buyers are trained to qualify fast, and they qualify you the same way they qualify a prospect. Your website has about as long as a cold call opener to prove it's worth their time.
+
+The examples in this guide are composites. The names and businesses are fictional, but each layout is based on patterns that show up again and again on trainer sites that get booked: a clear outcome, a short offer, visible proof and a low-risk first step.
+
+## What sales buyers look for on a sales trainer website
+
+Before you look at the examples, it helps to know who is reading and what they type into Google or ask an AI assistant before they reach you.
+
+| Who is reading | What they search for | What they need to see in 30 seconds |
+|---|---|---|
+| VP or Head of Sales | "sales training for SDR teams", "sales trainer for B2B" | The result you deliver and the type of team you train |
+| Sales enablement manager | "sales enablement workshop", "discovery call training" | Programme format, length, group size, how it fits their methodology |
+| L&D or HR partner | "corporate sales training provider UK", "sales training company near me" | Price range, delivery options, supplier details, references |
+| Event or kick-off organiser | "sales kick-off speaker", "SKO keynote speaker" | Talk title, length, video, energy level, availability |
+| Founder of a small company | "sales coach for startup founders", "how to train my first sales hire" | Plain-language offer and an easy way to start small |
+
+Notice that none of these people search for your name. They search for a problem plus a format. That is why the best sales trainer websites put the problem and the format in the headline, page title and first paragraph.
+
+## 6 sales trainer website examples that convert
+
+Each example below shows the hero line, the structure of the page and the detail that makes it work. Take the parts that fit your business.
+
+### Example 1: The outcome-first homepage
+
+**Marcus Hale, B2B sales trainer, Leeds**
+
+Hero line: *"I help B2B sales teams shorten their sales cycle without discounting."*
+
+Subline: *"Workshops and 8-week programmes for account executives and sales managers in software, logistics and professional services."*
+
+Marcus's page reads like a good sales call. The first screen names a result (shorter cycles), a constraint the buyer cares about (no discounting) and the audience (AEs and managers in three named industries). Below the fold he lists three common problems in the buyer's own words: deals stalling after the demo, too many "let me check with my team" replies, and late-stage discounting to close the quarter.
+
+**What converts:** the problem list. A sales director reads "deals stall after the demo" and thinks "that's us." Recognition is the first step to a booking. Marcus then answers each problem with the programme that fixes it.
+
+**Steal this:** write three problems in the exact words your buyers use on discovery calls. If you've written them down in your CRM notes, you already have your homepage copy.
+
+### Example 2: The programme menu with prices
+
+**Priya Desai, discovery and qualification trainer, Toronto**
+
+Hero line: *"Better discovery calls. Fewer dead deals in your pipeline."*
+
+Priya's site does something many trainers avoid: it shows prices. Her programme section has three cards.
+
+| Programme | Format | Group size | From |
+|---|---|---|---|
+| Discovery Calls That Qualify | Half-day workshop | Up to 16 | CA$3,800 |
+| The 30-Day Discovery Sprint | Workshop plus 3 coaching calls | Up to 12 | CA$9,500 |
+| Manager Call Coaching | 4 sessions over 2 months | Sales managers | CA$7,200 |
+
+Each card ends with the same button: "Ask about this programme."
+
+**What converts:** the "from" prices filter buyers before the call, so Priya's calls are with people who can afford her. Buyers also tell her it saves them an awkward email. A Head of Sales with a budget of CA$10,000 can see in one glance which programme fits.
+
+**Steal this:** you don't need exact quotes. A "from" price and what changes the price (group size, travel, customisation) is enough. If you're not sure where to set your numbers, our guide to [sales training workshop fees](https://speakerfolio.com/articles/sales-trainer-workshop-fees/) covers typical ranges and what moves them.
+
+### Example 3: The proof-led page
+
+**Tom Okafor, sales management trainer, Manchester**
+
+Hero line: *"Sales managers who coach, not just inspect the forecast."*
+
+Tom's site is short on adjectives and long on evidence. Under each programme he places a case snapshot written in a consistent format:
+
+> **Client:** regional logistics company, 40 field sales reps
+>
+> **Problem:** managers spent Monday meetings reviewing the forecast line by line
+>
+> **What we did:** 2-day manager workshop and 6 weeks of call reviews
+>
+> **What changed:** managers now run a 15-minute deal review and one coaching conversation per rep per week
+
+**What converts:** specifics. The snapshot doesn't claim a percentage it can't support. It describes the change a sales director can picture on a Monday morning. Where Tom does have numbers from the client's own reports, he adds them with the source, for example "measured by the client's CRM, 6 months after the programme."
+
+**Steal this:** collect one case snapshot per programme. If you have client numbers, ask permission to use them and name the source. If you don't, describe the behaviour that changed. Our article on how to [show training results HR managers trust](https://speakerfolio.com/articles/show-training-results-hr-managers-trust/) has a simple template for this.
+
+### Example 4: The sales kick-off speaker and trainer hybrid
+
+**Claire Bennett, sales kick-off speaker and trainer, London**
+
+Hero line: *"Open your sales kick-off with energy. Leave with skills your team uses in Q1."*
+
+Many sales trainers also speak at sales kick-offs (SKOs) and annual conferences. Claire's site serves both buyers without confusing either. The top of the page has two clear paths:
+
+- **"Planning a sales kick-off?"** leads to her keynote, a 2-minute video and her typical SKO agenda (45-minute keynote plus a 90-minute breakout).
+- **"Training your sales team?"** leads to her workshops and programmes.
+
+**What converts:** the split. Event organisers want video and a talk title. Enablement managers want a programme outline. Claire lets each one self-select in the first scroll and doesn't make either read about the other.
+
+**Steal this:** if you do both, put the two paths side by side near the top. Use the buyer's language for each label ("sales kick-off", "team training"), not yours ("keynotes", "consulting").
+
+### Example 5: The niche specialist
+
+**Elena Ruiz, SDR and outbound trainer for SaaS, Austin**
+
+Hero line: *"Outbound training for SaaS SDR teams. Built on your own calls and sequences."*
+
+Elena trains one kind of team. Her site says so in the first five words, and every example, testimonial and programme name repeats it. The programmes are called "SDR Ramp in 30 Days", "Cold Call Clinic" and "Sequences That Get Replies."
+
+**What converts:** fit. A SaaS sales leader sees their team described exactly and stops comparing her with generalist trainers. Being specific also helps search engines and AI assistants match her to searches like "SDR training for SaaS companies", because the page says exactly that, many times, in natural sentences.
+
+**Steal this:** if 60% or more of your work is with one industry or one sales role, say so in the headline. You won't lose the other 40%. Generalist buyers still book specialists, and specialist buyers rarely book generalists.
+
+### Example 6: The one-page site that does the job
+
+**Jordan Pike, negotiation trainer, Dublin**
+
+Hero line: *"Negotiation training for sales teams who give away margin to close."*
+
+Jordan doesn't have a blog, a podcast or a membership. He has one page with seven sections: hero, problems, two programmes, a 90-second video, three testimonials from sales directors, a short bio and a booking form. It loads quickly on a phone and takes about two minutes to read.
+
+**What converts:** nothing gets in the way. Every section leads to the same booking form at the bottom, and the button text never changes. For a solo trainer who gets most work through referrals and LinkedIn, the site's job is to confirm the referral, not to replace it.
+
+**Steal this:** a one-page site is enough for most independent sales trainers. If you're starting out, build this first. You can add pages later when you have more programmes and more proof to show.
+
+## The conversion elements all six examples share
+
+Strip away the different names and industries and the same building blocks appear on every page. Use this as your build list.
+
+| Element | Where it goes | Why it gets bookings |
+|---|---|---|
+| Outcome headline | First screen | Tells the buyer in one line whether to keep reading |
+| Who you train | Directly under the headline | Lets the right buyer recognise their team |
+| Buyer problems in their words | Second section | Creates recognition, the start of every sale |
+| 2 to 3 programmes with format and "from" price | Middle of the page | Turns interest into a specific option to ask about |
+| Proof next to each claim | Beside programmes and in its own section | Answers "will this work for us?" |
+| Short video (60 to 120 seconds) | Near the top or beside your keynote | Shows how you run a room |
+| Photo of you training | Hero or about section | Buyers book people, not logos |
+| One primary call to action | Top, middle and bottom | Removes the "what do I do now?" moment |
+| Simple booking form | Bottom of the page | Captures the enquiry while interest is high |
+
+## How to write a hero line that sales leaders respond to
+
+Your hero line does more work than any other sentence on the site. Here is a formula that works for sales trainers:
+
+**[Result the buyer tracks] for [specific team], [the way you do it or the constraint you respect].**
+
+Some examples you can adapt:
+
+- "Faster ramp for new SDRs, using your own calls as the training material."
+- "Higher win rates for enterprise AEs, without adding steps to your sales process."
+- "Sales managers who coach every week, in 15 minutes per rep."
+- "Discovery calls that qualify out bad deals early, for B2B software teams."
+- "Negotiation skills that protect margin, for field sales teams in manufacturing."
+
+Then test it. Read the line to a sales leader you know and ask: "Would you know what I do and whether it's for your team?" If they hesitate, it's too vague.
+
+Lines to avoid: "Unlock your team's potential", "Transforming sales performance", "Sales training that makes a difference". None of these mention a result, a team or a method, so none of them give the buyer a reason to stay.
+
+## The booking path: buttons, forms and the first call
+
+A sales trainer website converts at the moment a buyer decides to contact you. Make that moment easy.
+
+### Use one primary call to action
+
+Pick one action and repeat it: "Book a 30-minute planning call" or "Check availability." Put it in the header, after your programmes and at the bottom. A secondary action, like downloading a programme outline, is fine, but give it a quieter style so it doesn't compete.
+
+### Keep the form short
+
+Ask only what you need to prepare for the call. Here are fields that work well for sales training enquiries:
+
+- Name
+- Work email
+- Company
+- Team size (dropdown: 1 to 10, 11 to 30, 31 to 100, 100+)
+- Sales role (dropdown: SDRs, AEs, account managers, sales managers, mixed)
+- What you'd like to improve (short text)
+- Preferred timing (dropdown: this quarter, next quarter, just exploring)
+
+Seven fields is the upper limit. If you need more detail, ask on the call.
+
+### Say what happens next
+
+Under the button, add one line: "I reply within one working day with two or three times for a 30-minute call. No obligation." Buyers fill in forms more readily when they know they won't be pushed into a sales sequence. That's ironic for a sales audience, but sales leaders are the most sceptical buyers of all.
+
+### Copyable example: a booking section
+
+> **Let's look at your team's sales numbers together.**
+>
+> Book a free 30-minute planning call. We'll talk about your team, the result you need this quarter and which programme fits. If I'm not the right trainer, I'll tell you and suggest someone who is.
+>
+> **Button: Book a planning call**
+>
+> I reply within one working day. No obligation, no automated follow-up emails.
+
+## Proof that sales buyers trust
+
+Sales leaders spend their days hearing claims from vendors. They discount anything without evidence. These types of proof carry the most weight on a sales trainer website, in rough order:
+
+1. **A testimonial from a named sales leader** with their role and company, describing a specific change. "Our managers now run deal reviews in 15 minutes instead of an hour" beats "Fantastic session, highly recommended."
+2. **A case snapshot** with the client type, problem, programme and change, like Tom's example above.
+3. **Client numbers with a source**, such as "win rate on qualified opportunities, measured in the client's CRM over two quarters." Only use these with permission.
+4. **A short video of you training**, not just speaking. Buyers want to see how you handle role plays and questions.
+5. **Logos of companies you've trained**, with permission. Logos alone are weak proof, but they help when they sit next to a testimonial.
+
+A practical tip: ask for the testimonial straight after the session, when energy is high, and send the buyer two or three prompts so they write something specific. Our guide on how to [ask for testimonials the right way](https://speakerfolio.com/articles/ask-for-testimonials-the-right-way-right-after-the-event/) includes the exact message to send.
+
+## 7 mistakes that cost sales trainers bookings
+
+These show up on sales trainer websites all the time, and each one quietly loses enquiries.
+
+1. **Opening with your story instead of their problem.** Your background matters, but it belongs in the about section. The first screen is for the buyer.
+2. **Listing every topic you could ever teach.** Twelve programmes look unfocused. Three look like expertise.
+3. **Hiding the format.** If a buyer can't tell whether a programme is a half-day workshop or a 12-week course, they can't take it to their budget holder.
+4. **"Contact me for pricing" with no range at all.** Some buyers will email. Many will move to the next tab.
+5. **Testimonials without names or roles.** "Sarah, UK" reads as invented, even when it isn't.
+6. **A slow, heavy page.** Sales leaders often check your site on their phone between meetings. If it takes too long to load, they won't wait.
+7. **No way to book except an email address.** A visible form or calendar link turns a "maybe later" into an enquiry today.
+
+## A 30-day plan to rebuild your sales trainer website
+
+If your current site has some of these problems, you don't need to start from zero. Here is a realistic plan you can follow alongside client work.
+
+| Week | Focus | Output |
+|---|---|---|
+| Week 1 | Message | New hero line, a "who I train" line and three buyer problems |
+| Week 2 | Offer | Two or three programmes with format, group size and "from" price |
+| Week 3 | Proof | Three named testimonials, one case snapshot and a 60 to 120-second video clip |
+| Week 4 | Booking path | One primary button, a short form, a "what happens next" line and a mobile check |
+
+At the end of week 4, ask two sales leaders you trust to look at the page on their phones for two minutes and tell you what you do, who it's for and what they'd click. If they can answer all three, the page is ready.
+
+## How AI assistants and search engines find sales trainers
+
+More buyers now ask ChatGPT, Gemini or Perplexity questions like "Who is a good sales trainer for SaaS SDR teams in the UK?" These tools build their answers from pages they can read and trust. No one can guarantee you'll be recommended, but you can make it more likely:
+
+- Say clearly who you train, what you teach and where you work, in plain sentences on your homepage.
+- Use the words buyers use: "sales training for SDR teams", "sales kick-off speaker", "negotiation training for field sales".
+- Keep your name, location and programmes consistent across your website, LinkedIn and any directory listings.
+- Add a short FAQ that answers the questions buyers ask before booking.
+
+The same steps help with Google. A page that answers the buyer's question directly is easier for both people and machines to understand.
+
+## Build your sales trainer website with Speakerfolio
+
+Speakerfolio is built for speakers and trainers who need a website that gets booked, not a design project that takes three months.
+
+**The free website.** You get a one-page site on yourname.speakerfolio.com, designed and written for you from your LinkedIn profile. It includes your programmes, a stage or training video, testimonials and a booking form, the same structure as Jordan's one-page example above. You choose from six [speaker website templates](https://speakerfolio.com/templates/), including Trainer, a clean layout made for corporate trainers with programmes, client results and a booking form. There's no card and no setup fee, and it stays free for as long as you use it. The only condition is a small designer credit in the footer.
+
+**Premium.** When you want your own domain and more pages, Premium gives you a custom-designed site with as many pages as you need, your domain connected, full admin access and no Speakerfolio credit. It costs $100 a year, and you can see the current offer on the [pricing](https://speakerfolio.com/pricing/) page.
+
+**The speaker directory.** Your profile also appears in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/), where event planners and companies search by topic, format and location.
+
+If you're unsure what to put on each section, our checklist of [what to include on a corporate trainer website](https://speakerfolio.com/articles/what-to-include-on-a-corporate-trainer-website/) walks through every block. And if most of your leads come from LinkedIn, see how sales trainers turn [LinkedIn posts into booked workshops](https://speakerfolio.com/articles/sales-trainers-linkedin-posts-to-booked-workshops/), then send that traffic to a site built to convert.
+
+## Frequently asked questions
+
+### What should a sales trainer website include?
+
+An outcome-focused headline, the type of sales team you train, two or three programmes with format and a starting price, proof from named sales leaders, a short video, a brief bio and one clear way to book, such as a planning-call form.
+
+### Should sales trainers show prices on their website?
+
+Showing a "from" price usually helps. It filters out buyers without budget and lets a sales leader check fit before they contact you. You can explain what changes the final quote, such as group size, customisation and travel.
+
+### How long should a sales trainer website be?
+
+For most independent sales trainers, one well-structured page is enough. It should take about two minutes to read on a phone. Add more pages only when you have more programmes, case studies or content that a buyer needs.
+
+### What is the best call to action for a sales training website?
+
+A specific, low-risk next step works best, such as "Book a 30-minute planning call" or "Check availability." Use the same button text throughout the page so the buyer always knows what to do next.
+
+### How do I get testimonials for my sales training?
+
+Ask straight after a session, while results are fresh. Send the sales leader two or three prompts, such as what changed for the team and what they'd tell a peer, and ask for permission to use their name, role and company.
+
+### Do sales trainers need a video on their website?
+
+A 60 to 120-second clip of you training helps buyers see how you run a room. It can come from a workshop, a webinar or a sales kick-off. Short and real works better than long and polished.
+
+### Can I get a free website as a sales trainer?
+
+Yes. Speakerfolio builds a free one-page website on a speakerfolio.com address for speakers and trainers, with your programmes, video, testimonials and a booking form. You can upgrade to Premium later for your own domain and more pages.
+
+## Turn your next visitor into your next booking
+
+The sales trainer website examples that convert don't win on design tricks. They win on clarity: a result in the headline, a short menu of programmes with prices, proof from real sales leaders and one easy way to book. That's the same discipline you teach your clients on every sales call.
+
+If you want a site that follows this structure without the build time, [get your free website](https://speakerfolio.com/contact/#start) from Speakerfolio. Tell us about the teams you train, and we'll write and design a one-page site that helps sales leaders say yes.
+
+---
+
 # Public Speaking Tips for Interviews: 12 Ways to Sound Clear, Calm and Confident
 
 URL: https://speakerfolio.com/articles/public-speaking-tips-for-interviews/
