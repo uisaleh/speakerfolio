@@ -891,6 +891,34 @@ export const SEEDS = [
     published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-4807, Free plan, Headliner template), 10 Dec 2026. Private preview first, not published yet.'
   },
   {
+    name: 'Rishi Jain',
+    slug: 'rishi-jain',
+    photo: '/assets/seed/rishi-jain.webp',
+    headline: 'AI corporate trainer and TEDx speaker. Co-founder, Digital Scholar',
+    speakerType: 'Corporate trainer and keynote speaker',
+    topics: ['Artificial intelligence', 'Marketing', 'Digital marketing'],
+    formats: ['Keynote', 'Training', 'Workshop', 'Panel'],
+    location: 'Chennai, India',
+    languages: 'English, Tamil, Hindi',
+    travel: '',
+    audience: 'Marketing teams, companies, founders and marketing professionals',
+    fee: '',
+    shortBio: 'Rishi Jain is the co-founder of Digital Scholar. He teaches AI for Marketers and Meta Ads and trains company teams to use AI agents in marketing.',
+    bio: "Rishi Jain co-founded Digital Scholar with Sorav Jain in 2019. He leads the curriculum, teaches AI for Marketers and Meta Ads in the 4-month program, and trains company teams to use AI agents in marketing with ChatGPT, Claude and n8n.\nBefore digital marketing he studied biotechnology, worked as a coder at Infosys and taught guitar. He spoke at TEDxYouth@CIRS in 2022 on the world of automation, and was named Best AI Corporate Trainer at the World Education Summit 2024.",
+    talks: [
+      { title: 'AI for Marketers', format: 'Keynote', length: '', summary: 'Hands-on AI workflows for marketing teams.', takeaways: ['Hands-on AI workflows', 'Generative AI content at scale'] },
+      { title: 'AI Agents for Marketing Teams', format: 'Training', length: '', summary: 'Building and running AI agents for marketing with ChatGPT, Claude and n8n, with human review built in.', takeaways: ['Human review for marketing teams'] },
+      { title: 'Performance Marketing and Funnels', format: 'Training', length: '', summary: 'Meta Ads, funnels and return on ad spend.', takeaways: ['Performance marketing'] }
+    ],
+    video: 'https://www.youtube.com/watch?v=RM2s-JxTHXc',
+    videoTitle: 'Rishi Jain speaking',
+    events: ['TEDxYouth@CIRS (2022)', 'Republic AI Summit (2026)', 'Google Partners Summit (2023)', 'SSVM Transforming India Conclave (2025)'],
+    quotes: [],
+    links: { website: 'https://rishijain.speakerfolio.com/', linkedin: 'https://in.linkedin.com/in/rrishijain', instagram: 'https://www.instagram.com/rrishijain/' },
+    bookingEmail: 'rishi@digitalscholar.in',
+    published: false, featured: false, consent: true, consentNote: 'Requested a free Trainer profile and website (SF-5603, Free plan), 10 Dec 2026. Asked to omit fees, audience counts and availability. Private preview first, not published yet.'
+  },
+  {
     name: 'Rico Sharp',
     slug: 'rico-sharp',
     photo: '/assets/seed/rico-sharp.webp',
