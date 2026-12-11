@@ -35,6 +35,7 @@ export const STATIC_DATES = {
 "how-to-write-a-speaker-bio-planners-can-actually-use": "2026-11-01",
 "keynote-speaker-website-examples": "2026-11-23",
 "keynote-speakers-for-hire": "2026-11-17",
+"keynote-speaking-tips": "2026-12-11",
 "keynote-speaking-tips-from-the-best-speakers": "2026-11-27",
 "make-a-two-minute-speaker-reel-from-footage-you-already-have": "2026-11-01",
 "most-requested-ai-talk-topics-for-corporate-events": "2026-11-26",
