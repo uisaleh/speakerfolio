@@ -901,8 +901,8 @@ export const SEEDS = [
     location: 'Largo, Florida, USA',
     languages: 'English',
     travel: 'U.S. only',
-    audience: "Women's conferences, retreats, church and community gatherings",
-    fee: '$500 virtual; $750 local; $1,500 conference plus travel and lodging',
+    audience: "Women's conferences and retreats",
+    fee: '$500 to $1,500 plus travel',
     shortBio: 'Latoya Thomas is a faith-led emotional growth and empowerment coach, facilitator and speaker for women, and the founder of EmpowHERed Living Coaching.',
     bio: "Latoya Thomas is an emotional growth and empowerment coach, facilitator and speaker for women, and the founder of EmpowHERed Living Coaching. Her practice is faith-led from the first word to the last.\nShe serves women who are ready for their next step: tired of shrinking, tired of being steered by every emotion and ready to stand in who God called them to be. She hosts the weekly EmpowHERed Circle and has completed the David Key NLP Practitioner course.",
     talks: [
@@ -1017,6 +1017,7 @@ export const SEEDS = [
 
 // One-time changes to speakers already in storage (applied once, then remembered).
 export const PATCHES = [
+  { id: 'latoya-thomas-fields-2026-12-12', slug: 'latoya-thomas', set: { audience: "Women's conferences and retreats", fee: '$500 to $1,500 plus travel' } },
   { id: 'latoya-thomas-publish-2026-12-12', slug: 'latoya-thomas', set: { published: true, travel: 'U.S. only', consentNote: 'Requested a free speaker profile and website (SF-4556, Free plan, Pick for me), 11 Dec 2026. City and state only, no street address. Reviewed the private preview and approved publication by email, 12 Dec 2026.' } },
   {"id":"meredith-baker-credential-2026-12-09","slug":"meredith-baker","set":{"headline":"Leadership coach and keynote speaker helping leaders connect to themselves so they can inspire others. ICF-credentialed coach with 2,500+ coaching hours","shortBio":"Meredith Baker is a Los Angeles leadership coach and keynote speaker on self-trust, inner confidence and authentic connection. An ICF-credentialed coach, she has over 2,500 hours of coaching experience.","bio":"Meredith Baker is a leadership coach, keynote speaker and facilitator in Los Angeles who helps leaders connect to themselves so they can inspire others. She is an ICF-credentialed coach, an NLP practitioner, a certified breathwork facilitator and a 500-hour yoga, meditation and breathwork instructor, with over 2,500 hours of coaching experience.\nShe studied at Harvard College and holds an MSc from the University of Oxford. Raised by an astronaut, she has completed an Ironman, run more than 25 marathons and travelled to 54 countries, experiences that taught her it is not what we do, but why we do it, that connects us to ourselves and others.\nMeredith runs Meredith Baker Coaching, offering executive coaching and team facilitation, and co-founded More Of That, which has led thousands of people through connective experiences in Los Angeles and San Francisco. Earlier, she wrote and reported for BBC Worldwide, the Houston Chronicle and KHOU-TV."}},
   { id: 'kudra-mohammed-sync-2026-12-07', slug: 'kudra-mohammed', set: { video: 'https://www.youtube.com/watch?v=UQ0XYKvcNms' } },
