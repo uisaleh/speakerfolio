@@ -891,6 +891,35 @@ export const SEEDS = [
     published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-4807, Free plan, Headliner template), 10 Dec 2026. Private preview first, not published yet.'
   },
   {
+    name: 'Tayla André',
+    slug: 'tayla-andre',
+    photo: '/assets/seed/tayla-andre.webp',
+    headline: 'Keynote speaker on homeownership and financial wellness. First time homebuyer specialist. Author of Finally, Home',
+    speakerType: 'Keynote speaker and author',
+    topics: ['Entrepreneurship', 'Health and wellbeing', 'Motivation'],
+    formats: ['Keynote', 'Panel'],
+    location: 'Boston, MA, USA',
+    languages: 'English',
+    travel: 'Travel extra',
+    audience: 'Conferences, employers, communities',
+    fee: '$10,000 to $15,000 plus travel',
+    shortBio: 'Tayla André is a first time homebuyer specialist and Realtist at Thumbprint Realty, author of Finally, Home and founder of Tayla Made LLC.',
+    bio: "Tayla André is a first time homebuyer specialist and Realtist at Thumbprint Realty in Boston, Massachusetts (licensed in Massachusetts only). She is the author of Finally, Home and the founder of Tayla Made LLC.\nWith 11+ years of service, 150+ families served and 61 five star reviews, she speaks on financial wellness and homeownership, first time homebuying, wealth through real estate, and co parenting and family resilience.",
+    talks: [
+      { title: 'Financial Wellness and Homeownership', format: 'Keynote', length: '', summary: 'How financial wellness and homeownership work together.', takeaways: [] },
+      { title: 'First Time Homebuying', format: 'Keynote', length: '', summary: 'The first time homebuyer journey made clear.', takeaways: [] },
+      { title: 'Wealth Through Real Estate', format: 'Keynote', length: '', summary: 'How real estate can build wealth for families over time.', takeaways: [] },
+      { title: 'Co Parenting and Family Resilience', format: 'Keynote', length: '', summary: 'Family resilience through co parenting, available as a duo with Harvey Chroney.', takeaways: [] }
+    ],
+    video: '',
+    videoTitle: '',
+    events: [],
+    quotes: [],
+    links: { website: 'https://taylaandre.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/taylaandre' },
+    bookingEmail: 'tayla@taylaandre.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and one-page website (SF-4300), 12 Dec 2026; form recorded Premium by mistake, she confirmed free only, no payment. Private preview first, not published yet.'
+  },
+  {
     name: 'Mario Trentim',
     slug: 'mario-trentim',
     photo: '/assets/seed/mario-trentim.webp',
