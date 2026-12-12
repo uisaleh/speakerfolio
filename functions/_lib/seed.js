@@ -891,6 +891,34 @@ export const SEEDS = [
     published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-4807, Free plan, Headliner template), 10 Dec 2026. Private preview first, not published yet.'
   },
   {
+    name: 'Caciano Kuffel',
+    slug: 'caciano-kuffel',
+    photo: '/assets/seed/caciano-kuffel.webp',
+    headline: 'Poet, keynote speaker and magician. Author of Intensidade. Talk-show on emotional intelligence: Cócegas no coração',
+    speakerType: 'Keynote speaker, poet and magician',
+    topics: ['Health and wellbeing', 'Communication', 'Motivation'],
+    formats: ['Keynote', 'Virtual'],
+    location: 'Caxias do Sul, RS, Brazil',
+    languages: 'Portuguese',
+    travel: 'Throughout Brazil, in person and online',
+    audience: 'Companies, schools and events in Brazil',
+    fee: 'On request',
+    shortBio: 'Caciano Kuffel is a poet, keynote speaker, magician and comedian, and the author of five books, including Intensidade.',
+    bio: "Caciano Kuffel is a poet, keynote speaker, magician and comedian, author of five books, including Intensidade.\nHis talk-show 'Cócegas no coração, a arte da inteligência emocional' blends poetry, humour and magic to address emotional intelligence, mental health at work, communication and motivation.\nBased in Caxias do Sul/RS and São Paulo/SP, Brazil, he serves companies throughout Brazil, in person and online.",
+    talks: [
+      { title: 'Cócegas no coração, a arte da inteligência emocional', format: 'Keynote', length: '1 hour', summary: 'A talk-show that blends poetry, humour and magic to address emotional intelligence, mental health at work, communication and motivation.', takeaways: [] },
+      { title: 'Comunicação com o coração', format: 'Keynote', length: '1 hour', summary: 'Non-violent communication at work.', takeaways: [] },
+      { title: 'Você desafia o Caciano', format: 'Keynote', length: '1 hour', summary: 'A talk created together with the client around their theme.', takeaways: [] }
+    ],
+    video: '',
+    videoTitle: '',
+    events: [],
+    quotes: [],
+    links: { website: 'https://cacianokuffel.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/caciano/', instagram: 'https://www.instagram.com/caciano/', facebook: 'https://www.facebook.com/CacianoComC/' },
+    bookingEmail: 'cacianok@gmail.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a free website (SF-5033, Free plan, Headliner template), 12 Dec 2026. No phone number or street address. Private preview first, not published yet.'
+  },
+  {
     name: 'Latoya Thomas',
     slug: 'latoya-thomas',
     photo: '/assets/seed/latoya-thomas.webp',
