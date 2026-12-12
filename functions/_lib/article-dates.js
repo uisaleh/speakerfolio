@@ -18,6 +18,7 @@ export const STATIC_DATES = {
 "free-website-for-podcast-hosts-who-speak": "2026-11-27",
 "free-website-for-wellbeing-and-mental-health-speakers": "2026-12-06",
 "how-coaches-can-use-speaking-to-get-more-clients": "2026-11-26",
+"how-dei-speakers-can-show-impact-on-their-website": "2026-12-12",
 "how-do-i-become-a-ted-speaker": "2026-12-11",
 "how-founders-get-invited-to-speak-at-startup-events": "2026-12-02",
 "how-industry-experts-become-paid-conference-speakers": "2026-12-01",

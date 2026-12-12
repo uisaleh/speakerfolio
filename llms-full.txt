@@ -4,6 +4,319 @@
 
 ---
 
+# How DEI Speakers Can Show Impact on Their Website (8 Steps)
+
+URL: https://speakerfolio.com/articles/how-dei-speakers-can-show-impact-on-their-website/
+Published: 2026-12-12 · Author: Saleh, Speakerfolio
+
+**DEI speakers show impact on their website by replacing promises with evidence: a short results section with three or four sourced numbers, testimonials from buyers that name what changed, one or two short case studies and a clear method for how you measure. Buyers in HR and inclusion teams now have to justify every session, so your site should answer one question fast: what will be different after you leave? Speakerfolio's DEI and Women's Leadership template is built around exactly this, and you can start with a free speaker website and add proof as you collect it.**
+
+> **Key takeaways**
+> - Impact is what changed after your session, not how good the session felt. Show behaviour and results, not just ratings.
+> - Measure before and after every engagement with a short survey, then ask the host for permission to publish the results.
+> - Name your sources. "Reported by event hosts, 2023 to 2026" makes a number believable; a bare "94%" does not.
+> - Speak the buyer's language: outcomes like promotion rates, manager habits and ERG growth travel further than slogans.
+
+## Why DEI speakers need to show impact now
+
+Picture a Head of Inclusion at a 6,000-person insurer. She has budget for one external session this year. Before she can book anyone, she has to send a recommendation to her Chief People Officer, and the first question back will be: "What did we get last time, and why will this be different?"
+
+She opens three speaker websites. The first says "Inspiring inclusive cultures." The second lists twelve talk titles. The third shows that 87% of managers at a previous client used a new habit within 30 days, quotes a named HR leader on what changed, and explains how the speaker measures results.
+
+She forwards the third one.
+
+That is the shift DEI speakers are working in. Language around diversity, equity and inclusion has changed fast. A Conference Board analysis found that 53% of S&P 100 companies made material changes to their DEI messaging, structure or terminology in their 2025 annual reports, and a third removed the word "equity" entirely ([Harvard Law School Forum on Corporate Governance](https://corpgov.law.harvard.edu/2025/08/20/dei-in-transition-2025-corporate-diversity-disclosure-trends)). Whatever a company now calls the work, the people buying sessions are under more pressure to show what those sessions achieve.
+
+Your website is where that case gets made, often before you know a buyer is looking.
+
+## What people search for
+
+| What DEI speakers and buyers search for | What they really want to know | Where it's answered |
+|---|---|---|
+| "how to measure the impact of DEI training" | Which results are worth tracking? | The four levels of impact |
+| "DEI speaker results" / "DEI keynote ROI" | Can this speaker prove it works? | Steps 2 and 3 |
+| "DEI speaker testimonials" | What do other buyers say changed? | Step 4 |
+| "DEI speaker website examples" | What does a good site look like? | The two examples |
+| "inclusive leadership speaker" | Who speaks about practical habits for managers? | Step 6 |
+
+## What "impact" means for a DEI speaker
+
+Most DEI speakers show the easiest proof: a high session rating and a quote saying the talk was "powerful". That proof is real, but it answers the wrong question. A buyer already assumes you are good on stage. What they need to know is whether anything changed on Monday.
+
+A useful way to sort your evidence is the four levels many learning teams already use, based on the Kirkpatrick model of training evaluation:
+
+| Level | What it shows | Example of DEI proof | How convincing it is to buyers |
+|---|---|---|---|
+| 1. Reaction | People liked it | "4.9/5 average session rating" | Low on its own |
+| 2. Learning | People understood something new | "82% could name three places bias enters a hiring process, up from 35%" | Medium |
+| 3. Behaviour | People did something differently | "87% of managers used a new inclusion habit within 30 days" | High |
+| 4. Results | The organisation changed | "ERG sign-ups tripled the month after" | Highest |
+
+Your website does not need all four for every talk. It needs at least one number from level 3 or 4, with a source, near the top of your proof section. That single number does more work than a page of praise.
+
+## Step 1: Decide which outcomes you can honestly claim
+
+Before you measure anything, decide what each talk is meant to change. Vague goals produce vague proof.
+
+Take a keynote on inclusive meetings. "Raise awareness of inclusion" cannot be measured. "Managers adopt at least one habit that gives quieter team members a turn to speak" can.
+
+Write one outcome sentence for each signature talk:
+
+- **Inclusive leadership keynote:** managers adopt one new inclusion habit within 30 days.
+- **Women in leadership session:** participants take one concrete career step (a sponsor conversation, a promotion application, a pay discussion) within 90 days.
+- **Fair hiring workshop:** hiring managers change at least one step in their process, such as structured interview questions.
+- **Allyship workshop:** participants report interrupting a biased comment or redirecting credit in a meeting.
+
+Be careful with level 4 results. A promotion rate that rose after your programme was probably influenced by many things: a new policy, a new leader, a hiring freeze. If you show it, say what you did and let the host's words connect the dots, as in "at a healthcare company where Elena ran a year-long leadership programme". Never claim sole credit for an organisational change you cannot isolate.
+
+## Step 2: Measure before and after every engagement
+
+You can't publish results you never collected. The fix is a short, repeatable measurement routine that you build into every booking, so it feels like part of the service rather than a favour.
+
+**Before the session (5 minutes for participants):**
+
+1. On a scale of 1 to 5, how confident are you in [the skill this talk teaches]?
+2. In the last month, how often did you [the target behaviour]? Never / once / two or three times / weekly
+3. What is the hardest part of [the topic] in your team right now?
+
+**30 days after (3 minutes):**
+
+1. Same confidence question as before.
+2. Same behaviour question as before.
+3. Which idea or tool from the session have you used since? (open text)
+4. Would you recommend this session to a colleague? Yes / no
+
+Then send the host a one-page impact report: the before and after numbers, the most common tools people used and three anonymous quotes. HR teams love this because it helps them justify the budget internally. You benefit because the report becomes your website proof.
+
+Two rules keep this ethical and safe:
+
+- **Aggregate only.** Report percentages for the group, never individual answers. For small groups, under about 15 people, report themes rather than percentages, so no one can be identified.
+- **Ask before you publish.** Agree in writing that you can use the anonymised results publicly, and whether the client can be named or must be described ("a global bank").
+
+The free Speakerfolio Trainer template shows how to turn this routine into a selling point. Its results section says that every programme "includes a follow-up survey and a short impact report, so your learning team can show what changed". That one sentence tells a buyer the speaker will help them prove the value, which is often the real worry.
+
+For more on presenting survey results to HR buyers, see our guide to [showing training results HR managers trust](https://speakerfolio.com/articles/show-training-results-hr-managers-trust/).
+
+## Step 3: Build an "Impact and results" section
+
+Once you have a few engagements measured, give them their own section on your site. Place it after your talks and video, before testimonials, so the numbers and the quotes reinforce each other.
+
+The Speakerfolio DEI and Women's Leadership Premium template, shown with a sample speaker called Elena Ward, does this with four numbers under the heading "My talks leave a measurable mark":
+
+| Number | What it measures | Level |
+|---|---|---|
+| 94% | of attendees would recommend the session | Reaction |
+| 3× | ERG sign-ups in the month after, at a global bank | Results |
+| +18% | women promoted to manager within a year, at a healthcare company | Results |
+| 87% | of managers used a new inclusion habit within 30 days | Behaviour |
+
+Notice three things about how the template presents them.
+
+**There's a source label.** Above the numbers, a small line reads "Reported by event hosts, 2023–2026". It tells the reader who measured it and when. A buyer can trust a number with a source far more than one floating on its own.
+
+**There's a mix of levels.** One reaction number reassures, two results numbers impress and one behaviour number connects the session to everyday work. A section of four satisfaction scores would look thin.
+
+**There's context in every line.** "At a global bank" and "within a year" turn a statistic into a story. The reader can picture the setting.
+
+Copy this structure for your own site:
+
+> **Reported by event hosts, 2024–2026**
+> - **91%** of attendees would recommend the session
+> - **84%** of managers used at least one new habit 30 days later, at a logistics company with 2,000 staff
+> - **2×** applications to the women's leadership programme the following quarter, at a regional bank
+> - **+27 points** in "I feel comfortable speaking up in meetings", before vs after, at a software company
+
+Use your own numbers. If you only have one strong result so far, show one. A single real figure is better than four invented ones, and buyers can tell the difference.
+
+## Step 4: Use testimonials that name what changed
+
+Testimonials are your most persuasive proof, because they come from someone in the buyer's own role. But most DEI testimonials say the same thing: "inspiring", "powerful", "thought-provoking". Those words describe a feeling, not a result.
+
+Compare two quotes from the DEI template:
+
+> "Elena got 1,200 people, from engineers to our CEO, talking about inclusion in practical terms. Our ERG sign-ups tripled the following month."
+> Rachel Lindqvist, Chief People Officer, Arcadia Bank
+
+> "The most useful DEI session our managers have had. No blame, no jargon, just tools they used the very next week."
+> Marcus Bell, Head of Inclusion, Northwind Health
+
+Each one names a change. The first gives a result (ERG sign-ups tripled). The second answers a fear many buyers have, that a DEI session will leave people defensive, and confirms managers used the tools the next week. Both carry a full name, a role and an organisation. (These are sample names in a template; on your site, use real clients who have given permission.)
+
+You get testimonials like this by asking the right questions, at the right moment, usually within a week of the event:
+
+> Hi Priya, thank you again for having me at your leadership offsite. If you're happy to, I'd love a two or three sentence comment for my website. It helps most if you mention who was in the room, what people did differently afterwards and anything you noticed in the weeks after. Could I also use your name, role and company?
+
+Our guide to [asking for testimonials right after the event](https://speakerfolio.com/articles/ask-for-testimonials-the-right-way-right-after-the-event/) has more scripts and timing tips.
+
+If a client can't be named publicly, which is common for DEI work, use a role and a description: "Head of Talent, a FTSE 250 retailer". That is still far more credible than an initial and a surname.
+
+## Step 5: Write two or three short case studies
+
+Numbers and quotes show that change happened. A case study shows how. For a buyer comparing speakers, it is the closest thing to watching you work with a client like them.
+
+Keep each case study under 150 words on your site, in four parts:
+
+1. **The client and the challenge.** "A 400-person engineering firm where women held 12% of team lead roles, and exit interviews mentioned being talked over in meetings."
+2. **What you did.** "A keynote for all staff on inclusive meetings, then a half-day workshop for 40 team leads."
+3. **What changed.** "In the 30-day survey, 78% of team leads had started rotating who speaks first in meetings. The firm added meeting habits to its manager onboarding."
+4. **A short quote.** One line from the host.
+
+The free Speakerfolio Trainer template uses a compact version of this called "Client work": a card for each client with one line on the result, such as "400 managers trained through a three-company merger", and a "Read story" link. Below it, a featured story pairs a quote from the Head of Learning with two numbers: managers trained and the change in regretted exits. You can use the same pattern for DEI work, swapping merger training for inclusive leadership or a women's network launch.
+
+Choose case studies that match the buyers you want more of. If you want more bank bookings, lead with the bank.
+
+## Step 6: Explain your method so buyers feel safe
+
+Impact isn't only about numbers. Many DEI buyers worry about a different risk: that a session will go badly, divide the room or create a complaint. Your website should show how you prevent that.
+
+The DEI Premium template has a section called "How I speak" with four short principles:
+
+| Principle | What it promises the buyer |
+|---|---|
+| Evidence first | Every point is backed by research or the client's own data |
+| No blame, no shame | People leave ready to act, not defensive |
+| Inclusive language | Words, stories and examples chosen so no one is left out |
+| Built for your culture | Tailored to the industry, region and where the client is on the journey |
+
+These lines do quiet but important work. A cautious buyer reading "no blame, no shame" can picture recommending you to a sceptical leadership team. Pair your principles with a short note on how you tailor each session: a discovery call, a few interviews or the client's own engagement data. That tailoring is also how you set the before measures in Step 2.
+
+## Step 7: Describe talks by outcomes, not just topics
+
+Your talk descriptions are another place to show impact. Most DEI speaker websites describe talks by topic: "unconscious bias", "allyship", "psychological safety". Buyers need to know what their people will be able to do afterwards.
+
+The DEI template gives each of its four keynotes an audience, a length and three takeaways. Here is "Fair by Design", for HR teams and hiring managers, 60 minutes:
+
+- Where bias hides in hiring, reviews and promotions
+- Small process changes with measurable results
+- How to track progress without box-ticking
+
+The last two lines speak directly to a buyer who has to report results. The section heading, "Fewer slogans. More change.", makes the same promise for the whole page.
+
+Try rewriting your own talk descriptions with this test: could the buyer copy your takeaways straight into their internal business case? If not, make them more concrete.
+
+## Step 8: Offer formats that make impact easier to show
+
+Some formats produce stronger results than others, and your website can steer buyers toward them. A single keynote is great for energy and reach, but behaviour change usually needs follow-up.
+
+The DEI template lists seven formats. Three of them are especially useful for proving impact:
+
+| Format | Why it helps you show impact |
+|---|---|
+| Executive briefing (90 min, up to 20) | A "data-led" session for the board or leadership team, built on the client's own numbers |
+| Workshop (half or full day, up to 60) | Practice time makes behaviour change more likely, and smaller groups are easier to survey |
+| Leadership programme (4 to 6 sessions, cohorts of 25) | A multi-session journey gives you before, during and after data |
+
+You can also package measurement as part of every booking: "Every keynote includes a pre-event survey, a 30-day follow-up and a one-page impact report for your HR team." That sentence is a reason to choose you over a speaker who only offers a talk.
+
+## Two DEI speaker website examples from real templates
+
+### Example 1: DEI and Women's Leadership (Premium)
+
+**Preview:** [DEI and Women's Leadership Premium template](https://speakerfolio.com/templates/premium/dei-womens-leadership.html)
+
+This template, shown with sample speaker Elena Ward, is built around proof from top to bottom. The hero says "Leaders who include everyone win", and is followed straight away by four headline numbers: 300+ keynotes, Fortune 500 stages, countries spoken in and a 4.9/5 average rating.
+
+The "Who I help" section speaks to buyers by role. For HR and DEI teams the promise is to "turn strategy into behaviour change your survey scores can actually show". That's an impact claim in the buyer's own language.
+
+After the talks and formats come a two-minute reel from a 2,400-person summit, the "Impact and results" section, testimonials naming results, client logos and a "Calendar moments" section listing dates such as International Women's Day, Pride Month and Black History Month, each with a suggested booking lead time. The page closes with the speaker's credentials, "How I speak", a book and a podcast.
+
+**Best for:** established DEI and women's leadership speakers with several measured engagements, a book or a podcast, and a buyer base in corporate HR.
+
+### Example 2: Trainer (free)
+
+**Preview:** [Trainer free template](https://speakerfolio.com/templates/trainer.html)
+
+The free Trainer template, shown with a sample leadership trainer, is designed for speakers who run workshops and programmes, which suits DEI facilitators who do more than keynotes. Its results heading says it all: "Measurable change in how your managers lead, not just a good day."
+
+Under it sit a tool adoption figure (87% of managers still using at least one tool after 30 days), an average session rating with the number of sessions behind it, a named HR Director quote and a featured client story with two numbers, managers trained and first-year regretted exits. The "Client work" cards and the two-step process ("Diagnose and design", "Deliver and follow up") make the method visible. The FAQ even answers "How do you measure the impact of training?"
+
+For a DEI facilitator, swap merger and change management content for inclusive leadership, allyship or fair hiring, and keep the structure exactly as it is.
+
+**Best for:** DEI trainers and facilitators who want a free one-page site that leads with results, method and client stories.
+
+For more design ideas, browse our [women in leadership speaker website examples](https://speakerfolio.com/articles/women-in-leadership-speaker-website-examples/).
+
+## Mistakes that weaken DEI impact claims
+
+| Mistake | Why it hurts | Fix |
+|---|---|---|
+| "Transformed the culture of 500 companies" | Impossible to verify, so buyers discount it | Use one measured result with a client description |
+| Numbers with no source or year | Reads like marketing | Add "Reported by event hosts, 2024–2026" |
+| Only satisfaction ratings | Shows people liked it, not that anything changed | Add a behaviour number from a 30-day survey |
+| Testimonials signed "J. S., HR" | Looks invented | Full name and role, or a role and company description |
+| Claiming sole credit for promotion or retention gains | Experienced HR buyers know many factors are involved | Describe your part and let the client's quote make the link |
+| Publishing small-group or individual data | Breaks trust and possibly privacy rules | Aggregate, and use themes for groups under about 15 |
+| Talk descriptions full of slogans | Buyers can't use them in a business case | Three concrete takeaways per talk |
+
+## A copyable impact section for your website
+
+Here is a complete section you can adapt. Replace every detail with your own, real data.
+
+> **What changes after my sessions**
+> *Reported by event hosts and 30-day follow-up surveys, 2024–2026*
+>
+> **86%** of managers used a new inclusion habit within 30 days, across 14 client programmes
+> **+22 points** in "I know how to interrupt a biased comment" before vs after, at a 3,000-person retailer
+> **2×** women's network membership in the quarter after our International Women's Day keynote, at a regional bank
+>
+> "Our managers stopped talking about inclusion as a training topic and started treating it as part of running a good meeting. Three months later, they're still using the speaking-order habit."
+> Daniel Osei, Head of People, Brightwater Logistics
+>
+> Every booking includes a pre-event survey, a 30-day follow-up and a one-page impact report for your team.
+> **Button: Plan a session with measurable results**
+
+## How Speakerfolio helps DEI speakers show impact
+
+Speakerfolio gives speakers a professional website and a place in front of event planners, without the cost of a design agency.
+
+**Free speaker website.** Send your LinkedIn profile and a few details, choose one of the free templates, such as Trainer, and Speakerfolio writes and designs a one-page site for you on yourname.speakerfolio.com. It includes your talks, video, results, testimonials, bio and a booking form, with no card and no setup fee. The only condition is a small designer credit in the footer. You can [get a free speaker website](https://speakerfolio.com/for-speakers/#start) in a few minutes and add impact numbers as you collect them.
+
+**Premium.** When you want your own domain and a site that carries more proof, the DEI and Women's Leadership template gives you room for results, case studies, calendar moments, a book and a podcast across as many pages as you need, with no Speakerfolio credit. Premium is $100 a year; see the [pricing](https://speakerfolio.com/pricing/) page for the current offer.
+
+**The speaker directory.** Every Speakerfolio speaker is listed in the [speaker directory](https://speakerfolio.com/speakers/), where event planners and HR teams search by topic, format and location, so the proof on your site reaches buyers who are already looking.
+
+## Frequently asked questions
+
+### How do DEI speakers measure the impact of their talks?
+
+Use a short survey before the session and the same questions 30 days after, asking about confidence and specific behaviours. Report the change as a group percentage, send the host a one-page impact report, and ask permission to share the anonymised results on your website.
+
+### What should a DEI speaker put on their website to show impact?
+
+Show a results section with three or four sourced numbers, testimonials from named buyers that say what changed, two or three short case studies, your method for measuring results and talk descriptions with concrete takeaways.
+
+### Can I show results if clients won't let me name them?
+
+Yes. Describe the client instead, for example "a global bank with 40,000 staff" or "Head of Talent, a FTSE 250 retailer". A described client with a specific result is still strong proof.
+
+### What if I don't have any measured results yet?
+
+Start measuring with your next booking and show what you have meanwhile: session ratings, numbered audiences, named testimonials and your measurement method. Saying "every session includes a 30-day impact report" is itself a reason to book you.
+
+### Are session ratings enough to prove impact?
+
+No. Ratings show that people enjoyed the session, which buyers expect. Add at least one behaviour or results number, such as how many managers used a new habit within 30 days.
+
+### How many statistics should a DEI speaker website show?
+
+Three or four in a results section is enough. Each one should have a context and a source. More numbers than that start to blur together.
+
+### Should DEI speakers still use the term "DEI" on their website?
+
+Use the words your buyers use. Many organisations now describe this work as inclusion, belonging, inclusive leadership or fair hiring, so naming specific outcomes and talk topics helps you match how buyers search and how they write their business cases.
+
+### Can I build a DEI speaker website for free?
+
+Yes. Speakerfolio builds a free one-page speaker website on yourname.speakerfolio.com from your LinkedIn profile, with a booking form and a listing in the speaker directory. Premium adds your own domain and more pages for $100 a year.
+
+## Show what changes, and buyers will find it easier to say yes
+
+A DEI speaker website that shows impact doesn't need more adjectives. It needs a few honest numbers with sources, buyers describing what changed, short stories from real clients and a clear promise about how you'll help the next client prove results.
+
+Measure your next session, collect one strong testimonial, and put both where a busy HR leader will see them in the first minute. [Get your free speaker website](https://speakerfolio.com/for-speakers/#start) from Speakerfolio and start with the Trainer template, or explore the DEI and Women's Leadership Premium template when you're ready for more.
+
+---
+
 # How to Make a Free Motivational Speaker Website (With 6 Examples)
 
 URL: https://speakerfolio.com/articles/free-motivational-speaker-website/
