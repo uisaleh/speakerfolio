@@ -891,6 +891,35 @@ export const SEEDS = [
     published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-4807, Free plan, Headliner template), 10 Dec 2026. Private preview first, not published yet.'
   },
   {
+    name: 'Latoya Thomas',
+    slug: 'latoya-thomas',
+    photo: '/assets/seed/latoya-thomas.webp',
+    headline: 'Emotional growth and empowerment coach, facilitator and speaker for women. Founder, EmpowHERed Living Coaching',
+    speakerType: 'Coach and speaker',
+    topics: ['Women and empowerment', 'Faith', 'Personal growth', 'Mental health and wellbeing'],
+    formats: ['Keynote', 'Workshop', 'Virtual'],
+    location: 'Largo, Florida, USA',
+    languages: 'English',
+    travel: 'U.S. and abroad',
+    audience: "Women's conferences, retreats, church and community gatherings",
+    fee: '$500 virtual; $750 local; $1,500 conference plus travel and lodging',
+    shortBio: 'Latoya Thomas is a faith-led emotional growth and empowerment coach, facilitator and speaker for women, and the founder of EmpowHERed Living Coaching.',
+    bio: "Latoya Thomas is an emotional growth and empowerment coach, facilitator and speaker for women, and the founder of EmpowHERed Living Coaching. Her practice is faith-led from the first word to the last.\nShe serves women who are ready for their next step: tired of shrinking, tired of being steered by every emotion and ready to stand in who God called them to be. She hosts the weekly EmpowHERed Circle and has completed the David Key NLP Practitioner course.",
+    talks: [
+      { title: 'Pouring from the Overflow', format: 'Keynote', length: '', summary: 'Serving, leading and loving from fullness instead of running on empty.', takeaways: [] },
+      { title: 'Emotional Regulation & Discernment', format: 'Talk or workshop', length: '', summary: 'How to pause, discern and respond from who you are.', takeaways: [] },
+      { title: 'Standing in Who God Called You to Be', format: 'Keynote', length: '', summary: 'Releasing old stories and standing in your God-given identity with confidence.', takeaways: [] },
+      { title: 'Becoming Her', format: 'Talk or workshop', length: '', summary: 'Who you are and who you are always becoming.', takeaways: [] }
+    ],
+    video: '',
+    videoTitle: '',
+    events: [],
+    quotes: [],
+    links: { website: 'https://latoyathomas.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/latoya-thomas-286659181/' },
+    bookingEmail: 'empowheredliving24@gmail.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a free speaker profile and website (SF-4556, Free plan, Pick for me), 11 Dec 2026. City and state only, no street address. Private preview first, not published yet.'
+  },
+  {
     name: 'Rishi Jain',
     slug: 'rishi-jain',
     photo: '/assets/seed/rishi-jain.webp',
