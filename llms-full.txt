@@ -4,6 +4,320 @@
 
 ---
 
+# How to Make a Free Motivational Speaker Website (With 6 Examples)
+
+URL: https://speakerfolio.com/articles/free-motivational-speaker-website/
+Published: 2026-12-12 · Author: Saleh, Speakerfolio
+
+**You can make a free motivational speaker website in an afternoon if you start with the content, not the design. Gather a strong stage photo, a short video, a two-line bio, your talk titles and two or three testimonials, then put them into a template built for speakers, with a booking form at the end. Speakerfolio builds this for you free: a one-page site on yourname.speakerfolio.com, written and designed from your LinkedIn profile, with six free templates to choose from and Premium designs when you want your own domain.**
+
+> **Key takeaways**
+> - A motivational speaker website has one job: help an event planner decide to contact you. Every section should support that.
+> - Content comes first. A great photo, a short clip and real testimonials matter more than the design.
+> - The six examples below come from real Speakerfolio templates, three free and three Premium, so you can see each layout before choosing.
+> - Free is enough to start. Upgrade to your own domain when bookings, a book or a growing audience make it worth it.
+
+## Why motivational speakers need a website (not just a LinkedIn profile)
+
+Imagine a school principal who has just watched you speak at a district conference. On the drive home, she wants to book you for her own staff day in August. She searches your name on her phone at a red light.
+
+What she finds in the next 30 seconds decides whether she emails you that evening.
+
+If she finds a LinkedIn profile, a few Instagram reels and an old podcast episode, she has to piece together what you speak about, whether you do school events and how to reach you. Busy people rarely finish that puzzle.
+
+If she finds a clean page with your photo, one line about what you do, a two-minute video, your talks, a quote from another principal and a "Book Adrian" button, the decision is easy.
+
+That's what a motivational speaker website is for. It isn't a digital business card. It's the page that turns "I loved that talk" into "Can you do 14 August?"
+
+## What people search for when they want a free speaker website
+
+| What speakers search for | What they really want to know | Where it's answered |
+|---|---|---|
+| "how to make a speaker website for free" | Can I get a professional site without paying? | Steps 1 to 7 |
+| "motivational speaker website examples" | What should mine look like? | The 6 examples |
+| "what to put on a motivational speaker website" | Which sections matter? | Steps 2 and 4 |
+| "free website for speakers" | Which tools are free, and what's the catch? | Free vs Premium |
+| "speaker website template" | Is there a ready-made design? | Step 3 and the examples |
+
+## Step 1: Decide what your website needs to do
+
+Before you choose a colour or a font, write down the one action you want a visitor to take. For almost every motivational speaker, that's "send a booking enquiry."
+
+Then think about who visits:
+
+| Visitor | What they want in under a minute |
+|---|---|
+| Corporate event planner | Your topics, a video, logos of past clients, a way to check dates |
+| School or university organiser | Whether you speak to students, your tone, a teacher's testimonial |
+| Association or conference committee | Your keynote titles, length, past events, a bio they can copy |
+| Faith or community leader | Your message, your values, upcoming events, how to invite you |
+| Someone who just saw you speak | Your book, your social links, how to stay in touch |
+
+You can't serve all of them equally on one page. Pick your main audience and write for them. Others will still find what they need lower down.
+
+## Step 2: Gather your content before you build anything
+
+Most speaker websites stall because people open a website builder before they have anything to put in it. Collect these first, in one folder.
+
+| Content | What "good" looks like | If you don't have it yet |
+|---|---|---|
+| Hero photo | You on stage, mid-gesture, with the audience visible | Ask your last event organiser for their photos |
+| Headshot | Clean, well lit, recent | A good phone and window light will do for now |
+| Video | Two to three minutes of you speaking live | Use a clip from a recorded talk or a webinar |
+| One-line positioning | "I help sales teams bounce back from a bad quarter" | Finish: "I help ___ to ___" |
+| Short bio | 60 to 100 words, third person | Write it once, use it everywhere |
+| Talk titles | Two to four talks, each with a one-line promise | Start with the talk you give most |
+| Testimonials | Two or three, with name, role and organisation | Email past organisers and ask two short questions |
+| Proof | Logos, stage count, audience size you can back up | Only use numbers you can stand behind |
+| Contact | A booking email and the details you need from planners | Decide: date, location, audience, budget |
+
+If your video is the missing piece, our guide on how to [become a motivational speaker](https://speakerfolio.com/articles/how-to-become-a-motivational-speaker/) covers how to get your first recorded talks.
+
+## Step 3: Choose a template that fits your kind of motivational speaking
+
+"Motivational speaker" covers a lot of ground. A speaker who tours school halls, one who keynotes sales kickoffs and one who speaks at churches need different pages.
+
+The fastest way to choose is to look at real examples. Here are six, all built on real Speakerfolio templates. The names and stories in them are sample content that shows how each layout works with real-looking text. You can open every preview.
+
+## 6 free and Premium motivational speaker website examples
+
+### Example 1: Ignite (free), the story-led motivational speaker
+
+**Preview:** [Ignite template](https://speakerfolio.com/templates/ignite.html)
+
+The sample speaker, Adrian Cole, opens with a bold headline: "You're not stuck. You're about to start." Underneath sits a one-line promise: motivational keynotes that get teams and students moving the same day.
+
+What makes it work:
+
+- **A cinematic dark design** with ember orange and full-bleed stage photos.
+- **A big numbers band** right under the hero, so planners see scale immediately.
+- **A personal story timeline**, from being laid off at 24 to the first school talk, the TEDx talk and the 600th stage. It reads like a comeback story because it is one.
+- **Four talks with formats and lengths**, from a 45-minute keynote to a 40-minute youth and campus session.
+- **A "How booking works" section** in four steps: discovery call, a talk built for your room, the day itself and follow-up.
+- **Testimonials with names, roles and organisations**, plus an FAQ.
+
+**Best for:** motivational speakers whose story is the talk, especially comeback, resilience and youth speakers.
+
+### Example 2: Headliner (free), the motivational keynote speaker with a book
+
+**Preview:** [Headliner template](https://speakerfolio.com/templates/headliner.html)
+
+Headliner is bold and editorial, in royal blue and black. The sample speaker, Zayan, is a keynote speaker and author, and the site puts the book right at the top with a pre-order banner.
+
+What makes it work:
+
+- **A clear promise in the hero**: "Make every room remember what you said."
+- **Three talks with three bullet takeaways each**, so planners can compare them quickly.
+- **A book section with buy links**, tying the book to the keynote.
+- **"Ways to book"**, laying out every format: in-person keynote, executive workshop, virtual keynote, fireside chat and book-bundle events.
+- **A speaker reel** and media appearances.
+
+**Best for:** motivational speakers who have written a book, or who mainly speak at conferences and corporate events.
+
+### Example 3: Spotlight (free), the faith and community motivational speaker
+
+**Preview:** [Spotlight template](https://speakerfolio.com/templates/spotlight.html)
+
+Spotlight uses bold condensed type in black, cream and orange. The sample speaker, Marco, opens with "Hope that shows up. Faith that acts." and speaks to churches, schools and community groups.
+
+What makes it work:
+
+- **"Messages" instead of "keynotes"**, which fits faith and community audiences.
+- **"Where to hear Marco next"**, a list of upcoming gatherings so people can see him live.
+- **"Ways to bring Marco to your community"**, with invite options for different kinds of hosts.
+- **A list of churches and organisations** he serves, and an FAQ for hosts.
+
+**Best for:** faith-based, community and youth motivational speakers who need a warm, values-led page.
+
+### Example 4: Motivational (Premium), the showreel-first headliner
+
+**Preview:** [Motivational Premium template](https://speakerfolio.com/templates/premium/motivational.html)
+
+This is the most cinematic of the six. The sample speaker's name, Marcus Bell, is set in a huge serif typeface over a full-bleed stage photo, with the line "Fall down seven times. Get back up eight."
+
+What makes it work:
+
+- **Showreel first**: "See the energy before you book it" sits right after the hero.
+- **"Pick the talk your room needs"**, with talks laid out so planners match them to their event.
+- **An impact numbers band** and a story timeline: "Eight years. One message."
+- **Formats and past events**: "Six formats, one standard" and "See your event in this list."
+- **A book offer for every attendee**, plus a speaker kit with everything a planner needs to promote the talk.
+- **A free download**, a five-minute morning reset, to grow an email list from people who've just heard him speak.
+
+**Best for:** established motivational speakers with good video who want a site that feels like a stage.
+
+### Example 5: Leadership (Premium), the motivational speaker for leaders
+
+**Preview:** [Leadership Premium template](https://speakerfolio.com/templates/premium/leadership.html)
+
+Not every motivational speaker shouts. This template, in huge condensed red type on espresso brown, is for speakers who motivate leaders. The sample speaker, Ryan Caldwell, opens with "Calm leaders build teams that win under pressure."
+
+What makes it work:
+
+- **It names the problem first**: "Promoted for the work. Not for leading people." Planners recognise their own managers in that line.
+- **Three keynotes with one goal**, followed by "Beyond the keynote" for workshops and follow-up programmes.
+- **A self-assessment**, "How steady is your leadership?", that gives visitors a reason to stay and get in touch.
+- **Results, media and a speaker kit**, plus the speaker's photo following the cursor in the hero.
+
+**Best for:** motivational speakers who work mainly with managers, leadership teams and HR.
+
+### Example 6: Keynote Speaker and Author (Premium), the talk and the book together
+
+**Preview:** [Keynote Speaker and Author Premium template](https://speakerfolio.com/templates/premium/keynote-author.html)
+
+Bold magenta, black and yellow. The sample speaker, Naomi Clarke, opens with "Trust is the strategy no one put in the plan," and her book, *The Trust Gap*, runs through the whole site.
+
+What makes it work:
+
+- **"Three talks. One idea that sticks."** Every talk connects to one big idea.
+- **The book behind the talks**, with buy links, and **"One booking. The talk and the book."**, packages that bundle a keynote with copies for attendees.
+- **"Hear it before you book it"**, a video section placed before the testimonials.
+- **A press kit and a newsletter**, The Trust Letter, to keep readers and planners close.
+
+**Best for:** motivational speakers who are authors and want to sell books alongside keynotes.
+
+### Which example fits you?
+
+| If you are… | Start with | Plan |
+|---|---|---|
+| A story-led speaker with a comeback or resilience message | Ignite | Free |
+| A keynote speaker with a book or a strong conference track record | Headliner | Free |
+| A faith, youth or community speaker | Spotlight | Free |
+| An established speaker with great stage video | Motivational | Premium |
+| A speaker who motivates managers and leadership teams | Leadership | Premium |
+| An author who wants to sell talks and books together | Keynote Speaker and Author | Premium |
+
+You can browse all of them on the Speakerfolio [speaker website templates](https://speakerfolio.com/templates/) page.
+
+## Step 4: Write the words that get you booked
+
+A beautiful template with vague words still won't get booked. Focus on four places.
+
+**Your hero line.** Say who you help and what changes. Not "Inspiring audiences worldwide," but "I help sales teams bounce back from a bad quarter in one morning."
+
+**Your talks.** For each talk, give a title, the format and length, one line on the problem it solves and three things the audience walks away with. Planners copy this straight into their event programme.
+
+**Your bio.** Write it in the third person, 60 to 100 words, ending with something human. Add a "Copy bio" button if your template has one; planners love it.
+
+**Your calls to action.** Use specific buttons: "Check availability," "Book Adrian" or "Watch the reel." Avoid "Learn more."
+
+Here's a talk description you can adapt:
+
+> **Start Before You're Ready** · Keynote · 45 minutes
+> Why waiting for confidence keeps teams stuck, and the 48-hour rule that gets them moving.
+> Your audience leaves with: a rule for acting on new ideas within two days, one honest conversation to start this week, and a story they'll retell at dinner.
+
+## Step 5: Add proof planners trust
+
+Motivational speaking is a crowded field, and planners book the speaker who feels least risky. Proof reduces that risk.
+
+| Proof | How to show it | Watch out for |
+|---|---|---|
+| Testimonials | Name, role, organisation and a specific result | Anonymous quotes ("Amazing! – J.") |
+| Video | Two to three minutes of you live, with audience reactions | A studio-only video with no audience |
+| Past clients | Logos or a simple list of organisations | Logos you don't have permission to use |
+| Numbers | Stages, years, countries | Numbers you can't back up |
+| Media | Podcasts, TV, articles, with links | "As seen on" without proof |
+
+The best time to collect testimonials is the day of the event. Send the organiser two questions within a week: "What did you hope the talk would do?" and "What happened?" Their answers become your strongest proof.
+
+## Step 6: Make booking effortless
+
+The booking section is where your website earns its keep. Keep it simple:
+
+- **Ask for what you need to quote**: name, email, organisation, event date, location, audience size and type of event.
+- **Show your email address too**, for planners who prefer to write directly.
+- **Tell people what happens next**: "You'll hear back within one working day."
+- **Put a booking button in the header**, so it's reachable from anywhere on the page.
+
+Our [motivational speaker website checklist](https://speakerfolio.com/articles/motivational-speaker-website-checklist/) walks through everything planners look for, section by section, if you want to check your page before launch.
+
+## Step 7: Launch, then put your link everywhere
+
+A website nobody visits can't book you. Once your site is live:
+
+1. **Add it to your social bios**: LinkedIn, Instagram, YouTube, TikTok and X.
+2. **Put it in your email signature**, with one line: "Motivational speaker · See my talks."
+3. **Show it on your last slide**, so audiences can find you after the talk.
+4. **Send it to past organisers**, with a thank-you and a request for a testimonial.
+5. **Use it in every speaking application**, instead of attaching a PDF.
+
+Then update it after every event: a new photo, a new testimonial, a new logo. A site that grows with you keeps working for you.
+
+## Free vs Premium: what you get
+
+| | Free speaker website | Premium speaker website |
+|---|---|---|
+| Web address | yourname.speakerfolio.com | Your own domain, for example yourname.com |
+| Pages | One page | As many pages as you need |
+| Design | Six free templates | Custom design, including the Premium templates above |
+| Set-up | Written and designed for you from your LinkedIn profile and details | Custom-built for you |
+| Booking form | Included | Included |
+| Speakerfolio credit | Small designer credit in the footer | No credit |
+| Directory listing | Included | Included |
+| Price | Free, no card needed | $100 a year; see the [pricing](https://speakerfolio.com/pricing/) page for the current offer |
+
+Start free. Upgrade when you want your own domain, more pages for a book or programmes, or a design that stands out at the top end of the market.
+
+## Common mistakes on motivational speaker websites
+
+| Mistake | Fix |
+|---|---|
+| A headline that could belong to anyone ("Inspire. Empower. Transform.") | Say who you help and what changes |
+| No video, or a video buried at the bottom | Put a two-minute clip near the top |
+| Talks without formats or lengths | Add format, length and three takeaways |
+| Testimonials without names | Ask permission to use name, role and organisation |
+| A contact page with only a form | Add your email and what happens next |
+| Slow, heavy pages on mobile | Most planners check on their phone; test yours |
+
+## How Speakerfolio makes your free motivational speaker website
+
+Speakerfolio exists for exactly this: giving speakers a professional website without the cost or the weekend lost to a website builder.
+
+**Free speaker website.** Send your LinkedIn profile and a few details, choose one of six free templates and Speakerfolio writes and designs a one-page site for you on yourname.speakerfolio.com. It includes your hero, talks, video, testimonials, bio and a booking form. There's no card and no setup fee; the only condition is a small designer credit in the footer. You can [get your free speaker website](https://speakerfolio.com/for-speakers/#start) in a few minutes.
+
+**Premium.** When you're ready for your own domain, Premium gives you a custom-designed site with as many pages as you need, your domain connected and no Speakerfolio credit, including designs like the Motivational, Leadership and Keynote Speaker and Author templates above. If you pick a Premium template on the request form, your request switches to Premium automatically.
+
+**The speaker directory.** Your profile is also listed in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/), where event planners search for speakers by topic, format and location.
+
+## Frequently asked questions
+
+### How do I make a free motivational speaker website?
+
+Gather a stage photo, a short video, a short bio, your talk titles and two or three testimonials. Then use a speaker website template with a booking form. Speakerfolio builds a free one-page site for you on yourname.speakerfolio.com from your LinkedIn profile and details.
+
+### What should a motivational speaker website include?
+
+A clear hero line about who you help, a stage photo, a two to three-minute video, your talks with formats and takeaways, testimonials with names, a short bio and a booking form with your email address.
+
+### Is a free speaker website good enough to get booked?
+
+Yes, if the content is strong. Planners care most about your video, talks and testimonials. A free site with those beats an expensive site without them. Upgrade when you want your own domain or more pages.
+
+### What are good motivational speaker website examples?
+
+The six examples above cover the main styles: story-led (Ignite), keynote and book (Headliner), faith and community (Spotlight), showreel-first (Motivational), leadership-focused (Leadership) and author-led (Keynote Speaker and Author).
+
+### Do I need my own domain as a motivational speaker?
+
+Not to start. A free address like yourname.speakerfolio.com works well while you build bookings. Your own domain looks more established and is worth it once you're speaking regularly or selling a book.
+
+### How long does it take to make a speaker website?
+
+Gathering your content takes the longest, usually a few days. With Speakerfolio, you send your details and choose a template, and the site is written and designed for you.
+
+### Can I switch from a free template to a Premium design later?
+
+Yes. You can start free and upgrade to Premium when you're ready. Premium includes your own domain, more pages and custom designs such as the Premium templates shown above.
+
+## Start your free motivational speaker website today
+
+A motivational speaker website doesn't need to be expensive or complicated. It needs to answer a planner's questions in under a minute and make it easy to book you. Gather your content, pick the example that fits your style and put your link everywhere you appear.
+
+[Get your free speaker website](https://speakerfolio.com/for-speakers/#start) from Speakerfolio, choose your template and give the next person who sees you speak a clear way to book you.
+
+---
+
 # How Do I Become a TED Speaker? 7 Realistic Steps to the TED and TEDx Stage
 
 URL: https://speakerfolio.com/articles/how-do-i-become-a-ted-speaker/
