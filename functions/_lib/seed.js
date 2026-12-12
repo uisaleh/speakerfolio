@@ -891,6 +891,35 @@ export const SEEDS = [
     published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-4807, Free plan, Headliner template), 10 Dec 2026. Private preview first, not published yet.'
   },
   {
+    name: 'Mario Trentim',
+    slug: 'mario-trentim',
+    photo: '/assets/seed/mario-trentim.webp',
+    headline: 'Keynote speaker on strategy execution, AI and PMOs. PMI Global Board of Directors (2025-2027). Author of 13 books',
+    speakerType: 'Keynote speaker and executive advisor',
+    topics: ['Leadership', 'Technology', 'Entrepreneurship'],
+    formats: ['Keynote', 'Workshop', 'Panel'],
+    location: 'Americana, SP, Brazil',
+    languages: 'Portuguese, English, Spanish',
+    travel: 'Brazil and abroad',
+    audience: 'Boards, companies, governments',
+    fee: 'On request',
+    shortBio: 'Mario Trentim is a member of the PMI Global Board of Directors, an engineer, LinkedIn Learning instructor and author of 13 books in 4 languages.',
+    bio: "Mario Trentim is a member of the Board of Directors of PMI Global (2025-2027), chairing the Audit and Risk Committee. An engineer and PhD candidate at ITA, he is a former UNOPS (UN) professional and former Brazilian Air Force officer.\nHe is a LinkedIn Top Voice, a Microsoft MVP for 10 years and a Microsoft Regional Director, and the author of 13 books in 4 languages. As a senior instructor at LinkedIn Learning, his 48 courses have reached more than 465,000 students.\nHe has given keynotes for Embraer, the Central Bank of Brazil, Petrobras, Claro, TJRR and dozens of companies, governments and associations, from boardrooms to audiences of 4,000+, in Portuguese, English and Spanish.",
+    talks: [
+      { title: 'A estratégia não falha no papel. Falha na segunda-feira.', format: 'Keynote', length: '', summary: 'Strategy execution: why strategies stall between the board decision and Monday morning, and how to make execution happen.', takeaways: [] },
+      { title: 'Sua empresa comprou IA. E agora, quem decide?', format: 'Keynote', length: '', summary: 'AI applied to management: roles, decision criteria and governance for AI initiatives.', takeaways: [] },
+      { title: 'Perpetuidade & Design Organizacional', format: 'Keynote', length: '', summary: 'Longevity, governance and organizational design.', takeaways: [] },
+      { title: 'Disciplina Consciente', format: 'Keynote', length: '', summary: 'The discipline behind execution.', takeaways: [] }
+    ],
+    video: 'https://www.youtube.com/watch?v=AITWDI4T38w',
+    videoTitle: 'Mario Trentim speaking',
+    events: [],
+    quotes: [],
+    links: { website: 'https://mariotrentim.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/trentim/' },
+    bookingEmail: 'sabrina@trentim.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a free speaker listing and website (SF-8190, Free plan, Pick for me), 12 Dec 2026. No fees to be published. Commercial contact Sabrina Neves. Private preview first, not published yet.'
+  },
+  {
     name: 'Caciano Kuffel',
     slug: 'caciano-kuffel',
     photo: '/assets/seed/caciano-kuffel.webp',
