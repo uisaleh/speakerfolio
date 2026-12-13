@@ -11,6 +11,15 @@ const REMOVED = new Set(['emilyadams']);
 const GA_TAG = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FW50KBR0Y7');window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-FW50KBR0Y7';document.head.appendChild(s);},1200);});</script>";
 const GONE_PAGE = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page removed</title><style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b0c0e;color:#fff;font-family:system-ui,sans-serif;padding:24px;box-sizing:border-box;text-align:center}</style></head><body><p>This page has been removed.</p></body></html>';
 
+// WhatsApp chat card on the main site's own pages (not client sites, template previews, the admin or the API).
+const CHAT_TAG = '<script src="/assets/js/wa-chat.js?v=1" defer></script>';
+function withChat(res, url) {
+  const p = url.pathname;
+  if (p.startsWith('/api/') || p.startsWith('/admin') || (p.startsWith('/templates/') && !/^\/templates\/(index\.html)?$/.test(p))) return res;
+  if (res.status !== 200 || !(res.headers.get('Content-Type') || '').includes('text/html')) return res;
+  return new HTMLRewriter().on('body', { element(e) { e.append(CHAT_TAG, { html: true }); } }).transform(res);
+}
+
 export async function onRequest(context) {
   const { request, env, next } = context;
   const url = new URL(request.url);
@@ -38,7 +47,7 @@ export async function onRequest(context) {
       const dest = 'https://' + first + '.speakerfolio.com' + (rest === '' || rest === '/' || rest === '/index.html' ? '/' : rest) + url.search;
       return Response.redirect(dest, 301);
     }
-    return next();
+    return withChat(await next(), url);
   }
 
   const sub = labels[0].replace(/[^a-z0-9-]/g, '');
