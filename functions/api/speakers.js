@@ -9,8 +9,17 @@ import { pingIndexNow, speakerUrls } from '../_lib/indexnow.js';
 import { topicSlug } from '../_lib/speakers.js';
 import { json, authorised, getIndex, getSpeaker, writeIndex, cleanSpeaker, summary, photoUrl, previewToken, TOPICS, FORMATS, applyPatches, SELF_FIELDS } from '../_lib/speakers.js';
 
-export async function onRequestGet({ request, env }) {
+export async function onRequestGet(ctx) {
+  try { return await handleGet(ctx); }
+  catch (e) { return json({ ok: false, error: 'Storage error: ' + (e && e.message ? e.message : String(e)) }, 503); }
+}
+
+async function handleGet({ request, env }) {
   const url = new URL(request.url);
+  if (url.searchParams.has('health')) {
+    try { const v = await env.SUBMISSIONS.get('spk-index'); return json({ ok: true, kv: 'ok', indexBytes: (v || '').length }); }
+    catch (e) { return json({ ok: false, kv: 'error', error: String(e && e.message || e) }, 503); }
+  }
   const admin = url.searchParams.has('admin') || url.searchParams.has('slug') || url.searchParams.has('review');
   if (!admin) {
     const list = (await getIndex(env)).filter((s) => s.published).map((s) => Object.assign({}, s, { url: '/speakers/' + s.slug + '/', photo: photoUrl(s) }));
