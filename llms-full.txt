@@ -4,6 +4,293 @@
 
 ---
 
+# Free Speaker Website for DEI and Women's Leadership Speakers (8 Steps)
+
+URL: https://speakerfolio.com/articles/free-speaker-website-for-dei-and-women-leadership-speakers/
+Published: 2026-12-13 · Author: Saleh, Speakerfolio
+
+**A free speaker website for DEI and women's leadership speakers should do three things well: say who you help and what changes, show your talks with clear takeaways, and make booking easy for HR teams, ERG leads and event planners. You don't need to pay for that. Speakerfolio builds a free one-page speaker website for you on yourname.speakerfolio.com, written and designed from your LinkedIn profile, with a booking form and a listing in the speaker directory. Upgrade to Premium and your own domain only when your bookings make it worth it.**
+
+> **Key takeaways**
+> - A free website is enough to get booked if it answers a buyer's questions in under a minute: who you help, what you speak about, proof and how to book.
+> - Use the words your buyers use. Many organisations now say inclusion, belonging or inclusive leadership, so name outcomes, not just labels.
+> - Plan your site around the calendar. International Women's Day, Women's History Month, Pride Month and Black History Month are booked months ahead.
+> - Pick a free template that matches how you work: keynotes, workshops, coaching or community talks.
+
+## Why DEI and women's leadership speakers need their own website
+
+It's mid-November. Funmi Adeyemi chairs the women's network at a 3,000-person engineering firm in Birmingham, and she has just been given a budget for an International Women's Day event. She has three names from colleagues and a deadline to send a shortlist to HR by Friday.
+
+She looks each speaker up on her phone.
+
+The first has a LinkedIn profile with a long post history but no clear list of talks. The second has a personal blog last updated in 2022. The third has a clean one-page site: a stage photo, one line ("I help women engineers claim the room and the promotion"), three talks with lengths and takeaways, a quote from another ERG chair and a form that asks for the date and audience size.
+
+Funmi books the third speaker. Not because she was the best on stage, but because she was the easiest to say yes to.
+
+That's what a speaker website is for, and why DEI and women's leadership speakers need one more than most. Your buyers usually have to justify the booking to someone else: a Chief People Officer, a budget holder, a cautious leadership team. A clear website gives them the words and the link to forward.
+
+The good news is that this kind of site doesn't have to cost anything.
+
+## What people search for
+
+| What speakers search for | What they really want to know | Where it's answered |
+|---|---|---|
+| "free speaker website" | Can I get a professional site without paying? | Your free options |
+| "DEI speaker website" | What should mine include? | Steps 1 to 8 |
+| "women in leadership speaker website template" | Is there a ready-made design for me? | Which free template fits you |
+| "how to get booked for International Women's Day" | When and how do buyers book? | Step 6 |
+| "free vs paid speaker website" | When is it worth paying? | Free vs Premium |
+
+## Your free options compared
+
+You have four realistic ways to get online without paying for a website.
+
+| Option | What you get | The catch |
+|---|---|---|
+| LinkedIn profile only | Credibility and a network you already have | No clear talks page, no booking form, and buyers have to dig |
+| A free plan on a general website builder | A page you design yourself | The builder's own branding and address, and hours of design work |
+| A link-in-bio page | A list of links | Looks thin to an HR buyer comparing speakers |
+| A free Speakerfolio speaker website | A one-page site written and designed for you, built for speakers, with a booking form and a directory listing | A small designer credit in the footer, and one page rather than many |
+
+LinkedIn still matters. Keep it updated and link it from your site. But LinkedIn is built for your network, not for a buyer who has never met you and needs to decide in two minutes. A speaker website is built for that buyer.
+
+## Which free template fits your kind of DEI work
+
+Speakerfolio has six free templates. Each one was designed with a different kind of speaker in mind, shown with a sample speaker so you can see how a finished site looks. Here's how they map to DEI and women's leadership work.
+
+| Free template | Built around | Best for |
+|---|---|---|
+| [Headliner](https://speakerfolio.com/templates/headliner.html) | A bold hero, headline numbers, talks with takeaways, a reel and a book | Keynote speakers and authors on inclusive leadership or women in leadership |
+| [Trainer](https://speakerfolio.com/templates/trainer.html) | Programmes, a results section, client stories and an FAQ | DEI facilitators who run workshops, allyship training or manager programmes |
+| [Coach](https://speakerfolio.com/templates/coach.html) | A method, programmes, reviews, a podcast and a free call | Women's leadership coaches who also speak |
+| [Ignite](https://speakerfolio.com/templates/ignite.html) | Full-bleed stage photos, a personal story timeline, a stats band and an FAQ | Speakers whose own career story is the heart of the talk |
+| [Studio](https://speakerfolio.com/templates/studio.html) | A cinematic hero, speaking reel, keynote topics and press | Speakers on belonging and workplace culture |
+| [Spotlight](https://speakerfolio.com/templates/spotlight.html) | Messages, upcoming gatherings and invite options | Speakers who work with community groups, schools and faith organisations |
+
+### Headliner: for the inclusive leadership keynote speaker
+
+The Headliner template, shown with a sample speaker called Zayan Malik, opens with a one-line promise ("Make every room remember what you said"), a short line on who he helps and two buttons: "Book Zayan" and "Watch the reel". Directly under the hero sit three numbers: keynotes delivered, countries spoken in and an average event rating.
+
+For a women's leadership keynote speaker, the same structure might read: "Help women lead without shrinking. Keynotes for companies that want more women in senior roles." Then your numbers, your talks and your reel. The talks section gives each keynote a format, a length and three takeaways, which is exactly what an HR buyer needs to paste into an internal approval email.
+
+### Trainer: for the DEI facilitator
+
+The Trainer template, shown with a sample trainer called Amara Okafor, is built for people who sell programmes, not just talks. Its hero says "I train managers to lead through change", and it places a buyer quote and "Now booking spring 2027 programs" right at the top.
+
+Further down are named programmes, a two-step process (design, then deliver and follow up), a results section ("87% of managers are still using at least one tool from my sessions 30 days later") and client stories. For an allyship or inclusive hiring facilitator, swap change management for your own topics and keep the structure. That results section is especially useful for DEI work, where buyers increasingly have to show what a session achieved. Our guide on [how DEI speakers can show impact](https://speakerfolio.com/articles/how-dei-speakers-can-show-impact-on-their-website/) explains how to collect those numbers.
+
+### Coach: for the women's leadership coach who speaks
+
+The Coach template, shown with a sample coach called David Whitmore, leads with a warm promise and a "Book a Free Clarity Call" button, then shows reviews, a named method, programmes, results and a podcast. If you run a women's leadership cohort or one-to-one coaching and speak at conferences to fill it, this layout puts both in one place.
+
+## Step 1: Say who you help and what changes
+
+Your hero line is the most important sentence on your site. Most DEI speaker websites waste it on a slogan: "Inspiring inclusive futures" or "Empowering women everywhere". A buyer can't tell from that who you're for or what you do.
+
+Use this formula: **I help [who] [do what], so that [result].**
+
+- "I help managers run meetings where everyone speaks up, so teams make better decisions."
+- "I help women in finance negotiate for the role, the raise and the resources."
+- "I help hiring teams find where bias hides in their process, and fix it in small steps."
+- "I help ERG leaders turn heritage months into year-round action."
+
+Then add one short line underneath with your audiences and formats: "Keynotes and half-day workshops for HR teams, women's networks and leadership offsites."
+
+## Step 2: Use the words your buyers use
+
+Language around this work has changed quickly. A Conference Board analysis found that 53% of S&P 100 companies made material changes to their DEI messaging, structure or terminology in their 2025 annual reports, and a third removed the word "equity" entirely ([Harvard Law School Forum on Corporate Governance](https://corpgov.law.harvard.edu/2025/08/20/dei-in-transition-2025-corporate-diversity-disclosure-trends)).
+
+You don't need to drop your expertise or your values. But your website should help the buyer search for you and approve you, in their own language. A few practical moves:
+
+- **Name the outcome, not only the label.** "Inclusive leadership", "fair hiring", "women in leadership", "allyship", "belonging" and "psychological safety" all describe specific results buyers search for.
+- **Match the audience.** A talk for a women's network can speak directly about women's careers. A talk for all managers might lead with better decisions and retention.
+- **Keep your values visible.** A short "How I work" section, such as "Evidence first, no blame, safe for every room", reassures cautious buyers without diluting what you stand for.
+
+## Step 3: Write three talks a buyer can approve
+
+Three signature talks are enough for a free one-page site. More than four and buyers start skimming.
+
+Give each talk four things: a clear title, an audience and length, a one-sentence promise and three takeaways.
+
+**Example: a women's leadership keynote**
+
+> **Claim Your Seat**
+> Women's networks · All staff · 45 minutes
+> How women can speak with authority, ask for what they've earned and build the sponsors who open doors.
+> - Three phrases that stop you being talked over
+> - How to prepare for a pay or promotion conversation
+> - Why sponsors matter more than mentors, and how to find one
+
+**Example: an inclusive leadership workshop**
+
+> **The Inclusive Meeting**
+> Managers · Half-day workshop · Up to 40
+> Practical habits that change who speaks, who gets credit and who stays.
+> - Five meeting habits that bring quieter voices in
+> - How to redirect credit without a confrontation
+> - A 30-day plan every manager can start on Monday
+
+Notice that neither talk depends on a slogan. A buyer can read either one and picture the session.
+
+## Step 4: Add the proof you already have
+
+You may think you don't have enough proof yet. Most speakers have more than they realise.
+
+| Proof | Where to find it | How to show it |
+|---|---|---|
+| Testimonials | Thank-you emails, LinkedIn messages, event feedback | Two or three sentences with name, role and organisation |
+| Audiences | Your calendar from the last two years | "Spoken for women's networks at banks, hospitals and tech firms" |
+| Numbers | Session ratings, survey results, attendance | "4.8/5 average rating across 40 sessions" |
+| Credentials | Your career, certifications, a book or podcast | A short "Why work with me" list |
+| Media | Podcast guest spots, articles, panels | An "As heard on" line |
+
+Ask permission before you name a client or quote someone. If an organisation prefers not to be named, describe it: "Chair of the Women's Network, a FTSE 250 insurer" is still strong.
+
+Testimonials work best when they say what changed, not just that the session was inspiring. "Our women's network doubled its membership in the quarter after Abena's keynote" is far stronger than "Abena was amazing."
+
+## Step 5: Use photos and video that show you working
+
+For DEI and women's leadership speakers, photos do a lot of quiet work. A buyer is picturing you in front of their people.
+
+- **A stage photo as your hero.** You, mid-talk, with a microphone and an audience visible if possible. It shows you've done this before.
+- **A warm portrait for your about section.** Natural light, a real smile and nothing too staged.
+- **A short reel.** Two minutes is plenty. A phone video from the back of the room, with captions, is better than nothing. Our guide to [making a two-minute speaker reel](https://speakerfolio.com/articles/make-a-two-minute-speaker-reel-from-footage-you-already-have/) shows how to cut one from footage you already have.
+
+Add descriptive alt text to every image, such as "Abena Owusu speaking at a women's leadership conference in Manchester". It helps screen reader users and search engines alike, and an accessible site is part of practising what you speak about.
+
+## Step 6: Plan your site around the calendar
+
+Much of the demand for DEI and women's leadership speakers clusters around a few dates. Buyers start searching months ahead, so your site should be ready before they do.
+
+| Moment | When | When buyers start looking |
+|---|---|---|
+| International Women's Day | 8 March | Often the previous autumn |
+| Women's History Month | March (US, UK) | Late autumn to winter |
+| Pride Month | June | Early spring |
+| Black History Month | February (US, Canada), October (UK) | A few months before |
+| ERG launches, leadership offsites and conferences | All year | Two to three months ahead |
+
+Name these moments on your site. A line such as "Now booking International Women's Day 2027 keynotes and workshops" tells a buyer you're available and that you understand their timeline. The Speakerfolio DEI and Women's Leadership Premium template takes this further with a full "Calendar moments" section, but a single line on a free site does most of the work.
+
+Then make sure you're not only booked for one week a year. Offer talks that suit ERG launches, manager training and leadership offsites, so the same buyers come back in June and October.
+
+## Step 7: Make the booking form ask the right questions
+
+A good booking form saves you a call and tells the buyer you're organised. Ask for:
+
+- Name, role and organisation
+- Event date, or a range if it isn't fixed
+- Occasion (for example International Women's Day, ERG event, leadership offsite, conference)
+- Audience size and who will be in the room
+- Format: keynote, workshop, panel, virtual
+- Anything else you should know
+
+Under the form, say what happens next: "I reply within two working days with availability and a short call to tailor the session." Buyers like knowing they won't be left waiting.
+
+## Step 8: Launch it and put the link everywhere
+
+A website no one sees can't book you. Once it's live:
+
+1. Add it to your LinkedIn Featured section and contact info.
+2. Put it in your email signature.
+3. Send it to the last three people who booked you, with a thank-you note.
+4. Share it with ERG chairs and HR contacts as you meet them.
+5. Make sure your profile is complete in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/), where event planners search by topic and format.
+
+## A copyable hero and short bio
+
+Here's a complete example you can adapt for your own free site. Replace every detail with your own.
+
+> **Hero**
+> Inclusive leadership speaker · Manchester · Speaking across the UK and virtually
+> **Help every voice count in the room.**
+> Keynotes and workshops for managers, women's networks and HR teams who want inclusion to show up in everyday decisions.
+> Book Abena · Watch the reel
+
+> **Short bio (50 words)**
+> Abena Owusu is an inclusive leadership speaker and former engineering manager. She spent 14 years leading teams in aerospace, often as the only woman in the room. Today she helps managers run fairer meetings and helps women claim the room, the role and the promotion. She is based in Manchester.
+
+Note what the bio does: it gives a career fact, a turning point, the outcome and a location. Planners copy short bios straight into programmes and introductions, so keep one ready. Our guide on [writing a speaker bio planners can use](https://speakerfolio.com/articles/how-to-write-a-speaker-bio-planners-can-actually-use/) has more examples.
+
+## Free vs Premium: what you get
+
+| | Free speaker website | Premium speaker website |
+|---|---|---|
+| Web address | yourname.speakerfolio.com | Your own domain, for example yourname.com |
+| Pages | One page | As many pages as you need |
+| Design | Six free templates | Custom design, including the DEI and Women's Leadership Premium template |
+| Set-up | Written and designed for you from your LinkedIn profile and details | Custom-built for you |
+| Booking form | Included | Included |
+| Speakerfolio credit | Small designer credit in the footer | No credit |
+| Directory listing | Included | Included |
+| Price | Free, no card needed | $100 a year; see the [pricing](https://speakerfolio.com/pricing/) page for the current offer |
+
+**When to upgrade:** start free. Consider Premium when you want your own domain, separate pages for programmes, a book or a podcast, or a site with more room for proof. The [DEI and Women's Leadership Premium template](https://speakerfolio.com/templates/premium/dei-womens-leadership.html), shown with sample speaker Elena Ward, includes "Who I help" by buyer type, four signature keynotes, seven formats, an impact and results section, testimonials, calendar moments, "How I speak", a book and a podcast.
+
+## Common mistakes on DEI speaker websites
+
+| Mistake | Fix |
+|---|---|
+| A slogan in the hero ("Empowering inclusive futures") | Say who you help and what changes |
+| Only one talk, or ten | Three signature talks with audience, length and takeaways |
+| Labels buyers can't use internally | Name outcomes in your buyers' own words |
+| Testimonials signed with initials | Full name and role, or a role and organisation description |
+| No mention of key dates | Add "Now booking International Women's Day" and similar lines |
+| A contact page with just an email | A booking form that asks for date, occasion and audience |
+| Images without alt text | Describe every image; accessibility is part of the message |
+
+## How Speakerfolio helps DEI and women's leadership speakers
+
+Speakerfolio gives speakers a professional website and a place in front of event planners, without the cost of an agency or a weekend lost to a website builder.
+
+**Free speaker website.** Send your LinkedIn profile and a few details, choose one of six free templates, and Speakerfolio writes and designs a one-page site for you on yourname.speakerfolio.com. It includes your hero, talks, video, proof, bio and a booking form. There's no card and no setup fee; the only condition is a small designer credit in the footer. You can [get a free speaker website](https://speakerfolio.com/for-speakers/#start) in a few minutes.
+
+**Premium.** When you're ready for your own domain and more pages, Premium gives you a custom-designed site with no Speakerfolio credit, including the DEI and Women's Leadership design. If you pick a Premium template on the request form, your request switches to Premium.
+
+**The speaker directory.** Your profile is listed in the Speakerfolio speaker directory, where HR teams, ERG leads and event planners search for speakers by topic, format and location.
+
+## Frequently asked questions
+
+### Can I get a free speaker website as a DEI speaker?
+
+Yes. Speakerfolio builds a free one-page speaker website on yourname.speakerfolio.com from your LinkedIn profile and details. It includes your talks, proof, bio and a booking form, and a listing in the speaker directory, with no card needed.
+
+### Which free template is best for a women's leadership speaker?
+
+Headliner suits keynote speakers and authors, Trainer suits facilitators who run workshops and programmes, and Coach suits women's leadership coaches who also speak. You can preview each template before choosing.
+
+### What should a DEI speaker website include?
+
+A clear hero line about who you help and what changes, three signature talks with takeaways, proof such as testimonials and results, a short bio, a stage photo or reel, and a booking form that asks for date, occasion and audience.
+
+### Should I use the term "DEI" on my website?
+
+Use the words your buyers use. Many organisations now describe this work as inclusion, belonging, inclusive leadership or fair hiring, so naming outcomes helps buyers find and approve you without diluting your expertise.
+
+### When should I start promoting International Women's Day talks?
+
+Have your site ready by the autumn before. Many organisations plan International Women's Day events months ahead, and a line like "Now booking International Women's Day keynotes" helps buyers see you're available.
+
+### What's the difference between the free website and Premium?
+
+The free website is one page on a Speakerfolio address with a small designer credit. Premium adds your own domain, as many pages as you need, custom design and no credit, for $100 a year.
+
+### Do I need testimonials before I launch?
+
+No. Launch with what you have, such as audiences, a session rating or a thank-you email, and add testimonials as you collect them. Ask within a week of each event, while the buyer still remembers the details.
+
+### Will a speaker website get me more bookings?
+
+A website makes it easier for buyers to find you, understand your talks and approve the booking. It can't guarantee bookings, but it removes many of the reasons buyers choose someone else.
+
+## Start your free DEI speaker website today
+
+A free speaker website for DEI and women's leadership speakers doesn't need to be complicated. It needs a clear promise, three talks a buyer can approve, honest proof and an easy way to book, ready before the busy months begin.
+
+[Get your free speaker website](https://speakerfolio.com/for-speakers/#start) from Speakerfolio, pick the template that fits how you work and give the next HR lead or ERG chair who searches your name a clear reason to say yes.
+
+---
+
 # How DEI Speakers Can Show Impact on Their Website (8 Steps)
 
 URL: https://speakerfolio.com/articles/how-dei-speakers-can-show-impact-on-their-website/
