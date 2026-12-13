@@ -8,7 +8,7 @@ export async function onRequestGet({ env, next }) {
   try {
     const arts = await getPublishedArticles(env);
     if (arts.length) txt += '\n## Latest articles\n' + arts.map((a) => '- [' + a.title + '](' + SITE + '/articles/' + a.slug + '/): ' + a.desc).join('\n') + '\n';
-    const list = await getPublished(env);
+    const list = await getPublished(env, { cached: true });
     if (list.length) {
       txt += '\n## Speakers\n' + list.map((s) => '- [' + s.name + '](' + SITE + '/speakers/' + s.slug + '/): ' + s.headline.replace(/\.?$/, '.') + ((s.topics || []).length ? ' Topics: ' + s.topics.join(', ') + '.' : '') + (s.location ? ' Based in ' + s.location + '.' : '')).join('\n') + '\n';
     }

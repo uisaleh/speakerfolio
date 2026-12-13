@@ -13,6 +13,6 @@ export async function onRequestGet({ request, env }) {
       return Response.redirect(url.origin + '/speakers/topic/' + slugify(topic) + '/' + (rest.toString() ? '?' + rest : ''), 301);
     }
   }
-  const all = await getIndex(env);
+  const all = await getIndex(env, { cached: true });
   return directoryPage({ all, topic: null, q: url.searchParams.get('q') || '', format: (url.searchParams.get('format') || '').split(',')[0], path: '/speakers/' });
 }

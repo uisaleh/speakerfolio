@@ -6,7 +6,7 @@ export async function onRequestGet({ env, next }) {
   const res = await next();
   let xml = await res.text();
   try {
-    const list = await getPublished(env);
+    const list = await getPublished(env, { cached: true });
     const add = TOPICS.filter((t) => list.some((s) => (s.topics || []).includes(t)))
       .map((t) => '<url><loc>' + SITE + '/speakers/topic/' + topicSlug(t) + '/</loc><priority>0.7</priority></url>\n')
       .concat(list.map((s) => '<url><loc>' + SITE + '/speakers/' + s.slug + '/</loc><lastmod>' + String(s.updatedAt || '').slice(0, 10) + '</lastmod><priority>0.8</priority></url>\n'));

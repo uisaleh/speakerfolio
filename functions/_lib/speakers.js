@@ -82,17 +82,46 @@ export async function previewToken(env, slug) {
   return env.ADMIN_PASSWORD ? (await sha(env.ADMIN_PASSWORD + ':preview:' + slug)).slice(0, 24) : '';
 }
 
+// ---------- edge cache in front of KV ----------
+// Public pages read KV through the Cloudflare cache, so page views and crawlers don't use up the daily KV read
+// allowance. A 30-day backup copy is kept too: if KV ever refuses a read, visitors get the last good copy, not an empty page.
+const CK = 'https://speakerfolio.com/__kv/';
+const NONE = '\u0000none';
+function edge() { try { return caches.default; } catch (e) { return null; } }
+const ckey = (kind, key) => new Request(CK + kind + '/' + encodeURIComponent(key));
+export async function kvCached(env, key, ttl = 60) {
+  const c = edge();
+  if (c) { try { const hit = await c.match(ckey('f', key)); if (hit) { const t = await hit.text(); return t === NONE ? null : t; } } catch (e) { /* read KV */ } }
+  try {
+    const v = await env.SUBMISSIONS.get(key);
+    if (c) {
+      try {
+        await c.put(ckey('f', key), new Response(v == null ? NONE : v, { headers: { 'Cache-Control': 'public, max-age=' + ttl } }));
+        if (v != null) await c.put(ckey('b', key), new Response(v, { headers: { 'Cache-Control': 'public, max-age=2592000' } }));
+      } catch (e) { /* cache is best effort */ }
+    }
+    return v;
+  } catch (e) {
+    if (c) { try { const old = await c.match(ckey('b', key)); if (old) return await old.text(); } catch (x) { /* nothing cached */ } }
+    throw e;
+  }
+}
+export async function kvForget(key) {
+  const c = edge(); if (c) { try { await c.delete(ckey('f', key)); } catch (e) { /* best effort */ } }
+}
+
 // ---------- storage ----------
-export async function getIndex(env) {
+// { cached: true } for public pages; admin code reads KV directly so it always sees the latest data.
+export async function getIndex(env, opt = {}) {
   if (!env.SUBMISSIONS) return [];
-  try { return JSON.parse((await env.SUBMISSIONS.get('spk-index')) || '[]'); } catch (e) { return []; }
+  try { return JSON.parse((opt.cached ? await kvCached(env, 'spk-index', 60) : await env.SUBMISSIONS.get('spk-index')) || '[]'); } catch (e) { return []; }
 }
-export async function getPublished(env) {
-  return (await getIndex(env)).filter((s) => s.published);
+export async function getPublished(env, opt = {}) {
+  return (await getIndex(env, opt)).filter((s) => s.published);
 }
-export async function getSpeaker(env, slug) {
+export async function getSpeaker(env, slug, opt = {}) {
   if (!env.SUBMISSIONS || !slug) return null;
-  try { return JSON.parse((await env.SUBMISSIONS.get('spk:' + slug)) || 'null'); } catch (e) { return null; }
+  try { return JSON.parse((opt.cached ? await kvCached(env, 'spk:' + slug, 120) : await env.SUBMISSIONS.get('spk:' + slug)) || 'null'); } catch (e) { return null; }
 }
 export function photoUrl(s) {
   return s.photoVer ? '/media/speakers/' + s.slug + '-' + s.photoVer + '.webp' : '';
@@ -106,6 +135,7 @@ export function summary(s) {
 export async function writeIndex(env, list) {
   list.sort((a, b) => (b.featured - a.featured) || String(b.createdAt).localeCompare(String(a.createdAt)));
   await env.SUBMISSIONS.put('spk-index', JSON.stringify(list));
+  await kvForget('spk-index');
 }
 
 const T = (v, n) => String(v == null ? '' : v).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '').trim().slice(0, n);
@@ -251,16 +281,25 @@ export { W, WD, EB, H2 };
 
 // Apply one-time PATCHES (see seed.js) to stored speakers. Cheap when already applied.
 export async function applyPatches(env, patches) {
-  const kv = env.SUBMISSIONS; if (!kv) return;
+  const kv = env.SUBMISSIONS; if (!kv || !patches.length) return;
+  // one stored list of applied patches, so a check costs one read instead of one per patch
+  let done = [];
+  try { done = JSON.parse((await kv.get('patches-done')) || '[]'); } catch (e) { done = []; }
+  const have = new Set(done);
+  let changed = false;
   for (const p of patches) {
-    if (await kv.get('patch-done:' + p.id, { cacheTtl: 300 })) continue;
-    const rec = await kv.get('spk:' + p.slug, 'json');
-    if (rec) {
-      if (p.links) rec.links = Object.assign({}, rec.links || {}, p.links);
-      if (p.set) Object.assign(rec, p.set);
-      rec.updatedAt = new Date().toISOString();
-      await kv.put('spk:' + p.slug, JSON.stringify(rec));
+    if (have.has(p.id)) continue;
+    if (!(await kv.get('patch-done:' + p.id))) {
+      const rec = await kv.get('spk:' + p.slug, 'json');
+      if (rec) {
+        if (p.links) rec.links = Object.assign({}, rec.links || {}, p.links);
+        if (p.set) Object.assign(rec, p.set);
+        rec.updatedAt = new Date().toISOString();
+        await kv.put('spk:' + p.slug, JSON.stringify(rec));
+      }
+      await kv.put('patch-done:' + p.id, '1');
     }
-    await kv.put('patch-done:' + p.id, '1');
+    have.add(p.id); changed = true;
   }
+  if (changed) await kv.put('patches-done', JSON.stringify([...have]));
 }

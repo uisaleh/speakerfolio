@@ -22,7 +22,7 @@ async function handleGet({ request, env }) {
   }
   const admin = url.searchParams.has('admin') || url.searchParams.has('slug') || url.searchParams.has('review');
   if (!admin) {
-    const list = (await getIndex(env)).filter((s) => s.published).map((s) => Object.assign({}, s, { url: '/speakers/' + s.slug + '/', photo: photoUrl(s) }));
+    const list = (await getIndex(env, { cached: true })).filter((s) => s.published).map((s) => Object.assign({}, s, { url: '/speakers/' + s.slug + '/', photo: photoUrl(s) }));
     return new Response(JSON.stringify({ ok: true, speakers: list }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=60' } });
   }
   if (!(await authorised(request, env))) return json({ ok: false, error: 'Wrong password.' }, 401);
@@ -77,9 +77,15 @@ async function syncIndex(env, extra = []) {
 async function addSeeds(env) {
   const kv = env.SUBMISSIONS;
   const added = [];
+  // one stored list of imported seeds, so a check costs one read instead of one per seed
+  let done = [];
+  try { done = JSON.parse((await kv.get('seeds-done')) || '[]'); } catch (e) { done = []; }
+  const have = new Set(done);
+  const before = have.size;
   for (const d of SEEDS) {
     const slug = d.slug;
-    if (await kv.get('seed-done:' + slug, { cacheTtl: 60 })) continue;
+    if (have.has(slug)) continue;
+    if (await kv.get('seed-done:' + slug)) { have.add(slug); continue; }
     if (!(await kv.get('spk:' + slug))) {
       const res = cleanSpeaker(d, null);
       if (res.error) continue;
@@ -97,7 +103,9 @@ async function addSeeds(env) {
       added.push(res.speaker);
     }
     await kv.put('seed-done:' + slug, '1');
+    have.add(slug);
   }
+  if (have.size !== before) await kv.put('seeds-done', JSON.stringify([...have]));
   return added;
 }
 

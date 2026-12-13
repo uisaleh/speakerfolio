@@ -75,7 +75,7 @@ export async function onRequestGet({ request, env, next }) {
   if (res.status !== 200 || !(res.headers.get('Content-Type') || '').includes('text/html')) return res;
   let html = await res.text();
   try {
-    const list = localFirst(await getIndex(env), countryNames(request.cf && request.cf.country));
+    const list = localFirst(await getIndex(env, { cached: true }), countryNames(request.cf && request.cf.country));
     if (list.some((s) => s.published)) {
       html = html.replace(/<!--FEATURED-->[\s\S]*?<!--\/FEATURED-->/, '<!--FEATURED-->' + featuredGrid(list) + '<!--/FEATURED-->');
       html = heroAvatars(html, list);

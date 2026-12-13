@@ -7,7 +7,7 @@ export async function onRequestGet({ request, env, params, next }) {
   const url = new URL(request.url);
   const slug = String(params.slug || '').toLowerCase();
   if (!/^[a-z0-9-]+$/.test(slug)) return res;
-  const a = await getArticle(env, slug);
+  const a = await getArticle(env, slug, { cached: !url.searchParams.has('preview') });
   if (!a) return res;
   if (!url.pathname.endsWith('/')) return Response.redirect(url.origin + url.pathname + '/' + url.search, 301);
   let preview = false;
