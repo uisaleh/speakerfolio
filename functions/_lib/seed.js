@@ -1098,7 +1098,35 @@ export const SEEDS = [
     links: { website: 'https://georgegeorgiadis.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/george-georgiadis-uk' },
     bookingEmail: 'george@happierleads.com',
     published: false, featured: false, consent: true, consentNote: 'Requested a free listing and website (SF-6052, Free plan, template picked by Speakerfolio: Studio), 10 Dec 2026. Private preview first, not published yet.'
-  }
+  },
+  {
+    name: 'Karl Jerome Harden Jr.',
+    slug: 'karl-harden',
+    photo: '/assets/seed/karl-harden.webp',
+    headline: 'Author of Karl Versus Casper (coming soon). Speaker and mentor in Chicago',
+    speakerType: 'Speaker and mentor',
+    topics: ['Motivation'],
+    formats: ['Keynote'],
+    location: 'Chicago, IL, USA',
+    languages: 'English',
+    travel: '',
+    audience: 'Schools, churches, youth and reentry',
+    fee: '',
+    shortBio: 'Author of Karl Versus Casper (coming soon). Speaker and mentor in Chicago who speaks to schools, churches, youth programs and reentry programs.',
+    bio: "Author of Karl Versus Casper (coming soon). Speaker and mentor in Chicago. He grew up in the Trumbull Park projects, joined the Black Disciples at 13, and more than 20 years ago walked away from street life for good to work and become a man his children can be proud of. Now he tells his story so the next generation doesn't have to learn it the hard way. He speaks to schools, churches, youth programs, and reentry programs.",
+    talks: [
+      { title: 'Karl Versus Casper', format: '', length: '', summary: 'Casper was the immature boy in the streets, without wisdom. Karl is the man who left. A first-person walk from the projects, to the gang, to the choice to change, and proof the choice is real.', takeaways: [] },
+      { title: 'It Takes a Man to Teach a Boy How to Be a Man', format: '', length: '', summary: 'Growing up without his father, Karl tried to teach himself manhood at 13, and calls it the biggest mistake of his life. For young men looking for guidance in all the wrong places.', takeaways: [] },
+      { title: "The Only Way Out Isn't Death, Jail, or Institutions", format: '', length: '', summary: 'The true cost of street life, and the constructive, positive alternatives to finding acceptance in the street.', takeaways: [] }
+    ],
+    video: '',
+    videoTitle: '',
+    events: [],
+    quotes: [],
+    links: { website: 'https://karljharden.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/karl-harden-224a64455', youtube: 'https://www.youtube.com/@KarlVSCasper', blog: 'https://karljharden.wordpress.com/' },
+    bookingEmail: 'ttmllc44@gmail.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and one-page website (SF-1857), 13 Dec 2026. No phone, email or payment handles on public pages; booking to form email only. Private preview first, not published yet.'
+  },
 ];
 
 // One-time changes to speakers already in storage (applied once, then remembered).
