@@ -1,4 +1,4 @@
-// Speakerfolio storage: a KV-compatible store that moves the data from Workers KV (binding SUBMISSIONS)
+// Speakerfolio storage (D1 database speakerfolio-db, binding DB): a KV-compatible store that moves the data from Workers KV (binding SUBMISSIONS)
 // to D1 (binding DB) without losing anything.
 //
 // Modes, read from D1's meta table ('backend'):
