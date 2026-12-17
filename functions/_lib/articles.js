@@ -3,6 +3,7 @@
 import { Marked } from './marked.js';
 import { esc, sha, SITE, kvCached, kvForget } from './speakers.js';
 import { STATIC_DATES } from './article-dates.js';
+import { db } from './store.js';
 
 // The static article whose page is the template, and the exact text in it that gets swapped.
 export const TPL = {
@@ -36,23 +37,23 @@ export function readMins(md) { return Math.max(1, Math.round(wordCount(md) / 225
 
 // ---------- storage ----------
 export async function getArticleIndex(env, opt = {}) {
-  if (!env.SUBMISSIONS) return [];
-  try { return JSON.parse((opt.cached ? await kvCached(env, 'art-index', 120) : await env.SUBMISSIONS.get('art-index')) || '[]'); } catch (e) { return []; }
+  if (!db(env)) return [];
+  try { return JSON.parse((opt.cached ? await kvCached(env, 'art-index', 120) : await db(env).get('art-index')) || '[]'); } catch (e) { return []; }
 }
 // published articles, newest first (public pages read through the edge cache)
 export async function getPublishedArticles(env, opt = { cached: true }) {
   return (await getArticleIndex(env, opt)).filter((a) => a.published).sort((a, b) => String(b.date + b.createdAt).localeCompare(String(a.date + a.createdAt)));
 }
 export async function getArticle(env, slug, opt = {}) {
-  if (!env.SUBMISSIONS || !slug) return null;
-  try { return JSON.parse((opt.cached ? await kvCached(env, 'art:' + slug, 120) : await env.SUBMISSIONS.get('art:' + slug)) || 'null'); } catch (e) { return null; }
+  if (!db(env) || !slug) return null;
+  try { return JSON.parse((opt.cached ? await kvCached(env, 'art:' + slug, 120) : await db(env).get('art:' + slug)) || 'null'); } catch (e) { return null; }
 }
 export function artSummary(a) {
   return { slug: a.slug, title: a.title, seo: a.seo, desc: a.desc, dek: a.dek, alt: a.alt, topic: a.topic, kicker: a.kicker, date: a.date, mins: a.mins, imgVer: a.imgVer || '', published: !!a.published, createdAt: a.createdAt, updatedAt: a.updatedAt };
 }
 export async function writeArticleIndex(env, list) {
   list.sort((a, b) => String(b.date + b.createdAt).localeCompare(String(a.date + a.createdAt)));
-  await env.SUBMISSIONS.put('art-index', JSON.stringify(list));
+  await db(env).put('art-index', JSON.stringify(list));
   await kvForget('art-index');
 }
 export async function articlePreviewToken(env, slug) { return (await sha((env.ADMIN_PASSWORD || '') + ':art-preview:' + slug)).slice(0, 24); }

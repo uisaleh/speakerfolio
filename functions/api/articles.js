@@ -6,6 +6,7 @@
 import { json, authorised, telegram } from '../_lib/speakers.js';
 import { getArticleIndex, getArticle, cleanArticle, artSummary, writeArticleIndex, articlePreviewToken, ATOPICS } from '../_lib/articles.js';
 import { pingIndexNow } from '../_lib/indexnow.js';
+import { db } from '../_lib/store.js';
 
 const SITE = 'https://speakerfolio.com';
 
@@ -28,7 +29,7 @@ async function staticExists(env, request, slug) {
 
 export async function onRequestGet({ request, env }) {
   if (!(await authorised(request, env))) return json({ ok: false, error: 'Not signed in.' }, 401);
-  if (!env.SUBMISSIONS) return json({ ok: false, error: 'KV storage is not connected.' }, 500);
+  if (!db(env)) return json({ ok: false, error: 'KV storage is not connected.' }, 500);
   const slug = new URL(request.url).searchParams.get('slug');
   if (slug) {
     const a = await getArticle(env, slug);
@@ -40,10 +41,10 @@ export async function onRequestGet({ request, env }) {
 
 export async function onRequestPost({ request, env }) {
   if (!(await authorised(request, env))) return json({ ok: false, error: 'Not signed in.' }, 401);
-  if (!env.SUBMISSIONS) return json({ ok: false, error: 'KV storage is not connected.' }, 500);
+  if (!db(env)) return json({ ok: false, error: 'KV storage is not connected.' }, 500);
   let body;
   try { body = await request.json(); } catch (e) { return json({ ok: false, error: 'Bad request.' }, 400); }
-  const KV = env.SUBMISSIONS;
+  const KV = db(env);
   let list = await getArticleIndex(env);
 
   if (body.action === 'delete') {

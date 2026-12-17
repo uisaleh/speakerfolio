@@ -1,3 +1,4 @@
+import { db } from '../_lib/store.js';
 // POST /api/submit
 // Saves a website request or question from the landing page and sends a Telegram notification.
 // Accepts JSON, or multipart with a "data" JSON part and up to 10 "files" (10 MB each), stored in KV as att:<id>:<n>.
@@ -54,9 +55,9 @@ export async function onRequestPost({ request, env }) {
   }
 
   // booking requests from a speaker profile: add the speaker's booking email so the request can be forwarded
-  if (kind === 'Booking request' && env.SUBMISSIONS && /^[a-z0-9-]{1,60}$/.test(String(data._speaker || ''))) {
+  if (kind === 'Booking request' && db(env) && /^[a-z0-9-]{1,60}$/.test(String(data._speaker || ''))) {
     try {
-      const sp = JSON.parse((await env.SUBMISSIONS.get('spk:' + data._speaker)) || 'null');
+      const sp = JSON.parse((await db(env).get('spk:' + data._speaker)) || 'null');
       if (sp) { fields.Speaker = sp.name; fields['Speaker profile'] = new URL(request.url).origin + '/speakers/' + sp.slug + '/'; if (sp.bookingEmail) fields['Forward to'] = sp.bookingEmail; }
     } catch (e) { /* keep going */ }
   }
@@ -68,21 +69,21 @@ export async function onRequestPost({ request, env }) {
     country: (request.cf && request.cf.country) || '', page: clean(request.headers.get('Referer') || '')
   };
 
-  if (files.length && env.SUBMISSIONS) {
+  if (files.length && db(env)) {
     record.files = [];
     for (let n = 0; n < files.length; n++) {
       const f = files[n];
       const name = clean(f.name).replace(/[\\/]/g, '_').slice(0, 120) || ('file-' + (n + 1));
       const key = 'att:' + id + ':' + n;
-      await env.SUBMISSIONS.put(key, await f.arrayBuffer(), { metadata: { name, type: String(f.type || 'application/octet-stream').slice(0, 100), size: f.size } });
+      await db(env).put(key, await f.arrayBuffer(), { metadata: { name, type: String(f.type || 'application/octet-stream').slice(0, 100), size: f.size } });
       record.files.push({ key, name, type: f.type || '', size: f.size });
     }
   }
 
-  if (env.SUBMISSIONS) {
+  if (db(env)) {
     // reverse-time key, so the newest submissions list first
     const key = 'sub:' + String(9999999999999 - now.getTime()).padStart(13, '0') + ':' + id;
-    await env.SUBMISSIONS.put(key, JSON.stringify(record));
+    await db(env).put(key, JSON.stringify(record));
   }
 
   if (env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {

@@ -8,6 +8,7 @@ import { SEEDS, PATCHES } from '../_lib/seed.js';
 import { pingIndexNow, speakerUrls } from '../_lib/indexnow.js';
 import { topicSlug } from '../_lib/speakers.js';
 import { json, authorised, getIndex, getSpeaker, writeIndex, cleanSpeaker, summary, photoUrl, previewToken, TOPICS, FORMATS, applyPatches, SELF_FIELDS } from '../_lib/speakers.js';
+import { db } from '../_lib/store.js';
 
 export async function onRequestGet(ctx) {
   try { return await handleGet(ctx); }
@@ -17,7 +18,7 @@ export async function onRequestGet(ctx) {
 async function handleGet({ request, env }) {
   const url = new URL(request.url);
   if (url.searchParams.has('health')) {
-    try { const v = await env.SUBMISSIONS.get('spk-index'); return json({ ok: true, kv: 'ok', indexBytes: (v || '').length }); }
+    try { const v = await db(env).get('spk-index'); return json({ ok: true, kv: 'ok', indexBytes: (v || '').length }); }
     catch (e) { return json({ ok: false, kv: 'error', error: String(e && e.message || e) }, 503); }
   }
   const admin = url.searchParams.has('admin') || url.searchParams.has('slug') || url.searchParams.has('review');
@@ -26,11 +27,11 @@ async function handleGet({ request, env }) {
     return new Response(JSON.stringify({ ok: true, speakers: list }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=60' } });
   }
   if (!(await authorised(request, env))) return json({ ok: false, error: 'Wrong password.' }, 401);
-  if (!env.SUBMISSIONS) return json({ ok: false, error: 'The SUBMISSIONS storage is not connected yet.' }, 500);
+  if (!db(env)) return json({ ok: false, error: 'The SUBMISSIONS storage is not connected yet.' }, 500);
   const review = url.searchParams.get('review');
   if (review) {
     const s = await getSpeaker(env, review);
-    const req = await env.SUBMISSIONS.get('edit-req:' + review, 'json');
+    const req = await db(env).get('edit-req:' + review, 'json');
     if (!s || !req) return json({ ok: false, error: 'No edits waiting for this speaker.' }, 404);
     return json({ ok: true, speaker: s, photo: photoUrl(s), request: req, fields: SELF_FIELDS });
   }
@@ -46,7 +47,7 @@ async function handleGet({ request, env }) {
   const links = new Set();
   for (const [prefix, set] of [['edit-req:', pending], ['edit-link:', links]]) {
     let c;
-    do { const r = await env.SUBMISSIONS.list({ prefix, cursor: c }); r.keys.forEach((k) => set.add(k.name.slice(prefix.length))); c = r.list_complete ? null : r.cursor; } while (c);
+    do { const r = await db(env).list({ prefix, cursor: c }); r.keys.forEach((k) => set.add(k.name.slice(prefix.length))); c = r.list_complete ? null : r.cursor; } while (c);
   }
   const list = (await syncIndex(env, added)).map((s) => Object.assign({}, s, { photo: photoUrl(s), pending: pending.has(s.slug), hasLink: links.has(s.slug) }));
   return json({ ok: true, speakers: list, topics: TOPICS, formats: FORMATS });
@@ -55,7 +56,7 @@ async function handleGet({ request, env }) {
 // Rebuild the speaker list from the stored speaker records, so the list can never lose anyone
 // (KV can serve an old copy of the list for up to a minute after a change).
 async function syncIndex(env, extra = []) {
-  const kv = env.SUBMISSIONS;
+  const kv = db(env);
   const keys = [];
   let cursor;
   do {
@@ -63,7 +64,7 @@ async function syncIndex(env, extra = []) {
     r.keys.forEach((k) => keys.push(k.name));
     cursor = r.list_complete ? null : r.cursor;
   } while (cursor);
-  const recs = (await Promise.all(keys.map((k) => kv.get(k, 'json').catch(() => null)))).filter((x) => x && x.slug);
+  const recs = (await kv.getMany(keys, 'json').catch(() => [])).filter((x) => x && x.slug);
   // records just written may not be listed yet
   extra.forEach((x) => { if (!recs.some((r) => r.slug === x.slug)) recs.push(x); });
   const fresh = recs.map(summary);
@@ -75,7 +76,7 @@ async function syncIndex(env, extra = []) {
 }
 
 async function addSeeds(env) {
-  const kv = env.SUBMISSIONS;
+  const kv = db(env);
   const added = [];
   // one stored list of imported seeds, so a check costs one read instead of one per seed
   let done = [];
@@ -122,10 +123,10 @@ export function decodePhoto(dataUrl) {
 
 export async function onRequestPost({ request, env, waitUntil }) {
   if (!(await authorised(request, env))) return json({ ok: false, error: 'Wrong password.' }, 401);
-  if (!env.SUBMISSIONS) return json({ ok: false, error: 'The SUBMISSIONS storage is not connected yet.' }, 500);
+  if (!db(env)) return json({ ok: false, error: 'The SUBMISSIONS storage is not connected yet.' }, 500);
   let body;
   try { body = await request.json(); } catch (e) { return json({ ok: false, error: 'Bad request.' }, 400); }
-  const kv = env.SUBMISSIONS;
+  const kv = db(env);
   let index = await syncIndex(env);
 
   if (body.action === 'delete') {

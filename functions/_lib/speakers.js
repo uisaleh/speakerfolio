@@ -6,6 +6,7 @@
 //   photo:<slug>      the speaker photo (WebP bytes), metadata { type, ver }
 
 import { HEAD_BASE, WRAP_OPEN, HEADER, FOOTER, CTA, EMPTY_FEATURED, ARROW } from './shell.js';
+import { db } from './store.js';
 
 export const SITE = 'https://speakerfolio.com';
 export const TOPICS = ['Leadership', 'Sales', 'Motivation', 'HR and culture', 'Technology', 'Health and wellbeing', 'Communication', 'Entrepreneurship'];
@@ -93,7 +94,7 @@ export async function kvCached(env, key, ttl = 60) {
   const c = edge();
   if (c) { try { const hit = await c.match(ckey('f', key)); if (hit) { const t = await hit.text(); return t === NONE ? null : t; } } catch (e) { /* read KV */ } }
   try {
-    const v = await env.SUBMISSIONS.get(key);
+    const v = await db(env).get(key);
     if (c) {
       try {
         await c.put(ckey('f', key), new Response(v == null ? NONE : v, { headers: { 'Cache-Control': 'public, max-age=' + ttl } }));
@@ -113,15 +114,15 @@ export async function kvForget(key) {
 // ---------- storage ----------
 // { cached: true } for public pages; admin code reads KV directly so it always sees the latest data.
 export async function getIndex(env, opt = {}) {
-  if (!env.SUBMISSIONS) return [];
-  try { return JSON.parse((opt.cached ? await kvCached(env, 'spk-index', 60) : await env.SUBMISSIONS.get('spk-index')) || '[]'); } catch (e) { return []; }
+  if (!db(env)) return [];
+  try { return JSON.parse((opt.cached ? await kvCached(env, 'spk-index', 60) : await db(env).get('spk-index')) || '[]'); } catch (e) { return []; }
 }
 export async function getPublished(env, opt = {}) {
   return (await getIndex(env, opt)).filter((s) => s.published);
 }
 export async function getSpeaker(env, slug, opt = {}) {
-  if (!env.SUBMISSIONS || !slug) return null;
-  try { return JSON.parse((opt.cached ? await kvCached(env, 'spk:' + slug, 120) : await env.SUBMISSIONS.get('spk:' + slug)) || 'null'); } catch (e) { return null; }
+  if (!db(env) || !slug) return null;
+  try { return JSON.parse((opt.cached ? await kvCached(env, 'spk:' + slug, 120) : await db(env).get('spk:' + slug)) || 'null'); } catch (e) { return null; }
 }
 export function photoUrl(s) {
   return s.photoVer ? '/media/speakers/' + s.slug + '-' + s.photoVer + '.webp' : '';
@@ -134,7 +135,7 @@ export function summary(s) {
 }
 export async function writeIndex(env, list) {
   list.sort((a, b) => (b.featured - a.featured) || String(b.createdAt).localeCompare(String(a.createdAt)));
-  await env.SUBMISSIONS.put('spk-index', JSON.stringify(list));
+  await db(env).put('spk-index', JSON.stringify(list));
   await kvForget('spk-index');
 }
 
@@ -281,7 +282,7 @@ export { W, WD, EB, H2 };
 
 // Apply one-time PATCHES (see seed.js) to stored speakers. Cheap when already applied.
 export async function applyPatches(env, patches) {
-  const kv = env.SUBMISSIONS; if (!kv || !patches.length) return;
+  const kv = db(env); if (!kv || !patches.length) return;
   // one stored list of applied patches, so a check costs one read instead of one per patch
   let done = [];
   try { done = JSON.parse((await kv.get('patches-done')) || '[]'); } catch (e) { done = []; }

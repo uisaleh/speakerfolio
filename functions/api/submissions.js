@@ -11,6 +11,7 @@ function json(body, status = 200) {
 }
 
 import { authorised } from '../_lib/speakers.js';
+import { db } from '../_lib/store.js';
 
 async function allKeys(kv) {
   const keys = [];
@@ -25,33 +26,34 @@ async function allKeys(kv) {
 
 export async function onRequestGet({ request, env }) {
   if (!(await authorised(request, env))) return json({ ok: false, error: 'Wrong password.' }, 401);
-  if (!env.SUBMISSIONS) return json({ ok: false, error: 'The SUBMISSIONS storage is not connected yet.' }, 500);
-  const keys = (await allKeys(env.SUBMISSIONS)).sort().slice(0, 500);
-  const items = (await Promise.all(keys.map(async (k) => {
-    const v = await env.SUBMISSIONS.get(k);
+  if (!db(env)) return json({ ok: false, error: 'The SUBMISSIONS storage is not connected yet.' }, 500);
+  const keys = (await allKeys(db(env))).sort().slice(0, 500);
+  const vals = await db(env).getMany(keys);
+  const items = keys.map((k, i) => {
+    const v = vals[i];
     if (!v) return null;
     try { return Object.assign(JSON.parse(v), { key: k }); } catch (e) { return null; }
-  }))).filter(Boolean);
+  }).filter(Boolean);
   return json({ ok: true, items, statuses: STATUSES });
 }
 
 export async function onRequestPost({ request, env }) {
   if (!(await authorised(request, env))) return json({ ok: false, error: 'Wrong password.' }, 401);
-  if (!env.SUBMISSIONS) return json({ ok: false, error: 'The SUBMISSIONS storage is not connected yet.' }, 500);
+  if (!db(env)) return json({ ok: false, error: 'The SUBMISSIONS storage is not connected yet.' }, 500);
   let body;
   try { body = await request.json(); } catch (e) { return json({ ok: false, error: 'Bad request.' }, 400); }
   const key = String(body.key || '');
   if (!key.startsWith('sub:')) return json({ ok: false, error: 'Unknown submission.' }, 400);
   if (body.delete) {
-    try { const rec = JSON.parse((await env.SUBMISSIONS.get(key)) || '{}'); for (const f of rec.files || []) { if (/^att:/.test(f.key)) await env.SUBMISSIONS.delete(f.key); } } catch (e) { /* still delete the request */ }
-    await env.SUBMISSIONS.delete(key); return json({ ok: true });
+    try { const rec = JSON.parse((await db(env).get(key)) || '{}'); for (const f of rec.files || []) { if (/^att:/.test(f.key)) await db(env).delete(f.key); } } catch (e) { /* still delete the request */ }
+    await db(env).delete(key); return json({ ok: true });
   }
-  const current = await env.SUBMISSIONS.get(key);
+  const current = await db(env).get(key);
   if (!current) return json({ ok: false, error: 'Submission not found.' }, 404);
   const record = JSON.parse(current);
   if (body.status && STATUSES.includes(body.status)) record.status = body.status;
   if (typeof body.note === 'string') record.note = body.note.slice(0, 2000);
   record.updatedAt = new Date().toISOString();
-  await env.SUBMISSIONS.put(key, JSON.stringify(record));
+  await db(env).put(key, JSON.stringify(record));
   return json({ ok: true, item: Object.assign(record, { key }) });
 }
