@@ -1211,12 +1211,13 @@ export const SEEDS = [
     quotes: [],
     links: { website: 'https://thaiscastanho.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/thais-angelica-castanho-a98461401', youtube: 'https://www.youtube.com/watch?v=PwUu9OiPYV8' },
     bookingEmail: 'thais.castanho7@gmail.com',
-    published: false, featured: false, consent: true, consentNote: 'Pediu apenas o site e perfil GRATUITOS, sem Premium e sem cartão (SF-9327), 14 Dec 2026. Private preview first, not published yet.'
+    published: true, featured: false, consent: true, consentNote: 'Pediu apenas o site e perfil GRATUITOS, sem Premium e sem cartão (SF-9327), 14 Dec 2026. Reviewed the private preview and approved publication by email, 18 Dec 2026.'
   },
 ];
 
 // One-time changes to speakers already in storage (applied once, then remembered).
 export const PATCHES = [
+  { id: 'thais-castanho-publish-2026-12-18', slug: 'thais-castanho', set: { published: true, consentNote: 'Pediu apenas o site e perfil GRATUITOS, sem Premium e sem cartão (SF-9327), 14 Dec 2026. Reviewed the private preview and approved publication by email, 18 Dec 2026.' } },
   { id: 'karl-harden-bio-2026-12-15', slug: 'karl-harden', set: { bio: "Author of Karl Versus Casper (coming soon). Speaker and mentor in Chicago. He was raised on the rough South Side streets of Chicago and walked away from street life more than twenty years ago to work and become a man his children can be proud of. Now he tells his story so the next generation doesn't have to learn it the hard way. He speaks to schools, churches, youth programs, and reentry programs." } },
   { id: 'latoya-thomas-fields-2026-12-12', slug: 'latoya-thomas', set: { audience: "Women's conferences and retreats", fee: '$500 to $1,500 plus travel' } },
   { id: 'latoya-thomas-publish-2026-12-12', slug: 'latoya-thomas', set: { published: true, travel: 'U.S. only', consentNote: 'Requested a free speaker profile and website (SF-4556, Free plan, Pick for me), 11 Dec 2026. City and state only, no street address. Reviewed the private preview and approved publication by email, 12 Dec 2026.' } },
