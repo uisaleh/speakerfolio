@@ -1185,6 +1185,34 @@ export const SEEDS = [
     bookingEmail: 'candace.laietmark@gmail.com',
     published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and website (SF-5646), 14 Dec 2026. Private preview first, not published yet.'
   },
+  {
+    name: 'Thaís Angélica Castanho',
+    slug: 'thais-castanho',
+    photo: '/assets/seed/thais-castanho.webp',
+    headline: 'Psicóloga, pedagoga e autora de Mente em Atalho. IA e comportamento humano',
+    speakerType: 'Palestrante e autora',
+    topics: ['Technology', 'Health and wellbeing', 'Communication'],
+    formats: ['Keynote', 'Training', 'Virtual'],
+    location: 'Missouri City, TX, USA',
+    languages: 'Português',
+    travel: '',
+    audience: 'Universidades, empresas e instituições',
+    fee: '',
+    shortBio: 'Psicóloga, pedagoga e mestre em Ensino de Ciência e Tecnologia. Autora de Mente em Atalho, sobre como a Inteligência Artificial influencia o pensamento crítico.',
+    bio: 'Thaís Angélica Castanho é psicóloga, pedagoga e mestre em Ensino de Ciência e Tecnologia, com mais de 20 anos de experiência em Psicologia, Educação, desenvolvimento humano, inclusão e pesquisa científica. É autora de Mente em Atalho: Por Que Estamos Deixando as Ferramentas Pensarem por Nós, e de livros sobre autismo, literatura infantil e ficção. Sua produção foi reconhecida com o Prêmio Destaque Literário da Academia Internacional de Literatura Brasileira (AILB) e entre os Top Five da AILB.',
+    talks: [
+      { title: 'Mente em Atalho: por que estamos deixando as ferramentas pensarem por nós?', format: 'Keynote', length: '', summary: 'Como a Inteligência Artificial está influenciando o pensamento crítico, a aprendizagem e a tomada de decisões.', takeaways: [] },
+      { title: 'Autismo e processamento visual: saiba como ajudar', format: 'Keynote', length: '', summary: 'Baseado na pesquisa de mestrado sobre processamento visual no Transtorno do Espectro Autista.', takeaways: [] },
+      { title: 'Psicologia, educação e desenvolvimento humano', format: 'Training', length: '', summary: 'Aprendizagem, inclusão, saúde mental e desenvolvimento infantil.', takeaways: [] }
+    ],
+    video: 'https://www.youtube.com/watch?v=PwUu9OiPYV8',
+    videoTitle: 'Thaís Angélica Castanho',
+    events: [],
+    quotes: [],
+    links: { website: 'https://thaiscastanho.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/thais-angelica-castanho-a98461401', youtube: 'https://www.youtube.com/watch?v=PwUu9OiPYV8' },
+    bookingEmail: 'thais.castanho7@gmail.com',
+    published: false, featured: false, consent: true, consentNote: 'Pediu apenas o site e perfil GRATUITOS, sem Premium e sem cartão (SF-9327), 14 Dec 2026. Private preview first, not published yet.'
+  },
 ];
 
 // One-time changes to speakers already in storage (applied once, then remembered).
