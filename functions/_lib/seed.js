@@ -1155,6 +1155,36 @@ export const SEEDS = [
     bookingEmail: 'hello@apollonduati.com',
     published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and website (SF-2688), 13 Dec 2026, with fees given in the request. Private preview first, not published yet.'
   },
+  {
+    name: 'Candace Lewis-Laietmark, MPH',
+    slug: 'candace-lewis-laietmark',
+    photo: '/assets/seed/candace-lewis-laietmark.webp',
+    headline: 'Principal, Mark Radius | Place Strategy. Healthier, more connected communities',
+    speakerType: 'Speaker and place strategist',
+    topics: ['Health and wellbeing', 'Entrepreneurship', 'Leadership'],
+    formats: ['Keynote', 'Workshop', 'Panel'],
+    location: 'Toronto, ON, Canada',
+    languages: 'English',
+    travel: '',
+    audience: 'Developers, destinations and hotels',
+    fee: '',
+    shortBio: 'Principal of Mark Radius, a place strategy consultancy helping developers, destinations, hotels and design teams build wellness-driven places people return to.',
+    bio: 'Candace Lewis-Laietmark, MPH, is Principal of Mark Radius, a place strategy consultancy helping developers, destinations, hotels, and design teams build wellness-driven places people return to. Her work sits where strategy, experience, wellness, and place meet: opportunity assessments, feasibility before design, and evaluation grounded in health and wellbeing evidence. She brings 80+ five-star field reviews of places across hospitality, culture, and neighbourhoods, and writes the Wellness ROI Brief on what makes a place worth returning to, and what it is worth.',
+    talks: [
+      { title: 'Wellness ROI', format: 'Keynote', length: '', summary: 'What makes a place worth returning to, and what it is worth.', takeaways: [] },
+      { title: 'Longevity by Design', format: 'Keynote', length: '', summary: 'Environments that effortlessly make people healthier.', takeaways: [] },
+      { title: 'Feasibility Before Design', format: 'Keynote', length: '', summary: 'Absorption, premium, and ideas that withstand underwriting.', takeaways: [] },
+      { title: 'The Feeling Is the Strategy', format: 'Keynote', length: '', summary: 'Experience design for destinations and hotels: the feeling is the strategy.', takeaways: [] },
+      { title: 'Sleeping Land', format: 'Keynote', length: '', summary: 'Brownfields, belonging, and the potential of overlooked places.', takeaways: [] }
+    ],
+    video: '',
+    videoTitle: '',
+    events: [],
+    quotes: [],
+    links: { website: 'https://candacelewislaietmark.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/clewislaietmark' },
+    bookingEmail: 'candace.laietmark@gmail.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and website (SF-5646), 14 Dec 2026. Private preview first, not published yet.'
+  },
 ];
 
 // One-time changes to speakers already in storage (applied once, then remembered).
