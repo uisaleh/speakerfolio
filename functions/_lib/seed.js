@@ -1127,6 +1127,34 @@ export const SEEDS = [
     bookingEmail: 'ttmllc44@gmail.com',
     published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and one-page website (SF-1857), 13 Dec 2026. No phone, email or payment handles on public pages; booking to form email only. Private preview first, not published yet.'
   },
+  {
+    name: 'Apollo Nduati',
+    slug: 'apollo-nduati',
+    photo: '/assets/seed/apollo-nduati.webp',
+    headline: 'Business growth strategist and AI adoption speaker in Nairobi',
+    speakerType: 'Keynote speaker and trainer',
+    topics: ['Technology', 'Entrepreneurship', 'Leadership'],
+    formats: ['Keynote', 'Panel', 'Workshop', 'Training'],
+    location: 'Nairobi, Kenya',
+    languages: 'English',
+    travel: '',
+    audience: 'Founder, corporate and institutional',
+    fee: 'USD 1,500 to 3,000 per keynote',
+    shortBio: 'Business growth strategist in Nairobi who speaks on AI adoption beyond the hype: where AI creates measurable value inside an African business today.',
+    bio: 'Apollo Nduati is a Kenyan entrepreneur and business growth strategist. He leads growth and business development at Inventing School, a hands-on innovation academy in Nairobi. He speaks on AI adoption beyond the hype: where AI creates measurable value inside an African business today, and the workflow, training and governance questions that decide whether it sticks. In 2026 he spoke for the Kenya National Innovation Agency webinar series and at WODE Kenya in Nairobi, where he co-organised a live on-stage demonstration by two Inventing School learners.',
+    talks: [
+      { title: 'AI Adoption Beyond the Hype', format: 'Keynote', length: '', summary: 'Where AI creates measurable value inside an African business today, and the workflow, training and governance questions that decide whether it sticks.', takeaways: [] },
+      { title: 'Panels and Fireside Chats', format: 'Panel', length: '', summary: 'Moderated conversations with audience questions on AI, business growth and execution in Africa.', takeaways: [] },
+      { title: 'In-house AI Training', format: 'Training', length: 'Full day', summary: 'AI workforce enablement for your own team: where AI fits in your business and how to make it part of everyday work.', takeaways: [] }
+    ],
+    video: 'https://youtu.be/SsgzwpOg8_8',
+    videoTitle: 'Apollo Nduati on Citizen TV',
+    events: [],
+    quotes: [],
+    links: { website: 'https://apollonduati.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/apollo-nduati-39200119a', instagram: 'https://www.instagram.com/apollo_nduati/', youtube: 'https://youtu.be/SsgzwpOg8_8' },
+    bookingEmail: 'hello@apollonduati.com',
+    published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and website (SF-2688), 13 Dec 2026, with fees given in the request. Private preview first, not published yet.'
+  },
 ];
 
 // One-time changes to speakers already in storage (applied once, then remembered).
