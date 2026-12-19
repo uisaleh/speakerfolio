@@ -4,6 +4,247 @@
 
 ---
 
+# Free Website for Coaches Who Speak: Step by Step (8 Steps)
+
+URL: https://speakerfolio.com/articles/free-website-for-coaches-who-speak/
+Published: 2026-12-19 · Author: Saleh, Speakerfolio
+
+**You can get a free website as a coach who speaks in about a week, and most of the work takes an afternoon. Turn your coaching into two or three talks, tidy your LinkedIn profile, gather a few testimonials and a photo, then send that to a service that builds the site for you. Speakerfolio does this for free: it writes and designs a one-page speaker website on yourname.speakerfolio.com from your LinkedIn, adds a booking form and lists you in its speaker directory. You only pay if you later want your own domain.**
+
+> **Key takeaways**
+> - Your coaching website sells sessions to individuals. A speaker website sells a talk to someone booking an event. You need both, and they answer different questions.
+> - Event planners and HR teams decide in minutes. They want your topics, proof and a way to book, not your coaching packages.
+> - The free route takes eight steps. Only the first three take real thinking: your talks, your profile and your proof.
+> - Start free on a speakerfolio.com address, then move to your own domain when speaking starts paying.
+
+## Why coaches who speak need a speaker website
+
+Picture Hannah Okafor, a career coach in Leeds. She runs one-to-one coaching for managers and gives a talk now and then at a local business network. Last month an HR manager at a 600-person logistics company heard her speak and asked for "a link I can send to my director" before booking her for a lunch-and-learn on handling career conversations.
+
+Hannah sent her coaching website. It opened with "Find clarity in your career", a picture of a notebook, three coaching packages with prices per session and a button to book a free discovery call.
+
+The HR manager needed something else. What is the talk called? How long is it? Who has she spoken to? What will staff leave with? Is she available in March? None of it was on the page, so the request sat in a director's inbox for two weeks and then went to someone else.
+
+That's the gap a speaker website fills. Your coaching site is written for one person deciding to work with you. A speaker website is written for a buyer deciding to put you in front of a room, and usually justifying that choice to someone else. If you speak to grow your coaching (we cover how in our guide on how to [use speaking to get more clients](https://speakerfolio.com/articles/how-coaches-can-use-speaking-to-get-more-clients/)), the speaker site is where those bookings start.
+
+The good news is that a speaker website for a coach can be one page, and it doesn't have to cost anything.
+
+## What people search for
+
+| What coaches search for | What they really want to know | Where it's answered |
+|---|---|---|
+| "free website for coaches" | Can I get a professional site without paying? | Your free options |
+| "coach speaker website" | What should it include that my coaching site doesn't? | Coaching site vs speaker site |
+| "how to make a speaker website step by step" | What do I do first? | Steps 1 to 8 |
+| "speaker website template for coaches" | Is there a design made for me? | Step 4 |
+| "free vs paid speaker website" | When is paying worth it? | Free vs Premium |
+
+## Coaching site vs speaker site
+
+Most coaches who speak already have a website. The question is whether it does the speaking job too. This table shows the difference.
+
+| | Coaching website | Speaker website |
+|---|---|---|
+| Who reads it | A person thinking about coaching | An event planner, HR manager or conference organiser |
+| What they want | "Can you help me?" | "Will you be good for my audience?" |
+| Main offer | Sessions, packages, discovery call | Talks, workshops, formats and lengths |
+| Proof | Client stories and results | Event names, audience quotes, stage photos and video |
+| Main action | Book a call | Send a booking enquiry with date and audience |
+
+You can add a speaking page to your coaching site, and some coaches do. But a separate one-page speaker site is usually faster to make, easier to share and easier for a buyer to forward. It also keeps your coaching site focused on clients.
+
+## Your free options compared
+
+| Option | What you get | The catch |
+|---|---|---|
+| LinkedIn profile only | Credibility and a network you already have | No talks page, no booking form, and buyers have to dig |
+| A speaking page on your coaching site | One address for everything | The coaching offers crowd out the talk, and it takes your time to build |
+| A free plan on a general website builder | A page you design yourself | Builder branding, a long address and hours of design and writing |
+| A free Speakerfolio speaker website | A one-page site written and designed for you, with a booking form and a directory listing | A small designer credit in the footer, and one page on a speakerfolio.com address |
+
+If you enjoy building websites, a builder is fine. If you would rather spend the time coaching, the rest of this guide follows the done-for-you route. The steps still help if you build it yourself.
+
+## Step 1: Turn your coaching into two or three talks
+
+Planners book talks, not coaching. So the first job is to take what you already coach and package it as two or three talks with clear titles and outcomes.
+
+Start from the problems clients bring you most often. Each one can usually become a talk.
+
+| What clients bring you | A talk title | What the audience leaves with |
+|---|---|---|
+| "I freeze in salary conversations" | Ask Without Apologising: Pay and Promotion Conversations | A three-part script for asking, and replies to the four most common objections |
+| "My team is burning out" | Leading Through Pressure Without Losing Your People | Five signs of overload and a weekly check-in format |
+| "I don't know what's next for me" | Your Next Move: Career Clarity in 45 Minutes | A one-page career map each person fills in during the talk |
+
+For each talk, write down:
+
+- **A title** that names the result, not the method.
+- **Who it's for**, such as new managers, women in tech or sales teams.
+- **Three takeaways** the audience can use the next day.
+- **Formats and lengths**, for example a 45-minute keynote, a 90-minute workshop or a virtual session.
+
+Keep it to three talks at most. A planner skimming your site on a phone should see your topics at a glance.
+
+## Step 2: Tidy your LinkedIn profile
+
+On Speakerfolio, your LinkedIn profile is the raw material. A designer reads it to write your bio, your talks and your headline, and your LinkedIn photo is used unless you send a better one. Twenty minutes here saves a round of changes later.
+
+Check these four things:
+
+1. **Headline.** Say who you help and what changes, and add "speaker". For example: "Career coach and speaker helping managers lead career conversations".
+2. **About section.** Three short paragraphs: who you help, how you work and where you've spoken. Name real events and organisations where you're allowed to.
+3. **Experience.** Add speaking as its own entry, with the talks from Step 1 and the places you've given them.
+4. **Photo.** A clear, well-lit photo of your face. A stage photo is even better for the site itself, so keep one ready for Step 3.
+
+If your bio needs work, our guide on writing a [coach and speaker bio](https://speakerfolio.com/articles/how-to-write-a-coach-and-speaker-bio/) has a formula and examples at three lengths.
+
+## Step 3: Gather your proof
+
+Proof is what turns "she seems nice" into "let's book her". Coaches often have more of it than they think. It's just in the wrong place: in emails, in WhatsApp messages and in the feedback forms from that workshop last spring.
+
+Collect what you have in one folder:
+
+- **Two or three audience or organiser quotes**, with a name, role and organisation. A quote from an HR lead counts for more with planners than one from a coaching client.
+- **A stage or workshop photo.** A phone photo is fine if your face is clear and the room is visible.
+- **A video clip, if you have one.** Even two minutes from a webinar or a recorded workshop helps. A YouTube link is easiest.
+- **Event names and audiences**, such as "Leeds Business Network, 80 founders" or "Northwind Logistics, 120 managers".
+- **Any numbers you can stand behind**: sessions run, people trained, return bookings.
+
+No speaking proof yet? Use coaching proof that matches the talk, and say plainly that you're building your speaking calendar. Then ask the first organiser for a quote the same day you speak. Our guide on how to [ask for testimonials](https://speakerfolio.com/articles/ask-for-testimonials-the-right-way-right-after-the-event/) shows the wording.
+
+## Step 4: Choose a template that fits how you coach
+
+Speakerfolio has six free templates. You can preview each one with sample content, pick one, or leave it to the team. These are the three that suit most coaches:
+
+| Template | Look | Best for |
+|---|---|---|
+| Coach | Warm and elegant, burgundy and cream, with programmes, a free guide and a podcast section | Life, career and personal development coaches |
+| Trainer | Clean violet and lime layout with programmes, client results, case studies and a booking form | Coaches who run workshops for companies |
+| Headliner | Bold editorial in royal blue and black, with stage photos, a book section and media appearances | Coaches with a book or media coverage |
+
+Each template is adapted to you, with your photos and colours. You can browse all six [speaker website templates](https://speakerfolio.com/templates/) before you decide.
+
+A simple rule: if you mostly speak to individuals at public events, choose Coach. If companies book you to train their people, choose Trainer. If you have a book, look at Headliner.
+
+## Step 5: Send your request
+
+This is the shortest step. The form on the [free speaker website](https://speakerfolio.com/for-speakers/) page asks for:
+
+- your name and email
+- your LinkedIn profile
+- a YouTube talk, if you have one (optional)
+- the plan (Free) and a template, or "Pick for me"
+
+There's also a note field. Use it. This is where you tell the designer what LinkedIn can't:
+
+> "Please use my three talks: Ask Without Apologising, Leading Through Pressure and Your Next Move. I mostly speak to HR teams and women's networks. Testimonials and a stage photo are attached. Please don't show my phone number. I'd like to see the preview before anything goes live."
+
+Be specific about anything you don't want shown, such as a phone number, a home address or fees. The team follows those requests exactly.
+
+## Step 6: Check your private preview
+
+Within two working days you get a private preview by email. Nothing goes live until you approve it. Read it the way a planner would: on your phone, quickly, with one question in mind. Would I book this person?
+
+Use this checklist:
+
+- [ ] Your headline says who you help and what you speak about in one line.
+- [ ] Every talk has a title, an audience and takeaways.
+- [ ] Names, dates, numbers and quotes are all correct and approved.
+- [ ] The photos are you, and they're the ones you want.
+- [ ] The booking form or email works, and your contact details are the ones you chose to share.
+- [ ] Nothing is there that you asked to leave out.
+
+Reply with your changes, or just say yes. When you approve, the site goes live the same day.
+
+## Step 7: Go live and get listed in the directory
+
+When your site goes live, you also get a profile in the Speakerfolio [speaker directory](https://speakerfolio.com/speakers/), where planners search by topic, format or city. Your profile links to your website, so a planner who finds you there lands on the full picture.
+
+Your site also has basic AI visibility set up. That helps search engines and AI assistants understand who you are and what you speak about. It doesn't guarantee a ranking or a recommendation, but it makes it more likely you're found when someone searches for a coach who speaks on your topic.
+
+## Step 8: Put the link to work
+
+A website nobody sees doesn't get you booked. Put your link everywhere a buyer might look:
+
+1. **Email signature.** "Book me to speak: yourname.speakerfolio.com".
+2. **LinkedIn.** Add it to your Featured section and your contact info.
+3. **Coaching website.** Add a "Speaking" link in your menu that goes to the speaker site.
+4. **After every talk.** Send the organiser a thank-you with the link, and ask for a quote you can add.
+5. **Pitches.** When you ask to speak at an event, send the site and a [speaker one-sheet](https://speakerfolio.com/articles/how-to-create-a-speaker-one-sheet/). The free plan includes a one-sheet you can send to planners.
+
+Then update the site whenever something changes: a new talk, a new quote or a new photo. On the free plan you have limited admin access to update your details yourself.
+
+## Free vs Premium: when to upgrade
+
+Most coaches should start free. Upgrade when speaking starts bringing in work and you want a site that carries your own name.
+
+| | Free | Premium |
+|---|---|---|
+| Price | $0, no card | $100 a year |
+| Address | yourname.speakerfolio.com | Your own domain |
+| Pages | One page | As many as you need |
+| Design | One of six templates, in your colours | Custom design |
+| Admin access | Limited | Full |
+| AI visibility and SEO | Basic AI visibility setup | Full AI visibility setup and basic SEO |
+| Footer credit | Small designer credit | No credit |
+| Hosting, SSL and backups | Included | Included |
+
+Premium includes design, build, hosting and upkeep, and your first month of social media design: 20 posts in your brand. At the time of writing there's an offer that brings Premium to $80 a year. See [Premium pricing](https://speakerfolio.com/pricing/) for the current price.
+
+When you upgrade, your speakerfolio.com address redirects to your new domain, so every link you've already shared keeps working.
+
+## Five mistakes coaches make on their speaker website
+
+1. **Leading with coaching packages.** Session prices confuse a planner who wants to book a talk. Keep them on your coaching site.
+2. **Vague talk titles.** "Unlock your potential" could be anyone's talk. Name the audience and the result.
+3. **Client quotes only.** Add at least one quote from someone who booked you to speak.
+4. **No booking path.** A planner should be able to enquire in under a minute, with the date and audience size.
+5. **Waiting until it's perfect.** A clear one-page site this month beats a perfect five-page site next year.
+
+If you want to see how other coaches lay out talks, video and booking, our [coach website examples](https://speakerfolio.com/articles/coach-website-examples/) walk through eight layouts section by section.
+
+## Frequently asked questions
+
+### Can coaches really get a speaker website for free?
+
+Yes. Speakerfolio builds a one-page speaker website on yourname.speakerfolio.com for free, with no card and no trial period. The only condition is a small designer credit in the footer.
+
+### Do I need a separate speaker website if I already have a coaching website?
+
+Not always, but it usually helps. Your coaching site sells sessions to individuals. A speaker website shows event buyers your talks, proof and booking details on one page they can forward.
+
+### What do I need to get started?
+
+Your name, email and LinkedIn profile. A YouTube talk helps but is optional. Testimonials, a stage photo and your talk titles make the first draft much better.
+
+### How long does it take?
+
+You get a private preview by email within two working days of sending your request. Once you approve it, your site goes live the same day.
+
+### What if I haven't spoken much yet?
+
+Start with two or three talks based on what you coach, use client proof that matches each topic, and say you're building your speaking calendar. Add organiser quotes as soon as you have them.
+
+### Which template is best for coaches?
+
+The Coach template suits most life, career and personal development coaches. Coaches who run company workshops often prefer Trainer, and coaches with a book can use Headliner.
+
+### Can I use my own domain?
+
+Your own domain comes with Premium, which is $100 a year and includes a custom design, as many pages as you need, hosting and no footer credit. You can start free and upgrade at any time.
+
+### Who owns the content on my site?
+
+You do. Your bio, photos, videos and testimonials stay yours, and you can ask for a copy at any time.
+
+## Your next step
+
+You don't need a big website to get booked as a coach who speaks. You need one clear page that names your talks, shows your proof and makes booking easy. Spend an afternoon on Steps 1 to 3, send your LinkedIn, and let the build happen while you coach.
+
+[Get your free speaker website](https://speakerfolio.com/for-speakers/), with no card and no setup fee, and review your private preview within two working days.
+
+---
+
 # Free Speaker Website for DEI and Women's Leadership Speakers (8 Steps)
 
 URL: https://speakerfolio.com/articles/free-speaker-website-for-dei-and-women-leadership-speakers/

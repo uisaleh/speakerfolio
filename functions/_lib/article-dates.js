@@ -12,6 +12,7 @@ export const STATIC_DATES = {
 "free-speaker-website-for-ai-and-tech-speakers": "2026-12-06",
 "free-speaker-website-for-dei-and-women-leadership-speakers": "2026-12-13",
 "free-vs-paid-keynote-speaker-websites": "2026-11-05",
+"free-website-for-coaches-who-speak": "2026-12-19",
 "free-website-for-creativity-and-innovation-speakers": "2026-11-27",
 "free-website-for-customer-experience-speakers": "2026-11-27",
 "free-website-for-industry-expert-speakers": "2026-12-02",
