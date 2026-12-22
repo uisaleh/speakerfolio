@@ -7,7 +7,7 @@
 import { SEEDS, PATCHES } from '../_lib/seed.js';
 import { pingIndexNow, speakerUrls } from '../_lib/indexnow.js';
 import { topicSlug } from '../_lib/speakers.js';
-import { json, authorised, getIndex, getSpeaker, writeIndex, cleanSpeaker, summary, photoUrl, previewToken, TOPICS, FORMATS, applyPatches, SELF_FIELDS } from '../_lib/speakers.js';
+import { json, authorised, getIndex, getSpeaker, writeIndex, cleanSpeaker, summary, photoUrl, previewToken, TOPICS, FORMATS, applyPatches, SELF_FIELDS, kvForget } from '../_lib/speakers.js';
 import { db } from '../_lib/store.js';
 
 export async function onRequestGet(ctx) {
@@ -100,7 +100,7 @@ async function addSeeds(env) {
           }
         } catch (e) { /* draft without a photo */ }
       }
-      await kv.put('spk:' + slug, JSON.stringify(res.speaker));
+      await kv.put('spk:' + slug, JSON.stringify(res.speaker)); await kvForget('spk:' + slug);
       added.push(res.speaker);
     }
     await kv.put('seed-done:' + slug, '1');
@@ -131,7 +131,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
   if (body.action === 'delete') {
     const slug = String(body.slug || '');
-    await kv.delete('spk:' + slug);
+    await kv.delete('spk:' + slug); await kvForget('spk:' + slug);
     await kv.delete('photo:' + slug);
     const tok = await kv.get('edit-link:' + slug);
     if (tok) await kv.delete('edit-token:' + tok);
@@ -170,7 +170,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
         const p = decodePhoto(req.photo);
         if (p && !p.error) { saved.photoVer = Date.now().toString(36); await kv.put('photo:' + slug, p.bytes, { metadata: { type: p.type, ver: saved.photoVer } }); }
       }
-      await kv.put('spk:' + slug, JSON.stringify(saved));
+      await kv.put('spk:' + slug, JSON.stringify(saved)); await kvForget('spk:' + slug);
       index = index.filter((x) => x.slug !== slug); index.push(summary(saved)); await writeIndex(env, index);
     }
     const log = (await kv.get('edit-log:' + slug, 'json')) || [];
@@ -203,9 +203,9 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const old = await kv.getWithMetadata('photo:' + oldSlug, { type: 'arrayBuffer' });
     if (old && old.value) await kv.put('photo:' + s.slug, old.value, { metadata: old.metadata });
   }
-  if (oldSlug && oldSlug !== s.slug) { await kv.delete('spk:' + oldSlug); await kv.delete('photo:' + oldSlug); }
+  if (oldSlug && oldSlug !== s.slug) { await kv.delete('spk:' + oldSlug); await kv.delete('photo:' + oldSlug); await kvForget('spk:' + oldSlug); }
 
-  await kv.put('spk:' + s.slug, JSON.stringify(s));
+  await kv.put('spk:' + s.slug, JSON.stringify(s)); await kvForget('spk:' + s.slug);
   index = index.filter((x) => x.slug !== oldSlug && x.slug !== s.slug);
   index.push(summary(s));
   await writeIndex(env, index);
