@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chrisparente.speakerfolio.com/sitemap.xml
