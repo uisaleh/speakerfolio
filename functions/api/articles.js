@@ -4,7 +4,7 @@
 //   POST { action:'save', article, oldSlug?, images? }   create or update (images: { jpg, webp, w800 } data URLs)
 //   POST { action:'delete', slug }
 import { json, authorised, telegram } from '../_lib/speakers.js';
-import { getArticleIndex, getArticle, cleanArticle, artSummary, writeArticleIndex, articlePreviewToken, ATOPICS } from '../_lib/articles.js';
+import { getArticleIndex, getArticle, cleanArticle, artSummary, writeArticleIndex, articlePreviewToken, ATOPICS, isLive } from '../_lib/articles.js';
 import { pingIndexNow } from '../_lib/indexnow.js';
 import { db } from '../_lib/store.js';
 
@@ -101,9 +101,9 @@ export async function onRequestPost({ request, env }) {
   await writeArticleIndex(env, list);
 
   const url = SITE + '/articles/' + a.slug + '/';
-  if (a.published) {
+  if (isLive(a)) {
     await pingIndexNow([url, SITE + '/articles/', SITE + '/', SITE + '/sitemap.xml']);
-    if (!existing || !existing.published) await telegram(env, '📝 New article published on Speakerfolio\n' + a.title + '\n' + url);
+    if (!existing || !isLive(existing)) await telegram(env, '📝 New article published on Speakerfolio\n' + a.title + '\n' + url);
   }
   return json({ ok: true, article: a, url, preview: url + '?preview=' + (await articlePreviewToken(env, a.slug)) });
 }

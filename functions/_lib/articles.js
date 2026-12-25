@@ -40,9 +40,13 @@ export async function getArticleIndex(env, opt = {}) {
   if (!db(env)) return [];
   try { return JSON.parse((opt.cached ? await kvCached(env, 'art-index', 120) : await db(env).get('art-index')) || '[]'); } catch (e) { return []; }
 }
-// published articles, newest first (public pages read through the edge cache)
+// An article is live once it is published and its date has arrived (UTC). A published article with a
+// future date is scheduled: it stays hidden, with a private preview link, until that day.
+export const todayUTC = () => new Date().toISOString().slice(0, 10);
+export const isLive = (a) => !!(a && a.published && String(a.date || '') <= todayUTC());
+// live articles, newest first (public pages read through the edge cache)
 export async function getPublishedArticles(env, opt = { cached: true }) {
-  return (await getArticleIndex(env, opt)).filter((a) => a.published).sort((a, b) => String(b.date + b.createdAt).localeCompare(String(a.date + a.createdAt)));
+  return (await getArticleIndex(env, opt)).filter(isLive).sort((a, b) => String(b.date + b.createdAt).localeCompare(String(a.date + a.createdAt)));
 }
 export async function getArticle(env, slug, opt = {}) {
   if (!db(env) || !slug) return null;

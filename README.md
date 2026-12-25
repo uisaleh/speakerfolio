@@ -50,6 +50,7 @@ Open **`/admin/`** > **Articles** > **New article**. Write the text in Markdown,
 
 - The article is stored in the same KV namespace (`art:<slug>`, `art-index`, thumbnails in `art-img:<slug>:*`) and goes live at once at `/articles/<slug>/`, served by `functions/articles/[slug].js` with the same page design as the static articles (it uses `/articles/how-to-price-a-corporate-wellbeing-workshop/` as the page template).
 - The newest published one becomes the featured article on `/articles/`, the home page and `/for-speakers/`, and is added to `sitemap.xml`, `articles/feed.xml` and `llms.txt`. Bing is told through IndexNow.
+- **Scheduling:** tick Published and set the date to a future day. The article stays hidden (with a private preview link) and goes live automatically at 00:00 UTC on that date. The admin list shows it as Scheduled. The daily IndexNow run tells Bing about it once it appears in the sitemap.
 - Drafts get a private preview link. Static articles in the repo keep working as before; the admin cannot reuse their addresses.
 
 ## Notes

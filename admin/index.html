@@ -688,7 +688,7 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
     $('ar-list').innerHTML = list.map(function (a) {
       var t = thumb(a);
       return '<article class="sp-row" style="grid-template-columns: 120px minmax(0, 1fr) auto;"><div style="width: 120px; aspect-ratio: 40 / 21; background: #0b0c0e; overflow: hidden;">' + (t ? '<img src="' + esc(t) + '" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;">' : '') + '</div>'
-        + '<div style="min-width: 0;"><div class="top"><span class="name">' + esc(a.title) + '</span><span class="tag ' + (a.published ? 'pub">Published' : 'draft">Draft') + '</span></div>'
+        + '<div style="min-width: 0;"><div class="top"><span class="name">' + esc(a.title) + '</span><span class="tag ' + (a.published ? (String(a.date) > new Date().toISOString().slice(0, 10) ? 'draft">Scheduled' : 'pub">Published') : 'draft">Draft') + '</span></div>'
         + '<div class="when">' + esc(label(a.topic)) + ' · ' + a.mins + ' min read · ' + esc(fdate(a.date)) + ' · /articles/' + esc(a.slug) + '/</div></div>'
         + '<div class="side" style="flex-direction: row; flex-wrap: wrap; min-width: 0;"><button type="button" class="small" data-aedit="' + esc(a.slug) + '">Edit</button>'
         + (a.published ? '<a class="small" style="display: inline-flex; align-items: center; text-decoration: none;" target="_blank" rel="noopener" href="/articles/' + esc(a.slug) + '/">View</a>' : '')
@@ -774,7 +774,7 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
       b.disabled = false; b.textContent = 'Save article'; images = null; oldSlug = j.article.slug; form.slug.value = j.article.slug; counts();
       $('ar-title').textContent = 'Edit article'; $('ar-open').hidden = false;
       $('ar-open').href = j.article.published ? '/articles/' + j.article.slug + '/' : j.preview; $('ar-open').textContent = j.article.published ? 'Open article' : 'Open private preview';
-      $('ar-ferr').style.color = '#17602f'; $('ar-ferr').textContent = j.article.published ? 'Saved. The article is live.' : 'Saved as a draft.';
+      $('ar-ferr').style.color = '#17602f'; $('ar-ferr').textContent = j.article.published ? (String(j.article.date) > new Date().toISOString().slice(0, 10) ? 'Saved. Scheduled to go live on ' + j.article.date + '.' : 'Saved. The article is live.') : 'Saved as a draft.';
     }).catch(function (er) { b.disabled = false; b.textContent = 'Save article'; $('ar-ferr').textContent = er.message; });
   });
   window.SF_ART = { load: load };
