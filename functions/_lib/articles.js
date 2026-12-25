@@ -8,9 +8,9 @@ import { db } from './store.js';
 // The static article whose page is the template, and the exact text in it that gets swapped.
 export const TPL = {
   slug: 'how-to-price-a-corporate-wellbeing-workshop',
-  title: 'How to Price a Corporate Wellbeing Workshop: 2026 Rates, Formulas and Rate Cards',
+  title: 'How to Price a Corporate Wellbeing Workshop: 2027 Rates, Formulas and Rate Cards',
   seo: 'How to Price a Corporate Wellbeing Workshop',
-  desc: 'How to price a corporate wellbeing workshop: real 2026 market rates, a floor-price formula, pricing models HR expects, three rate cards and a quote to copy.',
+  desc: 'How to price a corporate wellbeing workshop: real market rates, a floor-price formula, pricing models HR expects, three rate cards and a quote to copy.',
   dek: 'Real UK and US market rates, a simple floor-price formula, the pricing models HR expects, three example rate cards and a quote you can copy.',
   alt: 'Wellbeing speaker talking on a panel at a corporate workshop, with the title Price Your Wellbeing Workshop',
   keywords: 'how to price a corporate wellbeing workshop, wellbeing workshop prices, corporate wellbeing workshop cost, how much to charge for a wellness workshop, wellbeing speaker fees, mental health workshop price',
