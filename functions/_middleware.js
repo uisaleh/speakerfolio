@@ -7,6 +7,10 @@ const SKIP = new Set(['www']);
 const CLIENTS = new Set(['aymannassar', 'robertabogany', 'admiraljim', 'anthonybaptiste', 'kudramohammed', 'rudolphmills', 'joshmccartney', 'peteakennedy', 'sadiqzahir', 'atuljagga', 'nickjonsson', 'meredithbaker', 'matthewharless', 'delane', 'jamesgorry', 'ericgraham', 'caroleflamenco', 'jeffhatch', 'richbontrager', 'georgegeorgiadis', 'ricosharp', 'rishijain', 'latoyathomas', 'cacianokuffel', 'mariotrentim', 'taylaandre', 'karljharden', 'apollonduati', 'candacelewislaietmark', 'thaiscastanho', 'veronicaescalante', 'sophiaolivas', 'lindareddy', 'deborahgoodrum', 'dushunscarbrough', 'melaniejordan', 'chrisparente', 'kirkfleming', 'alyporter', 'wilbertoburgos', 'kevinhoneycutt', 'tyestickscott']);
 // Client sites taken down at the client's request: answer 410 Gone so search engines drop them quickly.
 const REMOVED = new Set(['emilyadams']);
+// Client sites that moved to the speaker's own domain: every page redirects there (images and robots.txt still load).
+// To bring a site back, delete its line here.
+const MOVED = { robertabogany: 'https://robertabogany.com/' };
+const movedTo = (name) => new Response(null, { status: 301, headers: { Location: MOVED[name], 'Cache-Control': 'public, max-age=3600' } });
 // Google Analytics: every client page carries the tag in its file; this adds it to any page that is missing it.
 const GA_TAG = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FW50KBR0Y7');window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-FW50KBR0Y7';document.head.appendChild(s);},1200);});</script>";
 const GONE_PAGE = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page removed</title><style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b0c0e;color:#fff;font-family:system-ui,sans-serif;padding:24px;box-sizing:border-box;text-align:center}</style></head><body><p>This page has been removed.</p></body></html>';
@@ -42,6 +46,7 @@ export async function onRequest(context) {
   }
   if (labels.length < 3 || host.endsWith('.pages.dev') || SKIP.has(labels[0]) || url.pathname.startsWith('/api/')) {
     const first = url.pathname.split('/')[1] || '';
+    if (MOVED[first] && !/\.(jpe?g|png|webp|svg|ico)$/i.test(url.pathname)) return movedTo(first);
     if (CLIENTS.has(first) && !/\.(jpe?g|png|webp|svg|ico)$/i.test(url.pathname)) {
       const rest = url.pathname.slice(first.length + 1);
       const dest = 'https://' + first + '.speakerfolio.com' + (rest === '' || rest === '/' || rest === '/index.html' ? '/' : rest) + url.search;
@@ -55,6 +60,8 @@ export async function onRequest(context) {
   if (REMOVED.has(sub)) {
     return new Response(GONE_PAGE, { status: 410, headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex', 'Cache-Control': 'no-store' } });
   }
+
+  if (MOVED[sub] && url.pathname !== '/robots.txt' && !/\.(jpe?g|png|webp|svg|ico)$/i.test(url.pathname)) return movedTo(sub);
 
   // Files the client site links to with its own folder prefix, or shared /assets, work as they are.
   if (url.pathname.startsWith('/' + sub + '/') || url.pathname.startsWith('/assets/') || /^\/(favicon|apple-touch-icon)/.test(url.pathname)) {

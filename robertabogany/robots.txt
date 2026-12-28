@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://robertabogany.speakerfolio.com/sitemap.xml

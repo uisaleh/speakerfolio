@@ -234,8 +234,8 @@ export const SEEDS = [
         takeaways: ['Ten practical steps through change', 'Build resilience in a new season', 'Rediscover purpose and possibility'] }
     ],
     events: [], quotes: [],
-    links: { website: 'https://robertabogany.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/robertabogany/', instagram: 'https://www.instagram.com/justroberta6295/', facebook: 'https://www.facebook.com/robertaboganyauthor/' },
-    bookingEmail: 'imrobertabogany@gmail.com', languages: 'English',
+    links: { website: 'https://robertabogany.com/', linkedin: 'https://www.linkedin.com/in/robertabogany/', instagram: 'https://www.instagram.com/justroberta6295/', facebook: 'https://www.facebook.com/robertaboganyauthor/' },
+    bookingEmail: 'connect@robertabogany.com', languages: 'English',
     published: true, featured: false, consent: true, consentNote: 'Told Saleh she wants to be listed, 10 Nov 2026'
   },
   {
@@ -1274,8 +1274,8 @@ export const PATCHES = [
   { id: 'subdomain-websites-2026-11-15a', slug: 'jim-kukral', links: { website: 'https://admiraljim.speakerfolio.com/' } },
   { id: 'subdomain-websites-2026-11-15b', slug: 'anthony-baptiste', links: { website: 'https://anthonybaptiste.speakerfolio.com/' } },
   { id: 'subdomain-websites-2026-11-15c', slug: 'kudra-mohammed', links: { website: 'https://kudramohammed.speakerfolio.com/', instagram: 'https://www.instagram.com/nizars_kingdom/' } },
-  { id: 'roberta-details-2026-11-12', slug: 'roberta-bogany', links: { website: 'https://robertabogany.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/robertabogany/', instagram: 'https://www.instagram.com/justroberta6295/', facebook: 'https://www.facebook.com/robertaboganyauthor/' },
-    set: { bookingEmail: 'imrobertabogany@gmail.com', languages: 'English', talks: [
+  { id: 'roberta-details-2026-11-12', slug: 'roberta-bogany', links: { website: 'https://robertabogany.com/', linkedin: 'https://www.linkedin.com/in/robertabogany/', instagram: 'https://www.instagram.com/justroberta6295/', facebook: 'https://www.facebook.com/robertaboganyauthor/' },
+    set: { bookingEmail: 'connect@robertabogany.com', languages: 'English', talks: [
       { title: 'Standing in Your Season', format: 'Workshop', length: '',
         summary: 'A reflective workshop that helps people recognize the season of life they are in, make peace with where they are and take intentional steps toward what comes next.',
         takeaways: ['Recognize the season you are in', 'Navigate change with confidence', 'Take intentional next steps'] },
