@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://wilbertoburgos.speakerfolio.com/sitemap.xml

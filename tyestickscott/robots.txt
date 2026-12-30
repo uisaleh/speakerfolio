@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://tyestickscott.speakerfolio.com/sitemap.xml

@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://mariotrentim.speakerfolio.com/sitemap.xml
