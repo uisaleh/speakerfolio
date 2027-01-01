@@ -1139,7 +1139,7 @@ export const SEEDS = [
     languages: 'English',
     travel: '',
     audience: 'Founder, corporate and institutional',
-    fee: 'USD 1,500 to 3,000 per keynote',
+    fee: 'Fee on request',
     shortBio: 'Business growth strategist in Nairobi who speaks on AI adoption beyond the hype: where AI creates measurable value inside an African business today.',
     bio: 'Apollo Nduati is a Kenyan entrepreneur and business growth strategist. He leads growth and business development at Inventing School, a hands-on innovation academy in Nairobi. He speaks on AI adoption beyond the hype: where AI creates measurable value inside an African business today, and the workflow, training and governance questions that decide whether it sticks. In 2026 he spoke for the Kenya National Innovation Agency webinar series and at WODE Kenya in Nairobi, where he co-organised a live on-stage demonstration by two Inventing School learners.',
     talks: [
@@ -1153,7 +1153,7 @@ export const SEEDS = [
     quotes: [],
     links: { website: 'https://apollonduati.speakerfolio.com/', linkedin: 'https://www.linkedin.com/in/apollo-nduati-39200119a', instagram: 'https://www.instagram.com/apollo_nduati/', youtube: 'https://youtu.be/SsgzwpOg8_8' },
     bookingEmail: 'hello@apollonduati.com',
-    published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and website (SF-2688), 13 Dec 2026, with fees given in the request. Private preview first, not published yet.'
+    published: false, featured: false, consent: true, consentNote: 'Requested a FREE profile and website (SF-2688), 13 Dec 2026, approved for publishing by email, 1 Jan 2027. Show fee on request only, never figures. No Dr title until he confirms it.'
   },
   {
     name: 'Candace Lewis-Laietmark, MPH',
