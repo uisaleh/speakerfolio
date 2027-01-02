@@ -171,7 +171,7 @@ export function cleanSpeaker(d, existing) {
   s.events = (Array.isArray(d.events) ? d.events : []).slice(0, 12).map((e) => ({ event: T(e.event, 100), organizer: T(e.organizer, 100), format: T(e.format, 30), year: T(e.year, 4) })).filter((e) => e.event || e.organizer);
   s.quotes = (Array.isArray(d.quotes) ? d.quotes : []).slice(0, 6).map((q) => ({ quote: T(q.quote, 500), name: T(q.name, 80), role: T(q.role, 120) })).filter((q) => q.quote && q.name);
   s.links = {};
-  for (const k of ['website', 'linkedin', 'youtube', 'instagram', 'x', 'facebook']) { const u = safeUrl(d.links && d.links[k]); if (u) s.links[k] = u; }
+  for (const k of ['website', 'linkedin', 'youtube', 'podcast', 'instagram', 'x', 'facebook']) { const u = safeUrl(d.links && d.links[k]); if (u) s.links[k] = u; }
   s.bookingEmail = T(d.bookingEmail, 120);
   s.bookingLink = safeUrl(d.bookingLink);
   if (s.bookingEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s.bookingEmail)) return { error: 'The booking email doesn\'t look right.' };

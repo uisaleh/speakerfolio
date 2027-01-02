@@ -151,6 +151,7 @@ button{font-family:inherit;cursor:pointer}
           <label id="f-l_website">Website<input type="url" name="l_website"></label>
           <label id="f-l_linkedin">LinkedIn<input type="url" name="l_linkedin"></label>
           <label>YouTube channel<input type="url" name="l_youtube"></label>
+          <label>Podcast<input type="url" name="l_podcast"></label>
           <label>Instagram<input type="url" name="l_instagram"></label>
           <label>X<input type="url" name="l_x"></label>
           <label>Facebook<input type="url" name="l_facebook"></label>
@@ -296,7 +297,7 @@ button{font-family:inherit;cursor:pointer}
     ['headline', 'speakerType', 'location', 'languages', 'travel', 'length', 'audience', 'fee', 'shortBio', 'bio', 'video', 'videoTitle', 'bookingEmail', 'bookingLink'].forEach(function (k) { d[k] = form[k].value; });
     d.topics = order.slice();
     d.formats = [].slice.call(form.querySelectorAll('input[name=formats]:checked')).map(function (c) { return c.value; });
-    d.links = {}; ['website', 'linkedin', 'youtube', 'instagram', 'x', 'facebook'].forEach(function (k) { d.links[k] = form['l_' + k].value; });
+    d.links = {}; ['website', 'linkedin', 'youtube', 'podcast', 'instagram', 'x', 'facebook'].forEach(function (k) { d.links[k] = form['l_' + k].value; });
     ['talks', 'events', 'quotes'].forEach(function (k) {
       d[k] = [].slice.call($('rep-' + k).children).map(function (it) { var o = {}; it.querySelectorAll('[data-f]').forEach(function (f) { o[f.getAttribute('data-f')] = f.getAttribute('data-f') === 'takeaways' ? f.value.split('\n') : f.value; }); return o; });
     });

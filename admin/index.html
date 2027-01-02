@@ -243,6 +243,7 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
         <label>Website <small>Their Speakerfolio site or own site</small><input type="url" name="l_website"></label>
         <label>LinkedIn<input type="url" name="l_linkedin"></label>
         <label>YouTube channel<input type="url" name="l_youtube"></label>
+        <label>Podcast<input type="url" name="l_podcast"></label>
         <label>Instagram<input type="url" name="l_instagram"></label>
         <label>X<input type="url" name="l_x"></label>
         <label>Facebook<input type="url" name="l_facebook"></label>
@@ -579,7 +580,7 @@ select { height: 40px; padding: 0 38px 0 12px; border: 1px solid var(--line); ba
     ['consent', 'featured', 'published'].forEach(function (k) { d[k] = form[k].checked; });
     d.topics = topicOrder.slice();
     d.formats = [].slice.call(form.querySelectorAll('input[name=formats]:checked')).map(function (c) { return c.value; });
-    d.links = {}; ['website', 'linkedin', 'youtube', 'instagram', 'x', 'facebook'].forEach(function (k) { d.links[k] = form['l_' + k].value; });
+    d.links = {}; ['website', 'linkedin', 'youtube', 'podcast', 'instagram', 'x', 'facebook'].forEach(function (k) { d.links[k] = form['l_' + k].value; });
     ['talks', 'events', 'quotes'].forEach(function (k) {
       d[k] = [].slice.call($('rep-' + k).children).map(function (it) { var o = {}; it.querySelectorAll('[data-f]').forEach(function (f) { o[f.getAttribute('data-f')] = f.value; }); return o; });
     });

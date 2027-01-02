@@ -108,7 +108,7 @@ export function profilePage({ s, related, preview }) {
   const crumbs = breadcrumbs([['Speakers', '/speakers/'], [topic, '/speakers/topic/' + topicSlug(topic) + '/'], [s.name, path]]);
   const L = s.links || {};
   const bookEmail = s.bookingEmail || '', bookLink = s.bookingLink || '';
-  const linkNames = { linkedin: 'LinkedIn', youtube: 'YouTube', instagram: 'Instagram', x: 'X', facebook: 'Facebook' };
+  const linkNames = { linkedin: 'LinkedIn', youtube: 'YouTube', podcast: 'Podcast', instagram: 'Instagram', x: 'X', facebook: 'Facebook' };
   const LL = {}; Object.keys(linkNames).forEach((k) => { if (L[k]) LL[k] = L[k]; if (k === 'instagram' && bookLink) { LL.booking = bookLink; linkNames.booking = 'Book a call'; } });
   const social = Object.keys(LL).map((k) => '<a href="' + esc(LL[k]) + '" rel="' + (k === 'booking' ? 'noopener' : 'noopener me') + '" target="_blank" style="font-size: 14px; font-weight: 700; color: #14161a; text-underline-offset: 4px;">' + linkNames[k] + ARROW + '</a>').join('');
   const chips = [[ICON.pin, s.location], [ICON.lang, s.languages], [ICON.plane, s.travel]].filter((c) => c[1]).map((c) => '<span class="sf-chip">' + c[0] + esc(c[1]) + '</span>').join('');
@@ -256,7 +256,7 @@ export function profilePage({ s, related, preview }) {
   out += '</main>';
 
   const desc = trimDesc(s.headline.replace(/\.?$/, '. ') + (s.shortBio || ''));
-  const sameAs = Object.values(L).filter(Boolean);
+  const sameAs = Object.keys(L).filter((k) => k !== 'podcast' && L[k]).map((k) => L[k]);
   const person = {
     '@type': 'Person', '@id': SITE + path + '#person', name: s.name, url: SITE + path, description: s.shortBio || s.headline, jobTitle: s.headline,
     knowsAbout: (s.topics || []).concat((s.talks || []).map((t) => t.title)), knowsLanguage: s.languages ? s.languages.split(/,\s*/) : undefined,
